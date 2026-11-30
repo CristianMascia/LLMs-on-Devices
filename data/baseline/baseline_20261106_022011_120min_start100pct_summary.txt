@@ -1,0 +1,2 @@
+samples=7172  mean current=0.0972 A  mean power=0.4135 W
+Set in experiment/config.ini:  baseline_current_a = 0.0972

@@ -1,0 +1,211 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,128.38,38.12,0.69325,2.59733,3.29058,0.7194900000000001,2.287979,4.2044,9.6182,126.7362,1.2674,100,100,100,29.3,30.1,29.32,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_1,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,92.79,48.24,0.95911,2.05242,3.01153,0.97984,2.492516,4.269,10.6406,141.8767,1.4188,100,100,100,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_2,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,92.64,45.32,0.96073,2.18438,3.1451100000000003,0.9827899999999999,2.525151,4.261,10.7597,144.8056,1.4481,100,100,100,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_3,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,107.76,33.34,0.82588,2.9694499999999997,3.79534,0.8558699999999999,2.507992,4.261,10.6866,137.0554,1.3706,100,100,100,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_4,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,118.02,47.54,0.7540800000000001,2.08265,2.83673,0.77512,2.453604,4.25,10.4278,127.6451,1.2765,100,100,100,29.8,29.8,29.8,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_5,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,121.91,45.42,0.7300599999999999,2.17979,2.90985,0.75208,2.502855,4.235,10.5996,127.2278,1.2723,99,99,99,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_6,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,94.2,45.68,0.94476,2.16726,3.11202,0.96665,2.484267,4.1839,10.2844,138.6483,1.3865,99,99,99,28.7,28.9,28.75,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_7,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,108.64,48.73,0.81923,2.03171,2.85093,0.83975,2.478296,4.1894,10.3274,131.3802,1.3138,99,99,99,28.6,29.3,28.92,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_8,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,107.41,48.14,0.8286,2.05654,2.88514,0.84937,2.298362,4.232,9.7267,136.9326,1.3693,98,98,98,29.0,29.0,29.0,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_9,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,89.39,47.51,0.99561,2.08387,3.07948,1.01666,2.547157,4.225,10.7617,143.5668,1.4357,98,98,98,29.2,29.2,29.2,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_10,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,85.13,48.24,1.04549,2.05237,3.0978600000000003,1.06622,2.55492,4.223,10.7894,149.7326,1.4973,97,97,97,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_11,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,107.08,46.42,0.83113,2.13253,2.96367,0.85267,2.422751,4.217,10.2167,131.3845,1.3138,97,97,97,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_12,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,126.49,44.11,0.70362,2.24457,2.94819,0.72629,2.386704,4.217,10.0647,123.3439,1.2334,97,97,97,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_13,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,106.07,46.37,0.83909,2.13521,2.97429,0.86066,2.608936,4.209,10.981,140.9983,1.41,96,96,96,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_14,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,119.26,48.98,0.74629,2.02107,2.76736,0.7667,2.447107,4.1749,10.1581,139.449,1.3945,96,96,96,29.2,29.4,29.34,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_15,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,127.48,38.11,0.69813,2.598,3.2961300000000002,0.7243700000000001,2.466542,4.19,10.3348,130.276,1.3028,95,95,95,28.6,28.6,28.6,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_16,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,77.53,44.49,1.14795,2.2253499999999997,3.37329,1.17043,2.561449,4.196,10.7478,137.6648,1.3766,95,95,95,28.9,28.9,28.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_17,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,91.67,45.86,0.97092,2.1585199999999998,3.12944,0.99272,2.557515,4.192,10.7211,138.4759,1.3848,95,95,95,29.1,29.1,29.1,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_18,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,54.37,45.07,1.63686,2.19639,3.83325,1.65905,2.677689,4.185,11.2061,153.0581,1.5306,94,94,94,29.2,29.2,29.2,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_19,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,116.7,47.57,0.76264,2.081,2.8436399999999997,0.78366,2.454472,4.181,10.2621,124.2756,1.2428,94,94,94,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_20,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,109.07,47.39,0.81598,2.08886,2.90484,0.83708,2.718126,4.181,11.3645,144.5877,1.4459,94,94,94,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_21,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,109.41,47.47,0.8134600000000001,2.0855,2.89897,0.8345300000000001,2.599983,4.174,10.8523,133.6788,1.3368,93,93,93,29.0,29.0,29.0,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_22,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,95.64,45.28,0.93057,2.1862,3.11677,0.95265,2.57198,4.1674,10.7218,137.8855,1.3789,93,93,93,29.0,29.2,29.01,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_23,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,83.75,47.87,1.06275,2.0680300000000003,3.13078,1.0836400000000002,2.606588,4.1213,10.6703,142.0908,1.4209,92,92,92,28.5,28.9,28.77,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_24,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,82.23,40.67,1.08229,2.43395,3.51624,1.1068799999999999,2.53469,4.1059,10.3578,141.2367,1.4124,92,92,92,28.6,29.1,28.78,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_25,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,118.7,46.55,0.7497699999999999,2.1269699999999996,2.87674,0.77125,2.531906,4.152,10.5125,124.0623,1.2406,91,91,91,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_26,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,119.45,47.35,0.74507,2.09062,2.83569,0.76619,2.486691,4.151,10.3223,120.5973,1.206,91,91,91,29.5,29.5,29.5,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_27,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,106.59,40.21,0.83499,2.4621,3.29708,0.85986,2.788883,4.15,11.5739,149.891,1.4989,91,91,91,28.3,28.3,28.3,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_28,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,93.2,41.55,0.95496,2.3826799999999997,3.33764,0.9790300000000001,2.654499,4.143,10.9976,144.2291,1.4423,90,90,90,29.3,29.3,29.3,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_29,DONE,LFM2-8B-A1B-Q4_K_M.gguf," As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago. 
+
+
+(Note: The translation preserves the formal tone and factual style of the original.) 
+
+Alternate slightly more natural phrasing:  
+As reported in the press and on television, Sri Lanka has seen a series of assassinations and explosions of explos",89,100,189,112.04,47.26,0.79438,2.09496,2.8893400000000002,0.8155399999999999,2.596246,4.143,10.7562,129.3353,1.2934,90,90,90,29.3,29.3,29.3,180.0,111.0,6.0,6.0,62.0

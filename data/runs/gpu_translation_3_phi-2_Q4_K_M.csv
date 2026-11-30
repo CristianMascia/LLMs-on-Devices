@@ -1,0 +1,421 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,272.05,26.41,0.3639,3.74885,4.11275,0.40177,1.371982,4.304,5.905,89.449,0.8945,100,100,100,28.1,28.1,28.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_1,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,283.01,26.63,0.34981,3.71799,4.0678,0.38737,1.468319,4.304,6.3196,86.6008,0.866,100,100,100,28.1,28.1,28.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_2,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,276.91,26.45,0.35752,3.74352,4.10104,0.39533,1.239007,4.304,5.3327,85.2546,0.8525,100,100,100,28.1,28.1,28.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_3,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,284.38,26.52,0.34812,3.7333600000000002,4.08148,0.38583,1.477432,4.304,6.3589,88.9056,0.8891,100,100,100,28.1,28.1,28.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_4,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,269.62,26.34,0.36718,3.75836,4.12554,0.40514,1.189048,4.26,5.0653,82.2914,0.8229,100,100,100,27.2,27.2,27.2,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_5,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,271.04,26.28,0.36526,3.76648,4.13174,0.40330999999999995,1.208644,4.26,5.1488,84.4597,0.8446,100,100,100,27.2,27.2,27.2,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_6,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,280.69,26.25,0.3527,3.7708600000000003,4.12356,0.39079,1.215541,4.26,5.1782,83.0844,0.8308,100,100,100,27.2,27.2,27.2,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_7,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,269.17,26.42,0.3678,3.7471300000000003,4.11493,0.40565,1.173687,4.26,4.9999,79.0546,0.7905,100,100,100,27.2,27.2,27.2,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_8,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,271.4,26.39,0.36477,3.75184,4.11662,0.40267,1.334798,4.2196,5.6146,83.2065,0.8321,99,99,99,27.0,27.8,27.68,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_9,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,281.33,26.14,0.3519,3.78682,4.13871,0.39015,1.176097,4.238,4.9843,79.2567,0.7926,99,99,99,27.8,27.8,27.8,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_10,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,280.57,26.48,0.35286,3.7390100000000004,4.09187,0.39063000000000003,1.24742,4.2389,5.2878,81.8329,0.8183,99,99,99,26.6,27.8,26.67,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_11,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,272.59,26.25,0.36318,3.7714000000000003,4.13458,0.40127,1.217053,4.237,5.1567,81.0489,0.8105,98,98,98,26.9,26.9,26.9,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_12,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,272.77,26.54,0.36295,3.72961,4.09255,0.40062,1.14589,4.165,4.7726,75.4407,0.7544,98,98,98,26.7,26.7,26.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_13,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,270.74,26.36,0.36566000000000004,3.75511,4.12077,0.40359000000000006,1.262026,4.165,5.2563,82.2159,0.8222,98,98,98,26.7,26.7,26.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_14,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,271.92,26.37,0.36407999999999996,3.7542600000000004,4.11833,0.40199999999999997,1.213699,4.165,5.0551,79.4566,0.7946,98,98,98,26.7,26.7,26.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_15,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,272.84,26.32,0.36285,3.7610900000000003,4.123939999999999,0.40084000000000003,1.238249,4.224,5.2304,82.2339,0.8223,97,97,97,27.0,27.0,27.0,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_16,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,275.7,26.36,0.35908999999999996,3.75522,4.114310000000001,0.39702,1.354839,4.224,5.7228,84.205,0.842,97,97,97,27.0,27.0,27.0,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_17,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,275.47,26.34,0.35939,3.75875,4.11814,0.39736,1.215715,4.224,5.1352,83.1256,0.8313,97,97,97,27.0,27.0,27.0,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_18,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,281.27,26.39,0.35198,3.75083,4.1028,0.38987,1.27878,4.1898,5.3175,82.7931,0.8279,97,97,97,26.7,27.0,26.92,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_19,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,274.69,26.33,0.36041,3.76013,4.12054,0.39839,1.182677,4.208,4.9767,78.0869,0.7809,96,96,96,27.6,27.6,27.6,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_20,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,271.07,26.43,0.36521,3.74572,4.110930000000001,0.40304999999999996,1.33511,4.209,5.6195,89.8198,0.8982,96,96,96,26.4,26.4,26.4,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_21,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,275.11,26.42,0.35986,3.74754,4.107399999999999,0.39771,1.278452,4.205,5.3759,84.8116,0.8481,96,96,96,26.5,26.5,26.5,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_22,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,280.59,26.31,0.35283,3.76302,4.11585,0.39083999999999997,1.203673,4.203,5.059,81.5863,0.8159,96,96,96,26.5,26.5,26.5,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_23,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,272.94,26.38,0.36272000000000004,3.75286,4.11558,0.40063000000000004,1.259341,4.175,5.2577,83.9156,0.8392,95,95,95,27.0,27.0,27.0,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_24,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,283.01,26.4,0.34981,3.7494899999999998,4.0993,0.38768,1.346226,4.1162,5.5295,84.9064,0.8491,95,95,95,26.4,27.0,26.52,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_25,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,270.47,26.51,0.36601999999999996,3.7340500000000003,4.10007,0.40373999999999993,1.233477,4.194,5.1732,83.0954,0.831,95,95,95,26.5,26.5,26.5,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_26,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,273.71,26.34,0.36169,3.7582,4.1198999999999995,0.39965,1.121139,4.187,4.6942,76.5233,0.7652,94,94,94,26.5,26.5,26.5,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_27,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,272.87,26.33,0.36281,3.7596700000000003,4.1224799999999995,0.40079000000000004,1.252416,4.1705,5.203,84.2298,0.8423,94,94,94,26.5,26.7,26.53,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_28,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,271.17,26.3,0.36507999999999996,3.76384,4.12892,0.40309999999999996,1.280544,4.18,5.3527,84.8813,0.8488,94,94,94,27.5,27.5,27.5,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_29,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+I hope this helps. Let me know if you have any other questions.
+
+Best,
+Your online tutor
+
+Question 3:
+
+Possible",99,100,199,271.31,26.42,0.3649,3.7465100000000002,4.1114,0.40274,1.201481,4.18,5.0222,81.3174,0.8132,94,94,94,27.5,27.5,27.5,1790.0,1585.0,160.0,160.0,45.0

@@ -1,0 +1,20 @@
+# Host-side Python dependencies (Python 3.10+).
+# Experiment-Runner has its own requirements: pip install -r <experiment-runner>/requirements.txt
+
+# Data, statistics, and plotting
+pandas<3
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+adjustText
+
+# Quality and cross-backend similarity
+bert-score
+torch
+openai>=1.40,<2
+sacrebleu
+rapidfuzz
+
+# Optional, only with use_charger = true (Tapo smart plug): python-kasa

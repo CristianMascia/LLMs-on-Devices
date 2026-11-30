@@ -1,0 +1,271 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,48.44,10.95,1.75483,9.041739999999999,10.79657,1.8461599999999998,2.762746,4.274,11.808,250.2719,2.5027,100.0,100,100,30.7,30.7,30.7,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_1,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.68,11.55,1.6446800000000001,8.57383,10.21852,1.7312800000000002,2.716033,4.1983,11.3813,231.9363,2.3194,100.0,100,100,31.1,31.5,31.24,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_2,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,53.12,11.38,1.60009,8.701799999999999,10.301879999999999,1.68799,2.984148,4.252,12.6886,245.7293,2.4573,100.0,100,100,31.6,31.6,31.6,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_3,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,52.05,10.37,1.63318,9.54472,11.17789,1.72959,2.700545,4.247,11.4692,233.8883,2.3389,99.0,99,99,31.8,31.8,31.8,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_4,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.58,11.86,1.64777,8.34692,9.99469,1.7320799999999998,3.04084,4.1671,12.5989,253.8465,2.5385,99.0,99,99,31.2,31.2,31.2,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_5,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,52.35,11.81,1.6236,8.383989999999999,10.00759,1.7082899999999999,3.018141,4.231,12.7698,242.1076,2.4211,98.0,98,98,31.8,31.8,31.8,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_6,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.47,11.97,1.65131,8.27148,9.92279,1.73486,3.057668,4.228,12.9278,256.7912,2.5679,98.0,98,98,31.9,31.9,31.9,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_7,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,50.23,11.37,1.69232,8.7087,10.40102,1.78029,3.081578,4.1443,12.6992,243.3573,2.4336,97.0,97,97,31.3,32.1,31.76,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_8,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,52.69,11.87,1.61328,8.34102,9.9543,1.69753,2.938056,4.215,12.3839,242.4588,2.4246,97.0,97,97,31.2,31.2,31.2,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_9,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,52.11,10.99,1.63131,9.00436,10.63567,1.7222600000000001,3.009716,4.209,12.6679,257.7652,2.5777,96.0,96,96,32.0,32.0,32.0,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_10,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.51,11.89,1.65007,8.32975,9.97982,1.73421,2.888488,4.142,11.8869,256.48,2.5648,95.0,95,95,31.2,31.8,31.48,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_11,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,49.79,11.98,1.70727,8.262129999999999,9.9694,1.7907300000000002,3.03965,4.195,12.7513,255.7634,2.5576,95.0,95,95,31.8,31.8,31.8,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_12,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,50.53,10.04,1.6822000000000001,9.86442,11.546610000000001,1.78184,2.862119,4.148,11.8814,268.9876,2.6899,94.0,94,94,32.1,33.1,32.32,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_13,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,38.32,9.71,2.21831,10.19318,12.41149,2.3212699999999997,2.569703,4.1638,10.6921,245.5891,2.4559,94.0,94,94,31.4,32.8,31.67,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_14,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.81,12.02,1.64052,8.235430000000001,9.875950000000001,1.72371,3.01285,4.176,12.5817,251.1539,2.5115,93.0,93,93,32.3,32.3,32.3,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_15,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,45.36,11.26,1.87381,8.79584,10.669649999999999,1.96266,3.070002,4.0829,12.4544,257.3681,2.5737,92.52,92,93,31.6,32.6,32.12,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_16,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,50.03,12.01,1.6988699999999999,8.24492,9.94378,1.78215,2.983809,4.16,12.4126,250.2755,2.5028,92.0,92,92,32.1,32.1,32.1,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_17,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,52.69,11.89,1.61315,8.32892,9.94208,1.6972800000000001,3.017964,4.155,12.5396,237.4182,2.3742,91.0,91,91,32.8,32.8,32.8,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_18,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,48.39,11.9,1.7565,8.31691,10.0734,1.8405099999999999,3.165308,4.0611,12.7724,247.0731,2.4707,91.0,91,91,31.6,32.6,32.09,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_19,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.8,12.04,1.6409500000000001,8.220049999999999,9.861,1.72398,3.156505,4.133,13.0458,253.5903,2.5359,90.0,90,90,32.2,32.2,32.2,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_20,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.55,11.92,1.64897,8.30856,9.95753,1.73289,3.098533,4.138,12.8232,255.4725,2.5547,89.0,89,89,31.5,33.7,31.52,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_21,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,49.75,11.7,1.70849,8.458770000000001,10.16726,1.79393,3.104745,4.0521,12.5051,253.6417,2.5364,89.0,89,89,31.8,32.6,32.17,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_22,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.5,11.84,1.65047,8.36358,10.01405,1.73495,2.980255,4.126,12.2965,248.0541,2.4805,88.0,88,88,32.4,32.4,32.4,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_23,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,43.95,11.48,1.9341199999999998,8.62087,10.55499,2.0212,2.945584,4.103,12.1118,240.5357,2.4054,87.9,87,88,32.4,33.1,32.47,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_24,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.91,10.19,1.63753,9.71236,11.34989,1.73563,2.855115,4.052,11.5201,237.5503,2.3755,87.0,87,87,31.2,32.4,31.64,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_25,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.82,11.41,1.64026,8.68025,10.3205,1.72794,2.701646,4.078,11.0173,225.7119,2.2571,87.0,87,87,32.1,32.1,32.1,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_26,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,48.52,11.86,1.75191,8.345120000000001,10.09703,1.8362,3.203247,4.0623,12.9856,255.4374,2.5544,86.0,86,86,31.4,32.4,31.62,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_27,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,50.87,11.97,1.6708800000000001,8.26746,9.93834,1.7543900000000001,3.171192,4.0396,12.7667,251.7487,2.5175,85.0,85,85,31.0,32.4,31.37,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_28,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,51.81,11.99,1.64066,8.260069999999999,9.90073,1.7241,2.992627,4.09,12.2398,240.3808,2.4038,85.0,85,85,32.0,32.0,32.0,471.0,282.0,64.0,64.0,124.0
+run_0_repetition_29,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a shorter summary while keeping the essential information intact) 
+
+Alternatively, here is a one-sentence summary:
+
+The World Wide Web was invented by Tim Berners-Lee in 1989 to enable automatic",85,100,185,48.07,11.84,1.76817,8.36341,10.13158,1.8526500000000001,3.195887,4.0397,12.8793,252.9377,2.5294,84.0,84,84,31.5,32.3,31.69,471.0,282.0,64.0,64.0,124.0

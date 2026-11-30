@@ -1,0 +1,211 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.64,11.91,0.79012,8.31123,9.10135,0.87407,1.759597,4.272,7.517,232.4853,2.3249,100.0,100,100,29.1,29.1,29.1,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_1,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.01,11.93,0.7946,8.30176,9.09636,0.87846,1.805153,4.2262,7.5827,234.3833,2.3438,100.0,100,100,29.9,30.6,30.07,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_2,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.31,11.99,0.7924800000000001,8.2579,9.050379999999999,0.8758900000000001,1.786829,4.2529,7.5994,230.9413,2.3094,100.0,100,100,29.5,30.7,29.58,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_3,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.9,11.91,0.7882899999999999,8.31374,9.102030000000001,0.8722699999999999,2.007441,4.1985,8.4073,248.3566,2.4836,99.38,99,100,30.3,31.2,30.65,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_4,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.67,11.96,0.7694500000000001,8.27652,9.045969999999999,0.8530500000000001,1.830517,4.167,7.5322,228.5578,2.2856,99.0,99,99,31.0,31.1,31.03,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_5,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.69,11.9,0.78975,8.31791,9.10767,0.8737699999999999,1.795163,4.2326,7.5989,232.8059,2.3281,98.0,98,98,30.9,32.7,30.91,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_6,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.42,11.9,0.77111,8.32247,9.09358,0.8551799999999999,1.832504,4.226,7.7442,238.7657,2.3877,98.0,98,98,31.2,31.2,31.2,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_7,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.65,11.89,0.76955,8.32302,9.09258,0.8536199999999999,1.781151,4.219,7.5147,230.5266,2.3053,97.0,97,97,31.2,31.2,31.2,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_8,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.39,11.97,0.79188,8.2727,9.06458,0.87544,1.811131,4.1962,7.5757,232.4754,2.3248,97.0,97,97,31.1,32.0,31.2,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_9,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.36,11.95,0.79212,8.28689,9.07901,0.87583,1.784841,4.1723,7.4385,229.8605,2.2986,96.0,96,96,30.2,31.4,30.43,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_10,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.84,12.05,0.78876,8.214690000000001,9.00345,0.87174,1.820077,4.203,7.6498,231.4744,2.3147,96.0,96,96,30.3,30.3,30.3,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_11,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.82,11.92,0.78888,8.30464,9.09352,0.87277,1.960811,4.1675,8.1315,242.0649,2.4206,95.0,95,95,31.1,31.9,31.25,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_12,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.72,11.96,0.78955,8.28035,9.0699,0.87319,1.898764,4.1358,7.8475,240.0478,2.4005,95.0,95,95,30.4,31.6,30.54,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_13,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,114.53,11.93,0.7770900000000001,8.30008,9.07717,0.8609300000000001,1.790837,4.185,7.4947,229.9216,2.2992,94.0,94,94,30.8,30.8,30.8,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_14,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.56,11.98,0.79071,8.26282,9.05353,0.87417,1.872417,4.1277,7.6604,233.8629,2.3386,94.0,94,94,31.2,31.4,31.26,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_15,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.71,11.97,0.78961,8.2698,9.0594,0.87314,1.825139,4.17,7.6108,233.5332,2.3353,93.0,93,93,30.3,31.6,30.33,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_16,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,111.89,11.94,0.7954600000000001,8.291450000000001,9.08691,0.87921,1.771968,4.167,7.3838,227.3675,2.2737,93.0,93,93,31.4,31.4,31.4,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_17,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.39,11.96,0.79191,8.27623,9.06815,0.87551,1.856496,4.162,7.7267,235.4524,2.3545,92.0,92,92,30.3,30.3,30.3,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_18,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.3,11.92,0.7925,8.30386,9.096350000000001,0.8763799999999999,1.941613,4.1407,8.023,240.469,2.4047,91.92,91,92,31.1,32.4,31.2,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_19,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,111.92,11.95,0.79523,8.287510000000001,9.08274,0.8789399999999999,1.938202,4.148,8.0397,242.3641,2.4236,91.0,91,91,31.5,31.5,31.5,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_20,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.61,11.99,0.79037,8.25698,9.04735,0.87377,1.856473,4.1205,7.6268,233.8656,2.3387,90.54,90,91,31.0,31.3,31.16,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_21,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.68,11.94,0.76934,8.28856,9.057889999999999,0.85306,1.857197,4.1149,7.6051,229.9434,2.2994,90.0,90,90,31.2,31.9,31.31,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_22,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.57,11.9,0.7906299999999999,8.31646,9.10709,0.8746299999999999,1.886592,4.135,7.8011,241.6614,2.4166,89.0,89,89,30.4,30.4,30.4,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_23,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.4,11.94,0.7918,8.29204,9.08384,0.8755599999999999,1.863563,4.125,7.6872,236.8461,2.3685,89.0,89,89,30.8,30.8,30.8,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_24,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.41,11.95,0.77116,8.287709999999999,9.05887,0.8548699999999999,1.824582,4.0822,7.3919,226.7249,2.2672,88.0,88,88,31.3,31.5,31.35,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_25,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.88,11.94,0.78844,8.29389,9.08233,0.87222,1.890807,4.116,7.7826,240.2407,2.4024,88.0,88,88,30.8,30.8,30.8,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_26,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.13,11.92,0.77306,8.30802,9.08108,0.85698,1.985528,4.0543,8.0259,237.8815,2.3788,87.0,87,87,30.5,31.6,30.86,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_27,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,108.99,11.88,0.8165800000000001,8.33502,9.1516,0.9007700000000001,1.857609,4.0675,7.5074,229.7067,2.2971,86.65,86,87,31.4,31.5,31.46,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_28,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,115.27,11.91,0.77212,8.31375,9.085870000000002,0.8561000000000001,1.878032,4.0899,7.6681,234.2527,2.3425,86.0,86,86,30.9,32.5,30.99,4584.0,4403.0,64.0,64.0,116.0
+run_0_repetition_29,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Translation:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the original text is a bit informal and conversational, so the translation may not be as polished as a formal translation would be. 
+
+Also, it's worth noting that the text",89,100,189,112.64,11.98,0.79014,8.26158,9.05172,0.87359,1.831551,4.094,7.4984,230.552,2.3055,85.0,85,85,31.1,31.1,31.1,4584.0,4403.0,64.0,64.0,116.0

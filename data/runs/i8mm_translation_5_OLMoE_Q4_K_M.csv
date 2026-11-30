@@ -1,0 +1,301 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,123.25,57.65,0.81135,1.71741,2.52876,0.8287,2.516497,4.2278,10.588,112.47,1.1247,100.0,100,100,27.9,28.3,28.06,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_1,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,177.79,50.2,0.56247,1.97226,2.53473,0.5823900000000001,2.281444,4.267,9.7349,99.4217,0.9942,100.0,100,100,28.3,28.3,28.3,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_2,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,118.09,47.94,0.84678,2.06509,2.91187,0.86764,2.503684,4.267,10.6832,114.871,1.1487,100.0,100,100,28.3,28.3,28.3,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_3,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,171.62,60.0,0.58269,1.6501199999999998,2.2328,0.59936,2.188811,4.267,9.3397,88.6176,0.8862,100.0,100,100,28.3,28.3,28.3,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_4,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,161.29,58.83,0.62001,1.68274,2.30276,0.63701,2.020264,4.241,8.5679,112.455,1.1245,100.0,100,100,30.1,30.1,30.1,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_5,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,138.56,57.42,0.72169,1.7240799999999998,2.44577,0.7391000000000001,2.409121,4.242,10.2195,111.3923,1.1139,99.0,99,99,29.4,29.4,29.4,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_6,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,77.07,34.52,1.2975999999999999,2.86795,4.1655500000000005,1.3265699999999998,2.529935,4.242,10.732,130.3905,1.3039,99.0,99,99,29.4,29.4,29.4,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_7,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,169.13,55.62,0.59127,1.7798800000000001,2.37115,0.60925,2.231493,4.236,9.4526,108.8382,1.0884,99.0,99,99,29.4,29.4,29.4,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_8,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,135.93,58.47,0.7356699999999999,1.69313,2.42879,0.7527699999999999,2.234273,4.231,9.4532,103.884,1.0388,98.0,98,98,29.2,29.2,29.2,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_9,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,60.89,45.92,1.64228,2.15589,3.7981599999999998,1.6640599999999999,2.608699,4.231,11.0374,125.9687,1.2597,98.0,98,98,29.2,29.2,29.2,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_10,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,175.6,56.64,0.56947,1.74803,2.31749,0.58713,2.231174,4.222,9.42,95.8128,0.9581,98.0,98,98,28.8,28.8,28.8,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_11,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,135.58,59.93,0.7376,1.6518,2.3894,0.7542800000000001,2.382092,4.22,10.0524,104.0776,1.0408,97.0,97,97,28.6,28.6,28.6,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_12,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,176.66,58.7,0.5660499999999999,1.68668,2.2527199999999996,0.5830899999999999,2.372319,4.215,9.9993,96.365,0.9636,97.0,97,97,28.5,28.5,28.5,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_13,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,116.92,58.63,0.8552799999999999,1.6886700000000001,2.54396,0.8723399999999999,2.301988,4.212,9.696,116.421,1.1642,97.0,97,97,29.0,29.0,29.0,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_14,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,144.75,54.6,0.6908200000000001,1.81318,2.504,0.7091300000000001,2.431466,4.191,10.1903,105.9216,1.0592,96.0,96,96,29.4,29.4,29.4,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_15,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,104.51,60.0,0.95684,1.6499000000000001,2.60674,0.97351,2.341613,4.191,9.8137,105.1181,1.0512,96.0,96,96,29.4,29.4,29.4,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_16,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,130.55,54.46,0.7659900000000001,1.8178599999999998,2.58385,0.7843500000000001,2.432047,4.1956,10.1984,115.8928,1.1589,95.97,95,96,28.2,28.6,28.21,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_17,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,176.51,56.01,0.5665399999999999,1.76769,2.33423,0.5843999999999999,2.0661,4.1731,8.5747,87.4089,0.8741,95.0,95,95,28.3,28.4,28.39,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_18,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,122.53,58.44,0.81612,1.69411,2.51022,0.8332299999999999,2.250584,4.1392,9.1969,99.4886,0.9949,95.0,95,95,28.1,28.1,28.1,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_19,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,148.45,56.04,0.67362,1.76657,2.44019,0.69146,2.292082,4.1654,9.4813,94.823,0.9482,95.0,95,95,27.9,28.1,28.04,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_20,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,135.97,56.99,0.73545,1.7371500000000002,2.47261,0.753,2.42381,4.1396,9.9381,102.4426,1.0244,94.0,94,94,27.9,28.1,28.02,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_21,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,173.93,57.72,0.57494,1.71527,2.2902,0.59227,2.338707,4.1379,9.5905,89.0888,0.8909,94.0,94,94,27.9,28.1,28.02,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_22,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,120.12,54.81,0.8324900000000001,1.80635,2.63884,0.85074,2.460596,4.1245,10.0614,105.6733,1.0567,94.0,94,94,27.8,27.9,27.85,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_23,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,173.27,57.97,0.57714,1.70774,2.2848800000000002,0.59439,2.435165,4.1343,10.0067,94.3855,0.9439,94.0,94,94,27.8,28.1,27.94,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_24,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,173.52,57.36,0.57632,1.72598,2.3023000000000002,0.59375,2.511693,4.115,10.2532,99.16,0.9916,93.0,93,93,27.8,28.0,27.89,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_25,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,155.29,51.95,0.64398,1.90583,2.5498000000000003,0.66323,2.341079,4.1144,9.5857,111.3713,1.1137,93.0,93,93,28.2,28.6,28.35,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_26,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,173.12,58.31,0.5776399999999999,1.69791,2.27556,0.5947899999999999,2.245079,4.166,9.353,89.9858,0.8999,93.0,93,93,28.7,28.7,28.7,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_27,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,61.94,39.22,1.6145399999999999,2.52401,4.13856,1.64004,2.715708,4.162,11.3028,151.3794,1.5138,92.0,92,92,28.3,28.3,28.3,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_28,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,96.84,46.92,1.0326199999999999,2.10976,3.14238,1.0539299999999998,2.522441,4.157,10.4858,118.6797,1.1868,92.0,92,92,29.0,29.0,29.0,196.0,63.0,64.0,64.0,68.0
+run_0_repetition_29,DONE,OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf,"
+As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago. 
+
+
+
+(Note: The original text provided is in Italian. The translation into English aims to convey the same meaning as the original text.)
+
+
+
+(Note: The translation is provided for informational purposes and does not include any",100,100,200,142.25,59.75,0.70297,1.65693,2.3599,0.71971,2.443737,4.154,10.1513,105.3718,1.0537,91.0,91,91,28.9,28.9,28.9,196.0,63.0,64.0,64.0,68.0

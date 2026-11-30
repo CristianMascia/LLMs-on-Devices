@@ -1,0 +1,211 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,270.87,26.82,0.3138,3.6914000000000002,4.00521,0.35109,2.467399,4.2088,10.2751,94.8657,0.9487,100.0,100,100,27.4,27.6,27.53,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_1,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,280.78,25.94,0.30273,3.81609,4.1188199999999995,0.34128,2.532585,4.2044,10.5443,97.8434,0.9784,100.0,100,100,27.4,27.6,27.53,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_2,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,274.25,26.59,0.30994,3.72331,4.03324,0.34754999999999997,2.577494,4.1948,10.6898,101.0296,1.0103,100.0,100,100,27.4,27.6,27.53,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_3,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,272.18,27.14,0.3123,3.64722,3.9595100000000003,0.34914,2.571237,4.1946,10.6686,99.7573,0.9976,100.0,100,100,27.3,27.4,27.36,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_4,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,270.33,26.46,0.31443,3.7415100000000003,4.05594,0.35222,2.634735,4.1801,10.9117,102.1333,1.0213,100.0,100,100,27.4,27.5,27.47,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_5,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,271.52,27.21,0.31306,3.6386700000000003,3.95173,0.34981,2.541976,4.187,10.5283,98.4559,0.9846,100.0,100,100,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_6,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,273.21,26.61,0.31111,3.7209299999999996,4.03205,0.3487,2.433927,4.1867,10.0882,94.3976,0.944,100.0,100,100,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_7,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,274.68,25.89,0.30945,3.82411,4.13356,0.34808,2.520889,4.17,10.3815,99.3738,0.9937,99.0,99,99,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_8,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,272.27,26.12,0.31219,3.79,4.102189999999999,0.35047,2.639725,4.1741,10.9072,103.017,1.0302,99.0,99,99,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_9,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,280.1,26.09,0.30345999999999995,3.79412,4.09758,0.34178,2.649996,4.1667,10.9244,101.1304,1.0113,99.0,99,99,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_10,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,281.29,25.34,0.30218,3.90762,4.20979,0.34165,2.482723,4.1624,10.2275,96.5608,0.9656,98.0,98,98,27.3,27.9,27.69,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_11,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,272.63,25.97,0.31177,3.8126599999999997,4.12444,0.35028,2.547433,4.165,10.5148,100.2148,1.0021,98.0,98,98,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_12,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,273.03,26.12,0.31132,3.7897,4.10102,0.34959999999999997,2.436821,4.1603,10.0366,95.3004,0.953,98.0,98,98,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_13,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,281.4,25.81,0.30206,3.8364499999999997,4.13851,0.34081,2.628838,4.1603,10.8165,100.8162,1.0082,98.0,98,98,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_14,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,274.61,26.3,0.30952999999999997,3.76365,4.07318,0.34754999999999997,2.478163,4.1482,10.158,96.3791,0.9638,97.0,97,97,27.3,27.5,27.43,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_15,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,275.02,26.87,0.30906,3.6841999999999997,3.9932600000000003,0.34627,2.588083,4.1495,10.6103,97.9649,0.9796,97.0,97,97,27.4,27.4,27.4,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_16,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,273.89,26.56,0.31033999999999995,3.7272399999999997,4.03758,0.34798999999999997,2.444355,4.153,10.0459,95.193,0.9519,97.0,97,97,27.3,27.5,27.44,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_17,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,273.43,26.54,0.31086,3.73042,4.04128,0.34854,2.530451,4.1524,10.3965,95.8933,0.9589,96.0,96,96,27.3,27.5,27.44,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_18,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,268.1,25.97,0.31704000000000004,3.8116999999999996,4.12874,0.35554,2.46847,4.1414,10.1375,97.9364,0.9794,96.0,96,96,28.4,29.7,29.29,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_19,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,279.18,25.45,0.30447,3.88937,4.19384,0.34376,2.655047,4.1413,10.9034,102.0288,1.0203,95.0,95,95,28.1,28.2,28.17,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_20,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,279.37,26.96,0.30425,3.67153,3.9757800000000003,0.34134000000000003,2.609115,4.1445,10.7302,98.7369,0.9874,95.0,95,95,28.0,28.2,28.14,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_21,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,278.59,26.51,0.30511,3.73498,4.04009,0.34284,2.549632,4.1425,10.4829,97.6518,0.9765,95.0,95,95,27.8,28.0,27.95,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_22,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,275.15,23.84,0.30892000000000003,4.1533,4.46221,0.35087,2.620106,4.1302,10.738,106.0118,1.0601,95.0,95,95,27.8,28.0,27.94,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_23,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,277.5,26.59,0.30631,3.72302,4.02933,0.34392,2.597284,4.1339,10.6467,97.2578,0.9726,94.0,94,94,27.7,27.9,27.84,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_24,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,274.46,26.02,0.3097,3.80427,4.11398,0.34813,2.684295,4.1378,11.0318,102.2586,1.0226,94.0,94,94,27.7,27.9,27.85,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_25,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,276.4,27.21,0.30752999999999997,3.63821,3.94574,0.34428,2.717512,4.1353,11.1547,100.9765,1.0098,94.0,94,94,27.6,27.8,27.75,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_26,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,274.32,27.02,0.30986,3.6637600000000003,3.97362,0.34687,2.639826,4.133,10.8496,100.0586,1.0006,93.0,93,93,27.6,27.8,27.76,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_27,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,279.5,26.52,0.30411,3.73283,4.03694,0.34182,2.524815,4.1326,10.3681,98.2076,0.9821,93.0,93,93,27.6,27.7,27.68,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_28,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,273.54,26.91,0.31075,3.67944,3.9901799999999996,0.34792,2.488001,4.1295,10.2095,94.2011,0.942,93.0,93,93,27.6,27.7,27.68,250.0,208.0,6.0,6.0,35.0
+run_0_repetition_29,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.
+
+In other words, the text",85,100,185,278.28,27.13,0.30545,3.6488,3.95425,0.34231,2.582258,4.1296,10.6103,97.9249,0.9792,92.79,92,93,27.6,27.7,27.68,250.0,208.0,6.0,6.0,35.0

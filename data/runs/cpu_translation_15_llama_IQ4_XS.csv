@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.2,10.3,5.85572,9.615590000000001,15.471309999999999,5.95285,3.447658,4.28,14.756,281.6055,2.8161,100.0,100,100,30.0,30.0,30.0,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_1,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.14,10.15,5.87988,9.756200000000002,15.63608,5.97843,3.444249,4.1947,14.4179,277.807,2.7781,100.0,100,100,30.7,30.8,30.76,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_2,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.06,10.21,5.90887,9.691840000000001,15.60071,6.00677,3.319999,4.258,14.1366,275.1133,2.7511,100.0,100,100,31.0,31.0,31.0,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_3,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.02,10.08,5.926489999999999,9.82241,15.748899999999999,6.025709999999999,3.335375,4.249,14.172,277.1611,2.7716,99.0,99,99,31.6,31.6,31.6,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_4,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.02,10.08,5.92704,9.81763,15.74467,6.02621,3.331716,4.1711,13.8641,279.071,2.7907,98.58,98,99,31.2,31.6,31.36,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_5,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.03,9.83,5.92254,10.075280000000001,15.997819999999999,6.02431,3.245989,4.237,13.7533,277.906,2.7791,98.0,98,98,31.9,31.9,31.9,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_6,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.42,8.88,6.17309,11.15419,17.32728,6.28576,3.069807,4.2183,12.9614,289.253,2.8925,97.0,97,97,32.3,34.2,32.46,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_7,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.9,8.85,5.972090000000001,11.19195,17.16404,6.085140000000001,2.923535,4.1229,12.0376,255.5898,2.5559,97.0,97,97,31.6,32.8,32.02,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_8,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.98,10.16,5.94075,9.7437,15.68445,6.03917,3.405372,4.215,14.3536,279.5185,2.7952,96.0,96,96,32.4,32.4,32.4,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_9,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.9,9.97,5.97293,9.93339,15.90632,6.07327,3.416217,4.1747,14.2511,282.1884,2.8219,95.0,95,95,31.6,33.3,31.95,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_10,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.83,10.19,6.000310000000001,9.719299999999999,15.7196,6.09848,3.315697,4.0835,13.4779,264.4866,2.6449,95.0,95,95,31.6,32.5,31.85,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_11,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,15.0,10.16,5.93518,9.742809999999999,15.67799,6.03359,3.46128,4.195,14.5201,280.3202,2.8032,94.0,94,94,32.9,32.9,32.9,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_12,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.79,9.8,6.01635,10.09731,16.11367,6.11834,3.347612,4.1475,13.8718,285.1821,2.8518,93.75,93,94,32.1,33.5,32.44,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_13,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.92,10.17,5.96416,9.73765,15.70182,6.062519999999999,3.444138,4.0458,13.8695,272.1152,2.7212,93.0,93,93,31.7,32.7,31.92,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_14,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.97,10.19,5.94559,9.71826,15.66385,6.04375,3.479887,4.174,14.525,281.7164,2.8172,92.0,92,92,32.9,32.9,32.9,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_15,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.95,10.02,5.95355,9.8828,15.83635,6.05338,3.409745,4.1205,14.0299,276.1151,2.7612,92.0,92,92,32.2,33.2,32.47,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_16,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.79,9.95,6.016850000000001,9.95331,15.97016,6.11739,3.308608,4.0144,13.1923,264.5634,2.6456,91.0,91,91,31.7,32.7,31.9,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_17,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.55,8.27,6.11482,11.96949,18.084310000000002,6.23572,2.959232,4.1507,12.2859,293.5681,2.9357,90.0,90,90,33.3,36.5,33.35,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_18,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.84,8.62,5.99858,11.47978,17.478360000000002,6.11454,2.889293,4.0592,11.7243,252.6327,2.5263,90.0,90,90,33.0,33.6,33.25,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_19,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.28,9.76,6.23398,10.14516,16.37915,6.33646,3.342732,4.138,13.8322,288.995,2.89,89.0,89,89,33.2,33.2,33.2,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_20,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.95,9.53,5.954470000000001,10.38834,16.34281,6.059400000000001,3.468851,4.096,14.198,285.4946,2.8549,88.0,88,88,32.4,34.1,32.78,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_21,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.89,10.17,5.97865,9.73925,15.7179,6.07703,3.465005,4.0085,13.8327,269.4734,2.6947,88.0,88,88,32.2,33.1,32.43,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_22,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.93,9.92,5.9612799999999995,9.97926,15.94054,6.06208,3.466525,4.119,14.2786,284.1539,2.8415,87.0,87,87,33.2,33.2,33.2,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_23,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.96,10.0,5.94901,9.90311,15.852120000000001,6.049040000000001,3.345281,4.0709,13.6089,270.1846,2.7018,86.74,86,87,32.5,33.6,32.78,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_24,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.0,9.31,6.35503,10.6288,16.98383,6.46239,3.241594,3.9721,12.8181,274.9732,2.7497,86.0,86,86,32.0,33.0,32.2,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_25,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.98,9.1,5.9420399999999995,10.880030000000001,16.82207,6.051939999999999,3.142638,4.101,12.888,268.2056,2.6821,85.0,85,85,33.1,33.1,33.1,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_26,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.93,8.69,5.96072,11.38662,17.34734,6.075740000000001,2.95397,4.0106,11.8596,252.9434,2.5294,84.51,84,85,32.3,32.5,32.4,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_27,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.88,10.04,5.98041,9.86135,15.84177,6.08002,3.533971,4.091,14.4575,284.5667,2.8457,84.0,84,84,32.7,32.7,32.7,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_28,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.89,10.09,5.97579,9.81492,15.790709999999999,6.07493,3.513048,4.0757,14.317,281.7302,2.8173,83.95,83,84,32.9,34.3,32.96,4422.0,4234.0,64.0,64.0,124.0
+run_0_repetition_29,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the Italian text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago. 
+
+Note: Kumar Ponnambalam was a Sri Lankan politician who was assassinated in 2000. He was a member of the Tamil National Alliance and had been a vocal critic of the",89,100,189,14.89,10.1,5.97886,9.80341,15.78227,6.07788,3.549958,3.9948,14.1388,278.0848,2.7808,83.0,83,83,31.9,32.0,31.96,4422.0,4234.0,64.0,64.0,124.0

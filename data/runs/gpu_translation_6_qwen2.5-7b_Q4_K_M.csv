@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.13,11.79,0.6959500000000001,8.400129999999999,9.09608,0.7808,1.791672,4.2304,7.5339,209.2726,2.0927,100.0,100,100,29.6,30.3,29.86,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_1,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,121.98,11.81,0.69685,8.38225,9.0791,0.78152,1.996001,4.254,8.491,229.7386,2.2974,100.0,100,100,29.7,29.7,29.7,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_2,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,115.24,11.79,0.7375900000000001,8.39956,9.13715,0.8224300000000001,1.848383,4.253,7.8612,217.5458,2.1755,100.0,100,100,30.0,30.0,30.0,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_3,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,121.96,11.79,0.69694,8.39381,9.09075,0.78173,1.865105,4.2301,7.8712,216.8313,2.1683,99.86,99,100,29.9,31.5,30.13,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_4,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,121.83,11.75,0.69771,8.42848,9.126190000000001,0.78285,1.844732,4.242,7.8254,218.7919,2.1879,99.0,99,99,31.0,31.0,31.0,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_5,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.08,11.8,0.69629,8.38812,9.08442,0.7810199999999999,1.838854,4.1989,7.6761,213.259,2.1326,99.0,99,99,30.3,30.7,30.45,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_6,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.31,11.8,0.71241,8.3866,9.09901,0.7971199999999999,1.859179,4.23,7.8643,219.7964,2.198,98.0,98,98,30.5,30.5,30.5,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_7,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.13,11.78,0.7135199999999999,8.402989999999999,9.1165,0.7983999999999999,1.794598,4.223,7.5786,215.9154,2.1592,98.0,98,98,31.0,31.0,31.0,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_8,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.22,11.76,0.71299,8.4188,9.13179,0.79803,2.054625,4.192,8.5868,230.5629,2.3056,97.0,97,97,30.9,31.5,31.02,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_9,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.01,11.74,0.71424,8.43239,9.14663,0.79942,1.837163,4.212,7.7381,215.7798,2.1578,97.0,97,97,31.2,31.2,31.2,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_10,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.08,11.68,0.7137899999999999,8.475010000000001,9.188799999999999,0.7993999999999999,1.876164,4.208,7.8949,221.8357,2.2184,96.0,96,96,30.3,30.3,30.3,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_11,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.0,11.77,0.7142999999999999,8.41191,9.12622,0.7992699999999999,1.806878,4.1963,7.584,212.7924,2.1279,95.97,95,96,30.6,32.3,30.66,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_12,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.13,11.76,0.69597,8.416549999999999,9.11252,0.78099,1.781967,4.195,7.4754,209.0486,2.0905,95.0,95,95,31.1,31.1,31.1,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_13,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.44,11.73,0.71165,8.44228,9.15393,0.79693,1.82877,4.1506,7.5466,211.0636,2.1106,94.72,94,95,31.2,31.3,31.27,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_14,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,121.43,11.79,0.69998,8.39667,9.09665,0.7847900000000001,1.943831,4.184,8.133,217.8827,2.1788,94.0,94,94,31.2,31.2,31.2,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_15,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.8,11.8,0.7155,8.39238,9.10788,0.80027,1.829615,4.1334,7.5231,212.5193,2.1252,94.0,94,94,30.4,30.6,30.5,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_16,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.16,11.75,0.71331,8.425540000000002,9.13885,0.79842,1.867369,4.1615,7.7641,217.1727,2.1717,93.0,93,93,31.3,32.0,31.35,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_17,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.09,11.8,0.69623,8.39171,9.08794,0.7809900000000001,2.027763,4.1314,8.3644,224.597,2.246,92.27,92,93,30.1,31.2,30.4,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_18,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.74,11.96,0.71587,8.28054,8.99641,0.79951,1.935118,4.1251,7.9388,219.4414,2.1944,92.0,92,92,30.3,31.1,30.52,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_19,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.17,11.79,0.69577,8.39367,9.08944,0.78055,1.92924,4.1551,8.016,218.4124,2.1841,92.0,92,92,30.0,31.2,30.09,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_20,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.02,11.75,0.69662,8.42634,9.122959999999999,0.78173,1.825355,4.153,7.5807,210.8141,2.1081,91.0,91,91,30.3,30.3,30.3,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_21,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.51,11.76,0.71725,8.416319999999999,9.133569999999999,0.8022600000000001,1.845367,4.1382,7.624,213.8118,2.1381,90.93,90,91,30.0,31.9,30.12,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_22,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,119.04,11.88,0.7140299999999999,8.3305,9.04452,0.7981799999999999,1.913939,4.14,7.9237,221.2544,2.2125,90.0,90,90,31.0,31.0,31.0,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_23,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.09,11.74,0.6962,8.429770000000001,9.125969999999999,0.78135,1.88292,4.0938,7.6593,214.107,2.1411,89.69,89,90,29.9,30.9,30.21,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_24,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.28,11.76,0.71864,8.41564,9.13428,0.80365,1.842837,4.1329,7.6164,212.7045,2.127,89.0,89,89,29.8,31.1,29.84,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_25,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,122.14,11.85,0.6959500000000001,8.356969999999999,9.05292,0.78036,2.042065,4.0869,8.3182,222.2213,2.2222,88.47,88,89,29.9,30.2,30.06,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_26,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.87,11.8,0.71508,8.39166,9.106729999999999,0.7998400000000001,2.005294,4.1134,8.2468,222.6599,2.2266,88.0,88,88,29.9,32.0,30.02,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_27,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.72,11.71,0.716,8.45174,9.16774,0.8013699999999999,2.025221,4.109,8.3216,236.5259,2.3653,87.0,87,87,30.9,30.9,30.9,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_28,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.89,11.73,0.71497,8.44302,9.15799,0.80025,1.956993,4.0481,7.8629,222.5284,2.2253,87.0,87,87,30.8,31.6,31.06,4335.0,4168.0,28.0,28.0,139.0
+run_0_repetition_29,DONE,qwen2.5-7b-instruct-q4_k_m.gguf," The following is the English translation of the provided Italian text:
+
+As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago. 
+
+Note: The name ""Kumar Ponnambalam"" is kept as is, since it is a proper name. If more context is available about this person, the translation could be refined",85,100,185,118.96,11.65,0.7145199999999999,8.49953,9.214049999999999,0.8003699999999999,2.027783,4.101,8.3159,226.5571,2.2656,86.0,86,86,31.8,31.8,31.8,4335.0,4168.0,28.0,28.0,139.0

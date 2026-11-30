@@ -1,0 +1,121 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,130.74,25.71,0.64251,3.85117,4.49368,0.6814100000000001,2.776351,4.202,11.5386,105.0228,1.0502,100.0,100,100,29.2,30.1,29.77,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_1,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,139.27,26.11,0.60315,3.79168,4.39483,0.64145,2.815126,4.1933,11.6861,108.2756,1.0828,100.0,100,100,29.9,30.8,30.49,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_2,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,129.51,25.77,0.64858,3.84167,4.49025,0.68738,3.043957,4.1937,12.6824,116.7071,1.1671,100.0,100,100,29.5,30.1,29.9,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_3,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.74,26.22,0.59685,3.77574,4.37258,0.6349899999999999,2.958606,4.1953,12.317,111.6079,1.1161,100.0,100,100,29.2,29.7,29.55,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_4,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,139.43,25.96,0.60246,3.81319,4.415649999999999,0.64098,2.972986,4.1996,12.4117,111.422,1.1142,100.0,100,100,29.0,29.3,29.22,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_5,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,138.78,24.98,0.60529,3.96342,4.5687,0.64532,2.910188,4.1936,12.1295,114.8129,1.1481,99.74,99,100,29.1,29.2,29.17,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_6,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,133.83,26.1,0.6276799999999999,3.7937800000000004,4.42146,0.6659999999999999,2.962886,4.1962,12.3728,112.1611,1.1216,99.0,99,99,28.8,29.2,29.11,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_7,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.05,26.11,0.5997899999999999,3.7915900000000002,4.39138,0.6380899999999999,2.869843,4.1959,11.9659,110.9905,1.1099,99.0,99,99,28.6,29.0,28.91,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_8,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.35,26.31,0.5942799999999999,3.7628000000000004,4.35708,0.6322899999999999,2.844161,4.1984,11.888,106.403,1.064,98.0,98,98,28.6,28.7,28.68,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_9,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.09,26.16,0.59536,3.78469,4.38005,0.63359,2.963629,4.2015,12.4085,112.5249,1.1252,98.0,98,98,28.5,28.8,28.76,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_10,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.65,25.95,0.59302,3.8156999999999996,4.408720000000001,0.63156,3.031416,4.2079,12.7311,114.0786,1.1408,98.0,98,98,28.5,28.5,28.5,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_11,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,142.6,25.75,0.5890700000000001,3.84517,4.43424,0.6279100000000001,2.972528,4.2097,12.4976,113.5296,1.1353,97.93,97,98,28.4,28.4,28.4,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_12,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,138.9,26.08,0.60477,3.79644,4.40121,0.64312,3.034161,4.2102,12.7713,118.6566,1.1866,97.0,97,97,28.4,28.5,28.4,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_13,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.47,26.27,0.59375,3.7690300000000003,4.36279,0.63182,2.935991,4.2113,12.364,111.9809,1.1198,97.0,97,97,28.4,28.5,28.4,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_14,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,113.49,22.28,0.74018,4.44245,5.1826300000000005,0.7850499999999999,3.378581,4.205,14.2057,139.2689,1.3927,96.96,96,97,28.5,28.8,28.51,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_15,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.56,25.53,0.59762,3.87844,4.47606,0.6368,3.008483,4.208,12.6597,114.7233,1.1472,96.0,96,96,28.7,28.7,28.7,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_16,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.06,25.98,0.59549,3.81073,4.40622,0.63398,3.128773,4.201,13.144,119.0229,1.1902,96.0,96,96,28.5,28.5,28.5,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_17,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,133.01,25.63,0.63152,3.86314,4.49466,0.67054,2.91623,4.201,12.2511,112.1579,1.1216,95.0,95,95,28.3,28.3,28.3,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_18,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.56,25.79,0.5933999999999999,3.83886,4.43226,0.63218,3.100329,4.196,13.009,117.8056,1.1781,95.0,95,95,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_19,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.74,25.36,0.5968300000000001,3.9035100000000003,4.5003400000000005,0.63626,3.027483,4.19,12.6852,115.6722,1.1567,95.0,95,95,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_20,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.62,26.22,0.59315,3.7761199999999997,4.36927,0.6312899999999999,3.100458,4.189,12.9878,118.2619,1.1826,95.0,95,95,28.3,28.3,28.3,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_21,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,134.84,25.93,0.62295,3.8173000000000004,4.44025,0.66151,3.031936,4.164,12.625,115.5453,1.1555,94.0,94,94,28.7,28.7,28.7,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_22,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.03,26.19,0.59989,3.78073,4.3806199999999995,0.63808,3.062497,4.164,12.7522,118.6647,1.1866,94.0,94,94,28.7,28.7,28.7,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_23,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,136.39,25.43,0.6158899999999999,3.8927199999999997,4.50861,0.65521,2.980526,4.164,12.4109,116.7119,1.1671,94.0,94,94,28.7,28.7,28.7,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_24,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.68,26.41,0.59712,3.74911,4.346229999999999,0.6349899999999999,3.048189,4.156,12.6683,118.1956,1.182,93.0,93,93,28.8,28.8,28.8,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_25,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.22,26.33,0.5948,3.75927,4.35407,0.6327699999999999,3.02832,4.156,12.5857,113.2461,1.1325,93.0,93,93,28.8,28.8,28.8,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_26,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.65,26.12,0.59302,3.78987,4.382890000000001,0.6313,3.003342,4.168,12.5179,113.9746,1.1397,92.0,92,92,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_27,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.05,25.78,0.59554,3.83963,4.43517,0.63432,2.977696,4.164,12.3991,112.4606,1.1246,92.0,92,92,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_28,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,141.79,25.97,0.59241,3.81274,4.40515,0.63092,2.949222,4.161,12.2717,109.9824,1.0998,92.0,92,92,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_29,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.
+scrição
+The text states that the World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989. This invention occurred while he was",84,100,184,140.88,26.14,0.59625,3.78681,4.38306,0.6345,3.114319,4.155,12.94,117.2267,1.1723,92.0,92,92,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0

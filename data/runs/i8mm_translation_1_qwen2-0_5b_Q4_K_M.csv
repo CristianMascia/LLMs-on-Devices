@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,373.57,98.77,0.22753,1.00237,1.2299,0.23765,1.935549,4.28,8.2841,35.7421,0.3574,100,100,100,27.8,27.8,27.8,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_1,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.12,100.46,0.22719999999999999,0.98546,1.21266,0.23714999999999997,1.842646,4.28,7.8865,33.9383,0.3394,100,100,100,27.8,27.8,27.8,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_2,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,332.83,89.52,0.25539,1.1059400000000001,1.36133,0.26656,1.954333,4.28,8.3645,36.237,0.3624,100,100,100,27.8,27.8,27.8,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_3,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.98,94.34,0.22668000000000002,1.0493800000000002,1.27606,0.23728000000000002,2.000926,4.28,8.564,40.0813,0.4008,100,100,100,27.8,27.8,27.8,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_4,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.04,98.04,0.22725,1.0098099999999999,1.23706,0.23745,2.184366,4.258,9.301,41.5219,0.4152,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_5,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.47,92.03,0.22699,1.0757,1.3026900000000001,0.23786,1.890774,4.258,8.0509,35.6577,0.3566,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_6,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,373.75,101.6,0.22743,0.97438,1.20181,0.23726999999999998,1.777903,4.258,7.5703,32.8374,0.3284,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_7,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,377.5,99.7,0.22516,0.99297,1.21814,0.23519,2.117214,4.258,9.0151,39.8987,0.399,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_8,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,378.11,100.16,0.2248,0.98842,1.21323,0.23478,2.066046,4.258,8.7972,39.0433,0.3904,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_9,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.95,93.22,0.22669999999999998,1.06202,1.28872,0.23742999999999997,2.085628,4.258,8.8806,39.4562,0.3946,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_10,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,363.18,100.94,0.23404,0.9808,1.21485,0.24395,2.234832,4.258,9.5159,42.117,0.4212,100,100,100,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_11,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,372.54,98.11,0.22816999999999998,1.00904,1.2372100000000001,0.23836,1.843444,4.24,7.8162,33.2578,0.3326,99,99,99,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_12,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.44,99.33,0.22701,0.99664,1.2236500000000001,0.23707999999999999,1.971726,4.24,8.3601,37.3693,0.3737,99,99,99,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_13,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,373.28,100.04,0.22771,0.98964,1.21735,0.23771,2.070814,4.24,8.7803,37.8053,0.3781,99,99,99,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_14,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,374.74,98.89,0.22682,1.00109,1.22791,0.23693,1.739456,4.24,7.3753,33.4972,0.335,99,99,99,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_15,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,376.27,100.46,0.22590000000000002,0.9854400000000001,1.2113399999999999,0.23585,1.721933,4.24,7.301,32.4544,0.3245,99,99,99,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_16,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,377.14,99.31,0.22538,0.99683,1.22221,0.23545,1.750593,4.229,7.4033,33.6769,0.3368,98,98,98,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_17,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,372.54,98.59,0.22816,1.00413,1.2322899999999999,0.2383,1.886995,4.229,7.9801,36.1893,0.3619,98,98,98,26.6,26.6,26.6,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_18,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,373.46,94.12,0.2276,1.0517999999999998,1.2794,0.23822,2.260464,4.225,9.5505,40.4449,0.4044,98,98,98,26.5,26.5,26.5,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_19,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,375.98,100.06,0.22608,0.98942,1.2155,0.23607,1.916281,4.225,8.0963,35.8837,0.3588,98,98,98,26.5,26.5,26.5,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_20,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,378.21,99.81,0.22474,0.99187,1.21661,0.23476,2.072193,4.225,8.755,38.7169,0.3872,98,98,98,26.5,26.5,26.5,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_21,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,372.93,101.64,0.22791999999999998,0.97399,1.20191,0.23775999999999997,2.012532,4.216,8.4848,38.6947,0.3869,97,97,97,26.5,26.5,26.5,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_22,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,375.81,99.83,0.22618000000000002,0.99166,1.2178399999999998,0.23620000000000002,1.959606,4.216,8.2617,35.6294,0.3563,97,97,97,26.5,26.5,26.5,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_23,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,371.95,96.97,0.22853,1.02089,1.24942,0.23884,1.876107,4.1925,7.8029,35.4037,0.354,97,97,97,25.8,26.5,26.44,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_24,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,376.33,98.69,0.22587000000000002,1.0031,1.2289700000000001,0.23600000000000002,1.968441,4.212,8.2911,36.9178,0.3692,97,97,97,26.3,26.3,26.3,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_25,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,375.18,98.49,0.22656,1.00522,1.2317799999999999,0.23671,2.122087,4.212,8.9382,37.8369,0.3784,97,97,97,26.3,26.3,26.3,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_26,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,367.22,98.96,0.23147,1.00038,1.23185,0.24157,2.150449,4.208,9.0491,40.0673,0.4007,96,96,96,26.0,26.0,26.0,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_27,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,377.94,93.7,0.22491,1.05651,1.28142,0.23558,1.993772,4.208,8.3898,34.8028,0.348,96,96,96,26.0,26.0,26.0,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_28,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,371.09,100.23,0.22905,0.98777,1.21682,0.23903,1.9833,4.208,8.3457,36.9659,0.3697,96,96,96,26.0,26.0,26.0,347.0,303.0,6.0,6.0,37.0
+run_0_repetition_29,DONE,qwen2-0_5b-instruct-q4_k_m.gguf,": How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How have you read or heard about it on the newspapers or TV in Sri Lanka? There have been numerous assassinations and explosions of ordigns reported recently. One of the",85,100,185,375.73,97.17,0.22622,1.0187899999999999,1.24501,0.23651,2.094636,4.1663,8.6037,40.1641,0.4016,96,96,96,25.7,26.0,25.95,347.0,303.0,6.0,6.0,37.0

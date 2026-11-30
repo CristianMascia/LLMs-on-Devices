@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.71,25.08,1.71003,3.9472600000000004,5.65729,1.7499,3.343256,4.1899,13.8924,121.601,1.216,100,100,100,27.8,28.2,28.04,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_1,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.39,26.38,1.72103,3.7526599999999997,5.47368,1.75894,3.220632,4.2066,13.4759,116.8667,1.1687,100,100,100,27.9,28.3,28.17,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_2,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.57,27.71,1.7148800000000002,3.57333,5.28821,1.7509700000000001,3.247725,4.2121,13.6199,116.5765,1.1658,100,100,100,28.0,28.2,28.15,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_3,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.44,27.72,1.71919,3.57124,5.290430000000001,1.75526,3.138123,4.2241,13.2137,115.3788,1.1538,100,100,100,28.2,28.3,28.29,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_4,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.55,27.5,1.71547,3.60059,5.31606,1.75184,3.255018,4.2376,13.7735,118.8971,1.189,100,100,100,28.3,28.4,28.39,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_5,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.68,27.89,1.71098,3.55017,5.26115,1.74684,3.256469,4.247,13.8302,120.9786,1.2098,100,100,100,28.2,28.2,28.2,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_6,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.48,27.41,1.718,3.61246,5.33046,1.7544899999999999,3.199705,4.244,13.5795,116.3175,1.1632,99,99,99,28.2,28.2,28.2,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_7,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.58,27.74,1.7145599999999999,3.56913,5.2837,1.7506099999999998,3.110055,4.239,13.1835,116.658,1.1666,99,99,99,28.3,28.3,28.3,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_8,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.59,27.91,1.7140499999999999,3.54686,5.26091,1.7498799999999999,3.325157,4.235,14.082,119.1846,1.1918,99,99,99,28.3,28.3,28.3,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_9,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.66,27.7,1.71178,3.57374,5.28552,1.74788,3.182138,4.214,13.4095,117.2418,1.1724,98,98,98,28.8,28.8,28.8,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_10,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.42,27.81,1.71994,3.55939,5.27933,1.75589,3.339737,4.214,14.0737,123.1049,1.231,98,98,98,28.8,28.8,28.8,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_11,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.03,27.78,1.73377,3.56356,5.29733,1.76977,3.200778,4.214,13.4881,117.852,1.1785,98,98,98,28.8,28.8,28.8,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_12,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.72,27.83,1.70953,3.55783,5.26736,1.74547,3.219466,4.221,13.5894,117.1923,1.1719,97,97,97,28.1,28.1,28.1,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_13,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.59,27.87,1.7141099999999998,3.5523200000000004,5.266430000000001,1.7499899999999997,3.184008,4.213,13.4142,118.4744,1.1847,97,97,97,28.1,28.1,28.1,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_14,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.67,27.81,1.71119,3.56012,5.271310000000001,1.74715,3.090229,4.212,13.016,114.9746,1.1497,97,97,97,28.2,28.2,28.2,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_15,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.5,27.85,1.71711,3.55421,5.271319999999999,1.75301,3.335548,4.209,14.0393,123.811,1.2381,96,96,96,28.1,28.1,28.1,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_16,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.69,27.99,1.7106199999999998,3.5365300000000004,5.2471499999999995,1.7463399999999998,3.311764,4.205,13.926,122.7028,1.227,96,96,96,28.3,28.3,28.3,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_17,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,46.38,27.72,1.83267,3.5718,5.4044799999999995,1.86875,3.271172,4.201,13.7422,121.6727,1.2167,96,96,96,28.2,28.2,28.2,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_18,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,47.95,27.36,1.7727899999999999,3.61835,5.39114,1.80934,3.292111,4.196,13.8137,119.4779,1.1948,95,95,95,28.7,28.7,28.7,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_19,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.54,27.77,1.7156300000000002,3.56506,5.28069,1.7516400000000003,3.173386,4.189,13.2933,118.5114,1.1851,95,95,95,28.6,28.6,28.6,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_20,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.46,27.73,1.7185599999999999,3.56989,5.28844,1.7546199999999998,3.273703,4.189,13.7135,121.9469,1.2195,95,95,95,28.6,28.6,28.6,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_21,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.59,26.41,1.7139000000000002,3.7485999999999997,5.4625,1.7517600000000002,3.351335,4.182,14.0153,124.7425,1.2474,94,94,94,28.5,28.5,28.5,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_22,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.56,27.75,1.71514,3.5669299999999997,5.28207,1.7511700000000001,3.217157,4.181,13.4509,118.7985,1.188,94,94,94,28.4,28.4,28.4,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_23,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.6,27.81,1.7138699999999998,3.5594099999999997,5.27328,1.7498199999999997,3.374,4.177,14.0932,124.0137,1.2401,94,94,94,28.4,28.4,28.4,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_24,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,48.56,26.22,1.75051,3.77515,5.52566,1.78864,3.195224,4.168,13.3177,119.4114,1.1941,93,93,93,28.5,28.5,28.5,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_25,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.47,27.6,1.71825,3.58759,5.30584,1.75449,3.161246,4.158,13.1445,114.7258,1.1473,93,93,93,28.9,28.9,28.9,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_26,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.59,27.52,1.71396,3.59741,5.31137,1.7503,3.17068,4.164,13.2027,116.1593,1.1616,92,92,92,28.7,28.7,28.7,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_27,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.14,27.78,1.72962,3.5639000000000003,5.29352,1.76562,3.22902,4.16,13.4327,118.8855,1.1889,92,92,92,28.6,28.6,28.6,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_28,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.39,27.59,1.72084,3.58882,5.30966,1.7570899999999998,3.15988,4.156,13.1325,116.481,1.1648,92,92,92,28.6,28.6,28.6,1743.0,1640.0,18.0,18.0,85.0
+run_0_repetition_29,DONE,Qwen2.5-3B-Instruct-IQ4_XS.gguf,"��好，这段意大利文翻译成英文是：
+
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.
+
+请注意，这段话中的“ordigni”在英文中翻译为“bombs”，这与原文的“esplosioni di ordigni”更接近",85,100,185,49.65,27.75,1.71186,3.56758,5.279439999999999,1.7479,3.280605,4.152,13.6211,119.8145,1.1981,91,91,91,28.5,28.5,28.5,1743.0,1640.0,18.0,18.0,85.0

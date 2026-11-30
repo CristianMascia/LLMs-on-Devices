@@ -1,0 +1,181 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,103.18,49.93,0.96915,1.98287,2.95202,0.98918,2.774146,4.292,11.9066,70.6211,0.7062,100,100,100,29.5,29.5,29.5,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_1,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,102.79,44.51,0.97288,2.22405,3.19694,0.99535,2.593037,4.277,11.0904,71.2977,0.713,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_2,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,104.78,54.5,0.9544,1.81635,2.77075,0.97275,2.860891,4.277,12.236,71.8798,0.7188,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_3,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,104.79,54.5,0.95429,1.81652,2.77081,0.97264,2.718521,4.277,11.6271,68.4107,0.6841,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_4,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.09,53.94,0.95153,1.8352899999999999,2.78682,0.97007,2.698625,4.277,11.542,66.7627,0.6676,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_5,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.46,53.33,0.9482200000000001,1.85626,2.80449,0.9669700000000001,2.68,4.277,11.4624,68.8454,0.6885,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_6,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.34,52.46,0.9493400000000001,1.8873,2.83665,0.9684,2.76225,4.277,11.8141,68.8406,0.6884,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_7,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.19,54.1,0.95064,1.82981,2.78046,0.9691200000000001,2.708254,4.277,11.5832,65.8384,0.6584,100,100,100,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_8,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,100.68,53.46,0.9932300000000001,1.852,2.84523,1.01194,2.66626,4.2108,11.1649,66.5527,0.6655,99,99,99,27.9,28.1,28.06,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_9,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.42,54.44,0.94856,1.8186600000000002,2.76722,0.96693,2.698145,4.247,11.459,67.0775,0.6708,99,99,99,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_10,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.39,53.94,0.94885,1.83526,2.78411,0.96739,2.766986,4.247,11.7514,68.4877,0.6849,99,99,99,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_11,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,102.58,53.29,0.97481,1.8576400000000002,2.8324499999999997,0.99357,2.879694,4.247,12.2301,70.7725,0.7077,99,99,99,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_12,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,102.19,53.92,0.9785900000000001,1.8359100000000002,2.8145100000000003,0.9971300000000001,2.818207,4.238,11.9436,70.6902,0.7069,98,98,98,28.7,28.7,28.7,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_13,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,104.37,53.51,0.95811,1.85027,2.80838,0.9768,2.705517,4.238,11.466,70.0078,0.7001,98,98,98,28.7,28.7,28.7,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_14,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,104.61,54.29,0.9559,1.82345,2.77935,0.97432,2.748026,4.238,11.6461,67.9348,0.6793,98,98,98,28.7,28.7,28.7,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_15,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,102.68,51.09,0.97389,1.93775,2.91164,0.99346,2.825414,4.238,11.9741,71.794,0.7179,98,98,98,28.7,28.7,28.7,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_16,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,104.75,53.71,0.95469,1.84328,2.79797,0.97331,2.718593,4.229,11.4969,66.443,0.6644,97,97,97,28.2,28.2,28.2,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_17,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.43,54.0,0.9485399999999999,1.83317,2.78171,0.9670599999999999,2.738251,4.229,11.5801,66.9162,0.6692,97,97,97,28.2,28.2,28.2,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_18,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.31,54.44,0.94962,1.81846,2.76808,0.96799,2.668072,4.229,11.2833,65.0348,0.6503,97,97,97,28.2,28.2,28.2,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_19,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,97.89,51.43,1.02158,1.92503,2.9466,1.0410199999999998,2.693284,4.229,11.3899,71.537,0.7154,97,97,97,28.2,28.2,28.2,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_20,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.11,54.44,0.95136,1.81862,2.76998,0.96973,2.631377,4.229,11.1281,64.7622,0.6476,97,97,97,28.2,28.2,28.2,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_21,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.48,53.54,0.94805,1.84921,2.79726,0.96673,2.763634,4.207,11.6266,67.4999,0.675,96,96,96,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_22,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,104.36,53.88,0.9581799999999999,1.8375599999999999,2.79574,0.9767399999999999,2.713454,4.207,11.4155,66.9921,0.6699,96,96,96,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_23,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.18,53.62,0.95078,1.84623,2.79701,0.96943,2.68474,4.207,11.2947,67.3053,0.6731,96,96,96,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_24,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,103.85,53.72,0.96292,1.84297,2.8058899999999998,0.98154,2.768828,4.206,11.6457,68.2706,0.6827,95,95,95,28.3,28.3,28.3,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_25,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.13,52.88,0.9511900000000001,1.87216,2.82335,0.9701000000000001,2.824221,4.1434,11.5522,66.8761,0.6688,95,95,95,27.8,28.3,28.16,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_26,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.15,53.93,0.9510299999999999,1.83568,2.7867100000000002,0.9695699999999999,2.838051,4.196,11.9085,66.9872,0.6699,95,95,95,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_27,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.21,54.16,0.95051,1.8278800000000002,2.77839,0.96897,2.651487,4.196,11.1256,66.1419,0.6614,95,95,95,28.8,28.8,28.8,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_28,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.1,51.84,0.95147,1.9095499999999999,2.8610100000000003,0.9707600000000001,2.797765,4.192,11.7282,68.3086,0.6831,94,94,94,28.0,28.0,28.0,3673.0,3541.0,64.0,64.0,68.0
+run_0_repetition_29,DONE,OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf,"
+As per the request, here is the translation of the provided Italian text into English:
+
+""How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago."" 
+
+Please note that the translation aims to convey the meaning accurately, but for precise and idiomatic expression in English",100,100,200,105.5,53.46,0.94789,1.85171,2.7996,0.9665900000000001,2.856356,4.192,11.9738,67.9988,0.68,94,94,94,28.0,28.0,28.0,3673.0,3541.0,64.0,64.0,68.0

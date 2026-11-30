@@ -1,0 +1,271 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,68.5,10.74,1.44529,9.21589,10.66118,1.53838,2.057038,4.2634,8.7584,194.1938,1.9419,100,100,100,29.5,29.5,29.5,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_1,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,67.19,10.81,1.4733800000000001,9.15571,10.62909,1.5658600000000003,1.90872,4.2501,8.1021,178.7605,1.7876,100,100,100,28.4,29.6,28.57,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_2,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,75.44,10.8,1.31226,9.169319999999999,10.48158,1.40488,1.838005,4.2743,7.8575,170.4169,1.7042,100,100,100,28.3,29.9,28.39,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_3,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,80.18,10.82,1.2346700000000002,9.15306,10.38772,1.3271300000000001,1.881723,4.2295,7.9401,171.0333,1.7103,100,100,100,28.3,29.1,28.6,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_4,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,80.02,10.85,1.2372100000000001,9.123040000000001,10.36025,1.32936,1.855749,4.268,7.9203,166.2253,1.6623,99,99,99,29.3,29.3,29.3,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_5,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,74.86,10.82,1.32243,9.150229999999999,10.47266,1.41486,1.920994,4.2294,8.1116,174.7653,1.7477,99,99,99,28.8,29.3,29.14,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_6,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,78.98,10.86,1.25356,9.11903,10.37259,1.34567,1.914507,4.2439,8.1218,174.1499,1.7415,98.12,98,99,28.1,29.1,28.22,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_7,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,84.75,10.82,1.1682000000000001,9.15154,10.31974,1.2606400000000002,1.927577,4.2488,8.1918,176.7764,1.7678,98,98,98,29.2,30.1,29.24,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_8,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,78.11,10.84,1.2674400000000001,9.136209999999998,10.403649999999999,1.35972,1.89667,4.1868,7.9173,171.5052,1.7151,98,98,98,28.3,29.2,28.65,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_9,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,78.92,10.83,1.25448,9.14119,10.39567,1.3468200000000001,1.930394,4.243,8.1907,179.2555,1.7926,97,97,97,28.4,28.4,28.4,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_10,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,80.08,10.83,1.23626,9.14024,10.3765,1.32859,1.876814,4.202,7.872,169.4714,1.6947,97,97,97,28.4,29.0,28.6,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_11,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,76.77,10.84,1.28963,9.13576,10.42539,1.38191,1.946047,4.233,8.2376,175.1912,1.7519,96,96,96,29.2,29.2,29.2,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_12,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,83.33,10.67,1.1881,9.27717,10.46527,1.28181,2.139892,4.216,9.0212,199.8991,1.999,96,96,96,29.4,30.7,29.51,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_13,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,77.33,10.76,1.28017,9.204270000000001,10.484440000000001,1.37314,2.050681,4.22,8.6539,182.3602,1.8236,95,95,95,29.8,29.8,29.8,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_14,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,75.56,10.82,1.3101800000000001,9.15223,10.46241,1.40263,1.976244,4.214,8.3279,182.7124,1.8271,95,95,95,29.9,29.9,29.9,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_15,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,77.09,10.76,1.28417,9.19909,10.48326,1.37709,2.151919,4.1678,8.9594,193.9157,1.9392,94.63,94,95,28.7,29.6,29.03,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_16,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,75.45,10.81,1.3121800000000001,9.16232,10.4745,1.40473,1.943992,4.2041,8.1726,173.7356,1.7374,94,94,94,28.6,29.8,28.68,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_17,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,81.86,10.74,1.20944,9.21468,10.42412,1.3025200000000001,1.984161,4.1935,8.3125,174.8462,1.7485,93.93,93,94,28.6,30.1,28.69,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_18,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,80.14,10.85,1.2353299999999998,9.12446,10.35978,1.3275,1.988528,4.1308,8.1894,171.2236,1.7122,93,93,93,28.5,29.5,28.89,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_19,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,82.46,10.82,1.20054,9.15394,10.35449,1.293,1.91821,4.18,8.0181,166.3867,1.6639,93,93,93,29.4,29.4,29.4,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_20,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,76.43,10.83,1.29523,9.13891,10.43414,1.38754,1.937614,4.1562,8.0417,169.4486,1.6945,92,92,92,29.2,29.2,29.2,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_21,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,81.82,10.84,1.2099300000000002,9.129850000000001,10.339780000000001,1.3021500000000001,1.932734,4.181,8.0808,171.1115,1.7111,92,92,92,29.2,29.2,29.2,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_22,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,83.91,10.82,1.17988,9.15276,10.33264,1.27233,1.934601,4.174,8.075,173.8109,1.7381,91,91,91,29.3,29.3,29.3,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_23,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,76.17,10.83,1.2997400000000001,9.14119,10.44093,1.3920800000000002,2.029098,4.171,8.4634,180.6317,1.8063,91,91,91,29.3,29.3,29.3,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_24,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,77.25,10.88,1.28152,9.09777,10.379290000000001,1.37342,1.947529,4.167,8.1154,173.7941,1.7379,91,91,91,29.4,29.4,29.4,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_25,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,78.57,10.86,1.25996,9.11864,10.37861,1.3520699999999999,1.924354,4.1339,7.9473,165.4896,1.6549,90,90,90,28.3,29.2,28.51,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_26,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,76.86,10.82,1.28805,9.146360000000001,10.43441,1.38044,1.944188,4.1008,7.954,168.1156,1.6812,90,90,90,28.1,29.1,28.32,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_27,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,82.11,10.84,1.20574,9.129760000000001,10.3355,1.29796,1.987556,4.155,8.2583,173.823,1.7382,89,89,89,28.3,28.3,28.3,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_28,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,83.11,10.85,1.19112,9.12216,10.31328,1.2832599999999998,1.94065,4.0915,7.9193,165.6638,1.6566,89,89,89,28.6,29.2,28.93,5259.0,5053.0,160.0,160.0,45.0
+run_0_repetition_29,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+The translation is accurate and preserves the meaning and tone of",99,100,199,73.96,10.85,1.3386300000000002,9.12825,10.46688,1.4308300000000003,1.953881,4.144,8.0969,173.7717,1.7377,88,88,88,28.8,28.8,28.8,5259.0,5053.0,160.0,160.0,45.0

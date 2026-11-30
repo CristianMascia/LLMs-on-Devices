@@ -1,0 +1,35 @@
+# Local experiment configuration and raw runner output
+experiment/config.ini
+experiment/results/
+
+# Regenerable analysis and figure outputs
+analysis/output/
+analysis/figures/output_figures/
+analysis/figures/output_tables/
+analysis/figures/data_figures.csv
+analysis/figures/similarity_pairs.csv
+
+# Model weights and build artifacts
+*.gguf
+models/
+*.ckpt
+*.h5
+*.pth
+*.pt
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+.env/
+*.log
+*.swp
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+temp/

@@ -1,0 +1,121 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,40.8,9.26,2.0589299999999997,10.69133,12.75025,2.1669199999999997,2.620224,4.2189,11.0273,307.5184,3.0752,100,100,100,29.3,29.5,29.43,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_1,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,51.53,9.25,1.63019,10.69701,12.327200000000001,1.73824,2.504812,4.2328,10.5959,292.247,2.9225,100,100,100,30.7,32.3,31.04,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_2,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,55.27,9.36,1.51993,10.57297,12.0929,1.62673,2.148719,4.25,9.1321,240.7153,2.4072,99,99,99,30.5,30.5,30.5,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_3,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,49.32,9.48,1.7030399999999999,10.43832,12.14136,1.8084799999999999,2.165408,4.2069,9.1029,238.9444,2.3894,99,99,99,30.6,31.3,30.85,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_4,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,59.24,9.54,1.4178499999999998,10.37684,11.794690000000001,1.5226699999999997,2.237787,4.236,9.4793,248.0882,2.4809,98,98,98,30.3,30.3,30.3,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_5,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,55.09,9.4,1.5248599999999999,10.52742,12.052280000000001,1.6312,2.336048,4.1499,9.6308,254.2526,2.5425,98,98,98,30.6,30.8,30.7,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_6,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,53.39,9.55,1.5732000000000002,10.364450000000001,11.93765,1.67789,2.033937,4.223,8.5893,218.7015,2.187,97,97,97,31.0,31.0,31.0,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_7,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,47.19,8.8,1.78007,11.25107,13.031139999999999,1.89372,2.824925,4.1605,11.7055,319.7806,3.1978,97,97,97,30.3,31.1,30.61,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_8,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,53.54,9.4,1.5689300000000002,10.53263,12.101569999999999,1.6753200000000001,2.304198,4.1909,9.6428,258.7706,2.5877,95.85,95,96,30.7,32.9,31.02,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_9,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,49.5,9.04,1.69698,10.956280000000001,12.653270000000001,1.80765,2.632696,4.1373,10.8717,298.285,2.9828,95,95,95,30.6,31.2,30.72,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_10,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,53.66,9.53,1.5653599999999999,10.38618,11.951540000000001,1.67027,2.257217,4.1492,9.3465,244.5706,2.4457,94.67,94,95,30.9,32.0,31.25,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_11,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,51.16,9.53,1.6420599999999999,10.39066,12.03272,1.7470199999999998,2.141843,4.189,8.9722,231.9028,2.319,94,94,94,30.8,30.8,30.8,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_12,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,52.88,9.61,1.58864,10.299,11.88764,1.6926700000000001,2.191971,4.1091,8.972,234.266,2.3427,93.56,93,94,30.7,31.1,30.87,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_13,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,52.26,9.55,1.60736,10.36131,11.96867,1.7120199999999999,2.031254,4.174,8.4785,215.5333,2.1553,93,93,93,31.1,31.1,31.1,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_14,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,55.14,9.61,1.5234,10.30609,11.82949,1.6275000000000002,2.149831,4.1297,8.861,227.2516,2.2725,92.48,92,93,30.2,30.2,30.2,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_15,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,53.38,9.57,1.57371,10.348469999999999,11.92218,1.67824,2.563541,4.1629,10.6762,287.0547,2.8705,91.97,91,92,30.1,33.4,30.21,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_16,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,52.15,8.99,1.6108,11.01551,12.62631,1.72207,3.197864,4.0983,13.0584,351.5994,3.516,91,91,91,30.4,30.9,30.56,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_17,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,52.14,9.46,1.61096,10.46669,12.07765,1.71668,2.410534,4.1203,9.9371,270.707,2.7071,90,90,90,31.9,33.2,32.19,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_18,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,52.89,9.11,1.58822,10.866340000000001,12.45457,1.69798,2.562081,4.0725,10.4128,279.1485,2.7915,90,90,90,30.7,31.8,30.84,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_19,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,55.35,9.42,1.5175,10.51431,12.03181,1.62371,2.151388,4.0879,8.7833,239.2546,2.3925,89,89,89,31.5,32.0,31.7,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_20,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,38.99,8.18,2.15429,12.102120000000001,14.25641,2.27653,3.521232,4.1243,14.5306,432.5328,4.3253,88,88,88,31.3,35.7,31.45,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_21,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,55.71,9.38,1.50776,10.55017,12.05793,1.61433,2.289775,4.063,9.285,247.1312,2.4713,87.31,87,88,31.7,32.8,32.04,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_22,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,47.94,9.01,1.75209,10.98583,12.73791,1.86306,2.89844,4.0873,11.789,324.2944,3.2429,87,87,87,31.2,33.3,31.67,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_23,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,44.66,9.02,1.88073,10.98049,12.86122,1.99164,2.763564,4.104,11.3417,330.3191,3.3032,86,86,86,32.3,32.3,32.3,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_24,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,33.37,9.43,2.51694,10.49774,13.01468,2.62298,2.733788,4.04,11.0263,328.5687,3.2857,85,85,85,31.9,32.6,32.28,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_25,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,50.06,8.63,1.67799,11.4672,13.145190000000001,1.7938200000000002,3.081411,4.0571,12.5175,360.5253,3.6053,84.82,84,85,31.8,34.7,32.33,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_26,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,50.3,9.53,1.66997,10.3877,12.05767,1.7749,2.295616,4.0233,9.2198,243.8574,2.4386,84,84,84,31.9,33.2,32.1,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_27,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,52.81,9.33,1.59059,10.60529,12.195879999999999,1.69771,2.539463,4.03,10.2076,273.1443,2.7314,83,83,83,31.5,32.5,31.86,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_28,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,54.77,9.25,1.53372,10.697239999999999,12.23097,1.64177,2.439477,4.067,9.9214,270.2241,2.7022,83,83,83,32.3,32.3,32.3,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_29,DONE,qwen2.5-3b-instruct-f16.gguf,"
+Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.
+footer
+This summary captures the key points: who created it (Tim Berners-Lee), when (1989), where (CERN), and its purpose (information sharing). It om",84,100,184,48.55,9.21,1.73024,10.750290000000001,12.48053,1.83883,2.781397,4.0233,11.1565,311.5469,3.1155,82,82,82,31.9,32.4,32.13,5985.0,5886.0,18.0,18.0,81.0

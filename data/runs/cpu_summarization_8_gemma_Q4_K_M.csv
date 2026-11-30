@@ -1,0 +1,661 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.4,6.85,6.34304,14.46043,20.80347,6.4891000000000005,2.694903,4.2249,11.4118,287.7439,2.8774,100.0,100,100,33.8,34.3,34.0,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_1,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.13,7.07,6.47371,13.99958,20.473290000000002,6.615119999999999,2.792203,4.259,11.892,319.4282,3.1943,100.0,100,100,33.7,33.7,33.7,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_2,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.38,7.72,6.351520000000001,12.819280000000001,19.1708,6.48101,3.241953,4.1704,13.5069,318.2018,3.182,99.51,99,100,33.8,34.2,33.99,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_3,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.3,7.14,6.38859,13.86,20.24859,6.5285899999999994,2.810328,4.241,11.9186,297.5954,2.976,99.0,99,99,34.4,34.4,34.4,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_4,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.31,7.75,6.3844899999999996,12.772219999999999,19.15672,6.5135,3.225614,4.1581,13.4025,317.2587,3.1726,98.0,98,98,33.9,34.3,34.09,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_5,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.89,6.79,6.5945,14.58831,21.18281,6.74186,2.827901,4.225,11.9479,331.9146,3.3191,98.0,98,98,34.5,34.5,34.5,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_6,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.98,6.91,6.54754,14.33217,20.87971,6.69231,2.745786,4.1311,11.3294,316.8644,3.1686,97.0,97,97,34.5,34.5,34.5,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_7,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.78,7.21,6.65277,13.73141,20.38418,6.79147,2.968782,4.1887,12.4512,322.5704,3.2257,95.82,95,96,34.6,37.2,35.05,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_8,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,11.5,6.76,7.3920900000000005,14.635549999999999,22.027630000000002,7.53992,2.788088,4.1092,11.4332,328.7143,3.2871,95.0,95,95,34.3,35.1,34.44,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_9,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.53,7.28,6.78144,13.59026,20.371689999999997,6.9187199999999995,2.878085,4.12,11.8435,335.6111,3.3561,94.56,94,95,34.3,36.0,35.06,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_10,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.88,5.35,6.5992299999999995,18.49526,25.09448,6.7860499999999995,2.467302,4.1652,10.2827,324.3108,3.2431,93.86,93,94,34.4,37.9,34.91,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_11,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.23,7.59,6.425,13.037889999999999,19.462889999999998,6.5567,3.14765,4.0599,12.7283,312.9471,3.1295,93.0,93,93,34.5,35.5,34.69,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_12,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.63,6.6,6.73173,14.99225,21.72398,6.88317,2.666378,4.1324,11.0342,321.495,3.2149,92.0,92,92,34.9,37.2,35.65,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_13,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,11.77,6.85,7.22408,14.44656,21.670650000000002,7.37,2.964825,4.159,12.3307,320.7667,3.2077,92.0,92,92,35.5,35.5,35.5,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_14,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.88,5.87,6.5973999999999995,16.87541,23.472810000000003,6.76786,2.921811,4.0631,11.8795,350.0157,3.5002,91.0,91,91,34.4,35.4,34.94,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_15,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.95,6.95,6.561850000000001,14.25007,20.811919999999997,6.70579,2.94038,4.1282,12.1539,333.7482,3.3375,89.86,89,90,35.7,38.1,36.03,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_16,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,11.13,5.85,7.6386,16.93434,24.57294,7.80965,2.838056,4.0406,11.4346,355.0141,3.5501,89.0,89,89,34.7,35.4,34.83,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_17,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.41,6.65,6.85173,14.88605,21.737779999999997,7.00209,2.993422,4.0512,12.1289,334.0268,3.3403,88.0,88,88,34.6,35.9,35.23,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_18,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.26,7.32,6.93098,13.52894,20.459919999999997,7.06764,3.018876,4.1178,12.4349,331.5644,3.3156,87.98,87,88,35.7,38.5,35.75,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_19,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.85,6.42,6.61686,15.429969999999999,22.046830000000003,6.77272,2.520282,4.0163,10.1099,295.9102,2.9591,87.0,87,87,34.8,35.2,34.92,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_20,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.07,6.93,6.5025699999999995,14.295110000000001,20.79768,6.64697,2.868806,4.0775,11.7137,293.8226,2.9382,86.0,86,86,35.5,36.9,35.82,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_21,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.4,7.12,6.34254,13.898819999999999,20.241349999999997,6.48293,3.147113,4.0096,12.5816,308.3788,3.0838,86.0,86,86,34.0,35.1,34.16,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_22,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.27,6.64,6.4055100000000005,14.91855,21.32405,6.5562000000000005,2.806994,4.0623,11.4178,294.7473,2.9475,84.72,84,85,34.1,36.5,34.77,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_23,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.98,7.02,6.547470000000001,14.10367,20.651130000000002,6.68993,2.918164,4.085,11.9207,320.0613,3.2006,84.0,84,84,34.9,34.9,34.9,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_24,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.09,6.98,6.495010000000001,14.18191,20.67692,6.638260000000001,3.023342,4.0067,12.1197,325.5995,3.256,83.56,83,84,34.1,35.3,34.63,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_25,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.4,7.99,6.342560000000001,12.38576,18.72832,6.467670000000001,3.462228,4.072,14.0982,325.186,3.2519,83.0,83,83,35.0,35.0,35.0,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_26,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.11,7.42,6.48353,13.35044,19.83397,6.61838,3.15059,3.9953,12.5971,304.2211,3.0422,82.0,82,82,34.9,35.3,35.07,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_27,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.06,6.39,7.046939999999999,15.48651,22.533450000000002,7.20337,2.810625,4.055,11.3971,327.3335,3.2733,81.0,81,81,35.1,35.1,35.1,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_28,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,13.35,6.74,6.36841,14.69828,21.066689999999998,6.51688,2.875619,3.9618,11.395,289.7958,2.898,80.4,80,81,34.5,34.8,34.62,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_29,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally. 
+ 
+Let me know if you'd like me to elaborate on any aspect of this.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ",85,100,185,12.87,6.87,6.606229999999999,14.41617,21.0224,6.751849999999999,3.041239,4.0304,12.2699,343.8921,3.4389,79.87,79,80,34.8,37.4,35.15,5776.0,5488.0,84.0,168.0,120.0

@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,430.19,43.44,0.19759000000000002,2.27876,2.47635,0.22061000000000003,1.326477,4.29,5.6906,46.7657,0.4677,100,100,100,26.5,26.5,26.5,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_1,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,385.96,43.89,0.22022999999999998,2.25568,2.47591,0.24300999999999998,1.313108,4.2363,5.5331,46.2321,0.4623,100,100,100,26.1,26.5,26.23,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_2,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,372.13,42.98,0.22841,2.3031599999999997,2.5315700000000003,0.25167,1.328893,4.21,5.5946,45.3941,0.4539,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_3,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,468.46,44.01,0.18144,2.24943,2.43088,0.20415999999999998,1.354735,4.21,5.7034,45.7624,0.4576,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_4,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,403.69,42.79,0.21056,2.31383,2.52439,0.23393,1.341705,4.21,5.6486,45.1978,0.452,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_5,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,389.85,44.26,0.21803,2.2369899999999996,2.45502,0.24063,1.291332,4.21,5.4365,44.2169,0.4422,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_6,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,399.61,42.88,0.21271,2.3089899999999997,2.5216999999999996,0.23603000000000002,1.318231,4.21,5.5498,44.4674,0.4447,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_7,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,436.13,44.59,0.19490000000000002,2.22016,2.4150500000000004,0.21733000000000002,1.341866,4.21,5.6493,45.1079,0.4511,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_8,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,437.47,43.02,0.1943,2.3014699999999997,2.49577,0.21755,1.304599,4.21,5.4924,43.879,0.4388,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_9,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,462.55,44.03,0.18375999999999998,2.24867,2.43244,0.20647,1.247515,4.21,5.252,42.2188,0.4222,100,100,100,26.1,26.1,26.1,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_10,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,441.55,43.03,0.1925,2.30071,2.49321,0.21574,1.32829,4.224,5.6107,44.8974,0.449,99,99,99,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_11,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,484.62,44.42,0.1754,2.2285,2.4039,0.19791,1.321742,4.224,5.583,44.3271,0.4433,99,99,99,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_12,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,432.34,42.83,0.1966,2.3116399999999997,2.50825,0.21995,1.255894,4.224,5.3049,42.5727,0.4257,99,99,99,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_13,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,481.56,44.69,0.17651,2.21549,2.3920100000000004,0.19889,1.404355,4.224,5.932,47.5209,0.4752,99,99,99,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_14,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,418.19,42.83,0.20326,2.3112,2.5144499999999996,0.22661,1.311995,4.219,5.5353,44.3794,0.4438,98,98,98,25.6,25.6,25.6,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_15,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,481.6,44.34,0.1765,2.23257,2.4090599999999998,0.19905,1.222236,4.219,5.1566,41.3625,0.4136,98,98,98,25.6,25.6,25.6,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_16,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,425.16,42.56,0.19992,2.32633,2.52625,0.22341999999999998,1.286777,4.219,5.4289,43.5142,0.4351,98,98,98,25.6,25.6,25.6,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_17,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,477.7,44.27,0.17794,2.23608,2.41401,0.20052999999999999,1.341649,4.219,5.6604,45.3492,0.4535,98,98,98,25.6,25.6,25.6,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_18,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,456.91,42.83,0.18603,2.3116,2.49763,0.20938,1.316673,4.219,5.555,44.5363,0.4454,98,98,98,25.6,25.6,25.6,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_19,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,486.95,43.97,0.17456,2.2517199999999997,2.42627,0.1973,1.345589,4.219,5.677,44.9956,0.45,98,98,98,25.6,25.6,25.6,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_20,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,439.04,42.74,0.19361,2.31608,2.50968,0.217,1.205349,4.201,5.0637,43.7617,0.4376,97,97,97,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_21,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,454.49,44.35,0.18702000000000002,2.23233,2.41935,0.20957000000000003,1.223655,4.201,5.1406,44.4832,0.4448,97,97,97,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_22,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,419.8,42.49,0.20247,2.32979,2.5322600000000004,0.226,1.298861,4.201,5.4565,47.7307,0.4773,97,97,97,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_23,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,453.39,44.21,0.18747,2.23951,2.42699,0.21009,1.314136,4.201,5.5207,46.9622,0.4696,97,97,97,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_24,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,430.67,42.95,0.19737000000000002,2.30486,2.50223,0.22065,1.369423,4.201,5.7529,45.6031,0.456,97,97,97,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_25,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,443.21,44.28,0.19178,2.23592,2.4276999999999997,0.21437,1.212467,4.192,5.0827,43.3147,0.4331,96,96,96,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_26,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,423.28,42.84,0.20081,2.31101,2.51183,0.22415,1.242456,4.192,5.2084,43.8816,0.4388,96,96,96,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_27,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,435.38,44.46,0.19523,2.2269099999999997,2.4221399999999997,0.21772,1.263324,4.192,5.2959,44.6873,0.4469,96,96,96,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_28,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,432.79,43.33,0.19640000000000002,2.28484,2.4812399999999997,0.21948,1.33386,4.192,5.5915,45.4464,0.4545,96,96,96,26.2,26.2,26.2,984.0,942.0,6.0,6.0,36.0
+run_0_repetition_29,DONE,qwen2-0_5b-instruct-f16.gguf,": How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago. 
+
+The text translates to English as follows:
+
+How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is",85,100,185,455.01,43.51,0.18681,2.2751300000000003,2.4619400000000002,0.20979,1.331742,4.172,5.556,47.4082,0.4741,95,95,95,26.3,26.3,26.3,984.0,942.0,6.0,6.0,36.0

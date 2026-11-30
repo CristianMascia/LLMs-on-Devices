@@ -1,0 +1,181 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,121.73,46.21,0.69829,2.14233,2.8406100000000003,0.71993,2.427633,4.276,10.3806,122.5296,1.2253,100.0,100,100,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_1,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,110.9,39.87,0.76649,2.4828200000000002,3.2493000000000003,0.79157,2.513048,4.276,10.7458,133.464,1.3346,100.0,100,100,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_2,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,96.44,45.96,0.8813500000000001,2.15394,3.03529,0.9031100000000001,2.331897,4.276,9.9712,129.7977,1.298,100.0,100,100,29.9,29.9,29.9,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_3,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,89.88,48.05,0.94567,2.06041,3.0060700000000002,0.96648,2.532668,4.257,10.7816,134.0046,1.34,100.0,100,100,28.6,28.6,28.6,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_4,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,110.14,48.76,0.77173,2.03025,2.80198,0.79224,2.384352,4.252,10.1383,118.4737,1.1847,100.0,100,100,29.2,29.2,29.2,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_5,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,108.54,46.54,0.7831,2.12705,2.9101500000000002,0.80459,2.319516,4.247,9.851,126.2822,1.2628,99.0,99,99,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_6,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,105.87,43.15,0.8029,2.29434,3.0972399999999998,0.8260799999999999,2.383753,4.242,10.1119,131.811,1.3181,99.0,99,99,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_7,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,96.95,47.5,0.87678,2.0840300000000003,2.96081,0.89783,2.276419,4.1809,9.4166,129.9414,1.2994,99.0,99,99,28.7,29.0,28.93,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_8,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,61.35,46.17,1.38548,2.14418,3.52966,1.40714,2.562677,4.1613,10.5956,149.8246,1.4982,98.0,98,98,28.5,29.0,28.71,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_9,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,68.74,42.4,1.23653,2.33518,3.5717,1.26012,2.588692,4.228,10.945,149.79,1.4979,98.0,98,98,29.4,29.4,29.4,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_10,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,65.31,48.32,1.30155,2.0490399999999998,3.35059,1.32225,2.545533,4.223,10.7498,144.3827,1.4438,97.0,97,97,28.8,28.8,28.8,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_11,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,116.85,48.15,0.72742,2.05587,2.78329,0.7481899999999999,2.406404,4.217,10.1478,116.4905,1.1649,97.0,97,97,29.5,29.5,29.5,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_12,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,116.12,43.94,0.73199,2.25329,2.9852800000000004,0.75475,2.386301,4.217,10.063,119.514,1.1951,97.0,97,97,29.5,29.5,29.5,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_13,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,99.76,47.9,0.8520700000000001,2.0668800000000003,2.9189499999999997,0.8729500000000001,2.467113,4.211,10.389,128.846,1.2885,96.0,96,96,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_14,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,108.44,48.37,0.78385,2.04672,2.8305700000000003,0.80452,2.442092,4.206,10.2714,128.0628,1.2806,96.0,96,96,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_15,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,105.43,46.74,0.80624,2.1180700000000003,2.9243099999999997,0.82763,2.496185,4.2028,10.4935,137.6095,1.3761,95.98,95,96,28.7,28.9,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_16,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,70.89,47.77,1.19909,2.07238,3.27147,1.2200199999999999,2.292177,4.1527,9.4529,144.1366,1.4414,95.0,95,95,28.4,28.6,28.52,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_17,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,106.76,47.04,0.7961699999999999,2.1046300000000002,2.9008000000000003,0.8174299999999999,2.360969,4.189,9.8901,116.8641,1.1686,95.0,95,95,29.1,29.1,29.1,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_18,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,114.8,46.91,0.74039,2.11031,2.85071,0.76171,2.430495,4.189,10.1813,124.396,1.244,95.0,95,95,29.1,29.1,29.1,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_19,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,77.0,49.09,1.10393,2.01682,3.12075,1.1243,2.591826,4.186,10.8494,137.1663,1.3717,94.0,94,94,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_20,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,118.16,40.03,0.71935,2.4731799999999997,3.19253,0.74433,2.307809,4.181,9.6489,117.7247,1.1772,94.0,94,94,29.0,29.0,29.0,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_21,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,118.34,46.08,0.7182999999999999,2.14821,2.8665100000000003,0.74,2.346623,4.181,9.8112,123.7617,1.2376,94.0,94,94,29.0,29.0,29.0,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_22,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,76.61,37.9,1.10949,2.6119899999999996,3.72148,1.1358700000000002,2.697198,4.172,11.2527,156.6984,1.567,93.0,93,93,29.0,29.0,29.0,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_23,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,94.17,48.39,0.90263,2.04609,2.94872,0.9233,2.495663,4.168,10.4019,133.339,1.3334,93.0,93,93,29.0,29.0,29.0,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_24,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,105.73,47.98,0.8039400000000001,2.0631999999999997,2.86714,0.8247800000000001,2.525055,4.1579,10.5011,119.6871,1.1969,92.0,92,92,28.8,29.0,28.81,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_25,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,115.61,48.39,0.73523,2.04586,2.7810900000000003,0.7559,2.299886,4.1256,9.416,121.584,1.2158,92.0,92,92,28.5,28.7,28.64,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_26,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,120.43,47.43,0.7058099999999999,2.08745,2.79326,0.7269,2.392554,4.104,9.7593,118.2312,1.1823,92.0,92,92,28.2,28.7,28.42,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_27,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,100.06,47.76,0.84948,2.07302,2.9225100000000004,0.87042,2.49351,4.15,10.3481,134.641,1.3464,91.0,91,91,28.7,28.7,28.7,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_28,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,119.95,48.96,0.7086399999999999,2.02223,2.73088,0.7290699999999999,2.504283,4.148,10.3878,119.4775,1.1948,91.0,91,91,28.8,28.8,28.8,180.0,111.0,6.0,6.0,62.0
+run_0_repetition_29,DONE,LFM2-8B-A1B-Q4_K_M.gguf," the World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he worked at CERN, near Geneva, Switzerland. He developed it to enable automatic information sharing among researchers across universities and scientific institutions worldwide.  
+  
+**Summary:**  
+Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists. His creation laid the foundation for modern internet-based communication.  
+  
+(Note: The summary captures the",85,100,185,78.03,41.41,1.08926,2.39049,3.47975,1.1134099999999998,2.614379,4.146,10.8392,143.5907,1.4359,90.0,90,90,28.2,28.2,28.2,180.0,111.0,6.0,6.0,62.0

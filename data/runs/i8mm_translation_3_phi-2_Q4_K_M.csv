@@ -1,0 +1,301 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,141.07,27.19,0.7018,3.64167,4.34347,0.73858,3.041095,4.2404,12.8542,110.0797,1.1008,100,100,100,28.0,28.2,28.16,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_1,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,144.87,27.46,0.68336,3.60576,4.28913,0.71978,3.008533,4.2465,12.7508,109.109,1.0911,100,100,100,28.0,28.0,28.0,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_2,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,145.26,27.61,0.68153,3.58509,4.26662,0.7177399999999999,2.803207,4.2606,11.9489,102.7031,1.027,100,100,100,28.0,28.0,28.0,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_3,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,145.68,27.23,0.67957,3.63633,4.3159,0.7163,3.260942,4.258,13.8851,117.5676,1.1757,100,100,100,27.9,27.9,27.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_4,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,138.61,27.62,0.71426,3.58412,4.29838,0.75046,2.9143,4.254,12.3974,105.3799,1.0538,100,100,100,27.8,27.8,27.8,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_5,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,134.67,27.35,0.7351599999999999,3.61957,4.35472,0.77172,3.108026,4.251,13.2122,111.5142,1.1151,100,100,100,27.9,27.9,27.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_6,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,139.45,27.82,0.7099099999999999,3.55912,4.26903,0.74586,3.071474,4.247,13.0446,110.1357,1.1014,100,100,100,27.9,27.9,27.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_7,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,145.24,27.25,0.68163,3.63238,4.314010000000001,0.71832,2.90705,4.227,12.2881,106.346,1.0635,99,99,99,28.8,28.8,28.8,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_8,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,144.72,26.62,0.6841,3.71866,4.40277,0.7216600000000001,2.987332,4.227,12.6275,108.13,1.0813,99,99,99,28.8,28.8,28.8,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_9,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,143.14,26.92,0.6916100000000001,3.67708,4.36869,0.72875,2.948249,4.227,12.4622,108.0575,1.0806,99,99,99,28.8,28.8,28.8,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_10,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,145.7,27.5,0.67949,3.60031,4.2798,0.71586,2.955478,4.229,12.4987,107.403,1.074,98,98,98,27.9,27.9,27.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_11,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,139.31,27.19,0.7106399999999999,3.6404,4.35105,0.7474099999999999,2.996567,4.219,12.6425,108.9374,1.0894,98,98,98,27.8,27.8,27.8,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_12,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,142.96,27.49,0.69249,3.60175,4.294239999999999,0.72887,2.862762,4.223,12.0894,103.9859,1.0399,98,98,98,28.1,28.1,28.1,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_13,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,139.76,27.4,0.7083400000000001,3.61373,4.32207,0.7448400000000001,3.161099,4.219,13.3367,114.1754,1.1418,97,97,97,28.1,28.1,28.1,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_14,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,144.28,27.28,0.68616,3.6284099999999997,4.31456,0.72281,3.02402,4.216,12.7493,108.6137,1.0861,97,97,97,28.2,28.2,28.2,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_15,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,142.58,27.8,0.6943400000000001,3.56112,4.25546,0.73031,3.064108,4.212,12.906,109.1236,1.0912,97,97,97,28.3,28.3,28.3,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_16,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,146.11,27.47,0.6775599999999999,3.60392,4.281479999999999,0.7139599999999999,3.074254,4.209,12.9395,107.9048,1.079,96,96,96,27.8,27.8,27.8,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_17,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,143.08,27.38,0.6919299999999999,3.61551,4.30744,0.7284499999999999,2.919055,4.205,12.2746,107.9506,1.0795,96,96,96,28.2,28.2,28.2,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_18,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,145.76,27.51,0.6792100000000001,3.5983400000000003,4.27755,0.7155600000000001,3.031368,4.202,12.7378,107.2797,1.0728,96,96,96,28.2,28.2,28.2,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_19,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,143.77,27.57,0.6885800000000001,3.5912100000000002,4.27979,0.7248500000000001,3.070175,4.196,12.8825,109.4102,1.0941,95,95,95,28.9,28.9,28.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_20,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,105.97,22.89,0.9341900000000001,4.3241499999999995,5.2583400000000005,0.97787,3.373663,4.196,14.1559,135.6187,1.3562,95,95,95,28.9,28.9,28.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_21,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,142.46,26.77,0.6949299999999999,3.6975700000000002,4.3925,0.7322799999999999,3.067253,4.196,12.8702,112.8005,1.128,95,95,95,28.9,28.9,28.9,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_22,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,143.95,27.61,0.68775,3.5862800000000004,4.27404,0.72398,3.141151,4.188,13.1551,111.1476,1.1115,94,94,94,28.0,28.0,28.0,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_23,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,140.96,27.56,0.70232,3.59218,4.29449,0.7386,3.088325,4.184,12.9216,110.2396,1.1024,94,94,94,28.3,28.3,28.3,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_24,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,139.87,21.66,0.7078099999999999,4.570399999999999,5.27822,0.75398,2.997294,4.18,12.5287,119.6175,1.1962,94,94,94,28.3,28.3,28.3,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_25,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,144.07,27.4,0.6871900000000001,3.61292,4.30011,0.7236800000000001,3.063537,4.175,12.7903,108.1493,1.0815,93,93,93,28.2,28.2,28.2,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_26,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,144.61,27.26,0.68459,3.63143,4.31601,0.7212700000000001,2.985451,4.172,12.4553,105.4139,1.0541,93,93,93,28.4,28.4,28.4,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_27,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,142.09,27.27,0.69674,3.62979,4.32653,0.7334,3.190555,4.168,13.2982,114.8097,1.1481,93,93,93,28.3,28.3,28.3,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_28,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,140.79,27.09,0.7031799999999999,3.65505,4.35823,0.7400999999999999,3.142094,4.164,13.0837,111.798,1.118,93,93,93,28.3,28.3,28.3,284.0,73.0,160.0,160.0,50.0
+run_0_repetition_29,DONE,phi-2.Q4_K_M.gguf," The translation is:
+
+He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow up exercises:
+
+1. What is the meaning of the word ordigni in the original text?
+- The word ordign",99,100,199,139.04,26.58,0.7120299999999999,3.7245100000000004,4.43654,0.7496499999999999,3.137446,4.161,13.0549,112.8839,1.1288,92,92,92,28.4,28.4,28.4,284.0,73.0,160.0,160.0,50.0

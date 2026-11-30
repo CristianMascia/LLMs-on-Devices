@@ -1,0 +1,121 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,52.31,9.32,1.62504,10.62204,12.24708,1.7323300000000001,2.127449,4.1882,8.8784,246.5401,2.4654,100,100,100,30.4,30.8,30.58,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_1,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,40.86,9.09,2.08031,10.892430000000001,12.97274,2.19033,2.893566,4.2417,12.2939,366.3449,3.6634,100,100,100,30.8,33.9,31.1,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_2,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,57.63,9.38,1.47489,10.55592,12.030809999999999,1.58152,2.382229,4.1861,9.951,261.9263,2.6193,99,99,99,30.5,30.7,30.55,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_3,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,52.06,9.56,1.6326500000000002,10.35751,11.99016,1.73727,2.180007,4.207,9.1669,243.7561,2.4376,98.72,98,99,30.6,32.1,31.01,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_4,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,54.63,9.0,1.55581,10.99606,12.551870000000001,1.66688,2.897802,4.23,12.2577,334.2079,3.3421,98,98,98,31.8,31.8,31.8,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_5,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,44.92,8.54,1.89222,11.59255,13.484770000000001,2.00932,3.072911,4.123,12.5216,351.8343,3.5183,97.51,97,98,31.5,31.8,31.65,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_6,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,53.09,9.48,1.60094,10.43769,12.03863,1.70637,2.089903,4.2099,8.7988,232.5008,2.325,96.97,96,97,31.4,34.0,31.46,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_7,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,42.6,9.22,1.99522,10.74277,12.73799,2.10373,2.991675,4.096,12.1948,357.4645,3.5746,96,96,96,31.0,31.1,31.03,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_8,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,52.61,9.52,1.61565,10.40258,12.018229999999999,1.72073,2.640176,4.1598,10.9616,303.982,3.0398,95,95,95,32.1,33.4,32.51,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_9,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,35.59,8.86,2.38852,11.179559999999999,13.56807,2.50144,2.602442,4.1753,10.8653,332.5935,3.3259,95,95,95,31.4,32.6,31.42,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_10,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,52.77,9.45,1.61069,10.472809999999999,12.0835,1.71648,2.105572,4.1315,8.6869,232.3751,2.3238,94,94,94,31.9,32.3,32.04,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_11,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,51.68,9.53,1.64482,10.38497,12.0298,1.74972,2.161764,4.1502,8.9697,231.3519,2.3135,93,93,93,31.1,33.2,31.39,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_12,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,38.88,9.09,2.18608,10.89344,13.07952,2.29611,2.828142,4.1114,11.6048,324.1001,3.241,93,93,93,30.8,30.9,30.82,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_13,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,51.49,9.51,1.6508,10.4079,12.0587,1.75593,2.179292,4.1251,8.9866,236.9082,2.3691,92,92,92,32.0,32.5,32.17,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_14,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,13.02,8.08,6.53076,12.25722,18.78798,6.65457,2.748768,4.156,11.4239,267.7523,2.6775,91,91,91,32.0,32.0,32.0,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_15,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,53.73,9.27,1.58193,10.6824,12.26433,1.6898300000000002,2.673999,4.141,11.073,310.376,3.1038,90,90,90,33.0,33.0,33.0,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_16,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,29.95,8.75,2.83783,11.31591,14.153739999999999,2.95213,3.154904,4.0352,12.6715,389.7286,3.8973,89,89,89,32.4,32.5,32.43,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_17,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,50.83,9.49,1.67228,10.42975,12.102030000000001,1.77763,2.30504,4.0845,9.3951,255.7004,2.557,88.67,88,89,33.3,33.7,33.43,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_18,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,53.73,9.47,1.5820999999999998,10.45911,12.04121,1.6877499999999999,2.127735,4.121,8.7684,234.6463,2.3465,88,88,88,32.9,32.9,32.9,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_19,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,36.36,8.59,2.33752,11.525709999999998,13.86323,2.4539400000000002,3.398618,4.0237,13.5306,375.7622,3.7576,87,87,87,31.3,31.8,31.56,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_20,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,58.63,9.62,1.44988,10.29003,11.73992,1.55382,2.215402,4.1058,9.0965,232.2344,2.3223,86.98,86,87,31.6,34.1,31.63,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_21,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,59.66,9.56,1.42482,10.353819999999999,11.778649999999999,1.5293999999999999,2.079677,4.0471,8.4002,216.1127,2.1611,86,86,86,31.4,31.5,31.44,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_22,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,45.93,8.87,1.8506300000000002,11.167159999999999,13.0178,1.9634300000000002,3.040916,4.0564,12.2882,336.1427,3.3614,85,85,85,31.0,33.2,31.34,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_23,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,54.11,9.49,1.5709300000000002,10.42858,11.99951,1.6762700000000001,2.500494,3.9413,9.8266,266.1942,2.6619,85,85,85,31.2,32.2,31.39,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_24,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,54.32,8.68,1.56473,11.40048,12.965209999999999,1.6798899999999999,3.058526,4.0443,12.2897,335.6025,3.356,84,84,84,31.0,32.2,31.41,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_25,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,53.26,9.27,1.59581,10.6739,12.26971,1.70363,2.30046,4.073,9.3698,249.9615,2.4996,83,83,83,31.3,32.6,31.3,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_26,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,52.22,9.54,1.62761,10.37627,12.003879999999999,1.73242,2.18024,4.0312,8.7743,230.7873,2.3079,82.49,82,83,31.6,32.0,31.8,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_27,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,53.29,9.57,1.5949200000000001,10.34899,11.94391,1.6994600000000002,2.231893,4.061,9.0637,232.2141,2.3221,82,82,82,31.8,31.8,31.8,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_28,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,42.15,8.79,2.01678,11.25934,13.27612,2.1305099999999997,3.042209,3.9817,12.0555,341.5885,3.4159,81,81,81,30.7,31.0,30.81,5985.0,5886.0,18.0,18.0,81.0
+run_0_repetition_29,DONE,qwen2.5-3b-instruct-f16.gguf,"
+As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament. 
+
+Note: The term ""assassinii"" is likely a typo for ""assassinations."" I've corrected it to ""assassinations"" in the translation. Additionally, ""esplosioni di ordigni",85,100,185,56.68,9.48,1.4996500000000001,10.43755,11.9372,1.60508,2.341749,4.02,9.4125,252.1937,2.5219,80.79,80,81,31.9,33.0,32.12,5985.0,5886.0,18.0,18.0,81.0

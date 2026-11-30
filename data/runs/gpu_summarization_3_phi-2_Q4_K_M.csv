@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,273.12,26.32,0.28558,3.76095,4.04654,0.32357,1.244365,4.307,5.3595,83.1176,0.8312,100,100,100,29.1,29.1,29.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_1,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,273.78,26.56,0.2849,3.7281,4.013,0.32255999999999996,1.191837,4.307,5.1332,82.8385,0.8284,100,100,100,29.1,29.1,29.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_2,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,270.3,26.27,0.28857,3.7682399999999996,4.05681,0.32663,1.224031,4.307,5.2719,82.8393,0.8284,100,100,100,29.1,29.1,29.1,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_3,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,273.71,26.41,0.28498,3.74826,4.03324,0.32284,1.205409,4.2791,5.1212,80.6181,0.8062,100,100,100,28.2,29.1,28.94,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_4,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,258.74,26.37,0.30146,3.75418,4.0556399999999995,0.33938,1.26507,4.24,5.3552,81.9754,0.8198,100,100,100,27.9,29.1,28.42,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_5,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,257.81,26.53,0.30255,3.73208,4.03464,0.34025,1.173249,4.255,4.9922,79.8272,0.7983,100,100,100,27.9,27.9,27.9,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_6,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,259.44,26.53,0.30065,3.73163,4.03228,0.33834,1.36151,4.253,5.7905,83.7224,0.8372,100,100,100,27.8,27.8,27.8,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_7,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,261.29,26.31,0.29852,3.76304,4.06156,0.33653,1.210707,4.249,5.1443,81.1709,0.8117,100,100,100,27.8,27.8,27.8,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_8,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,260.17,26.47,0.2998,3.7396700000000003,4.03947,0.33757000000000004,1.216857,4.2173,5.1076,82.3629,0.8236,99,99,99,27.9,28.7,28.55,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_9,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,271.6,26.34,0.28719,3.75867,4.04586,0.32516,1.306828,4.24,5.541,81.2289,0.8123,99,99,99,28.7,28.7,28.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_10,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,262.32,26.3,0.29734,3.76456,4.0619000000000005,0.33537,1.261284,4.24,5.3478,84.4473,0.8445,99,99,99,28.7,28.7,28.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_11,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,260.92,26.52,0.29894,3.73261,4.03155,0.33664,1.265082,4.24,5.3639,84.3153,0.8432,99,99,99,28.7,28.7,28.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_12,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,256.65,26.44,0.30392,3.74384,4.04776,0.34174000000000004,1.360543,4.226,5.7497,84.2821,0.8428,98,98,98,28.8,28.8,28.8,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_13,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,271.49,26.42,0.28731,3.747,4.0343,0.32516,1.260815,4.2138,5.2965,82.0554,0.8206,98,98,98,27.6,27.9,27.64,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_14,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,270.63,26.38,0.28820999999999997,3.75219,4.0404,0.32610999999999996,1.229793,4.223,5.1934,79.167,0.7917,98,98,98,28.6,28.6,28.6,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_15,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,270.72,26.41,0.28812,3.7481,4.03622,0.32598,1.240218,4.217,5.23,80.9409,0.8094,97,97,97,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_16,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,270.92,26.38,0.28791,3.7533000000000003,4.04121,0.32582,1.243401,4.217,5.2434,84.3331,0.8433,97,97,97,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_17,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,271.49,26.47,0.2873,3.7400100000000003,4.02731,0.32508,1.235838,4.217,5.2115,83.4118,0.8341,97,97,97,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_18,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,258.29,26.14,0.30198,3.78674,4.0887199999999995,0.34023000000000003,1.112406,4.1921,4.631,74.0113,0.7401,97,97,97,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_19,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,258.39,26.33,0.30187,3.75929,4.06117,0.33984000000000003,1.298324,4.212,5.4685,87.004,0.87,96,96,96,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_20,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,262.83,26.45,0.29677,3.7429,4.03967,0.33458,1.421124,4.212,5.9858,87.763,0.8776,96,96,96,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_21,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,274.36,26.49,0.2843,3.737,4.0213,0.32205,1.202081,4.212,5.0632,78.9175,0.7892,96,96,96,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_22,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,273.14,26.4,0.28556,3.7502600000000004,4.03582,0.32344,1.255534,4.212,5.2883,81.8396,0.8184,96,96,96,27.7,27.7,27.7,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_23,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,272.55,26.17,0.28618,3.78231,4.06849,0.32439,1.235834,4.1668,5.1206,78.9029,0.789,95,95,95,27.7,28.3,28.18,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_24,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,259.3,26.32,0.30081,3.76124,4.06204,0.33880000000000005,1.204633,4.193,5.051,79.6512,0.7965,95,95,95,28.6,28.6,28.6,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_25,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,270.72,26.35,0.28812,3.75775,4.04587,0.32608,1.318616,4.193,5.529,82.654,0.8265,95,95,95,28.6,28.6,28.6,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_26,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,265.17,26.41,0.29414999999999997,3.74814,4.04229,0.33200999999999997,1.175854,4.193,4.9304,76.8079,0.7681,95,95,95,28.6,28.6,28.6,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_27,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,261.49,26.33,0.29829,3.76029,4.05858,0.33627,1.145037,4.188,4.7954,77.4745,0.7747,94,94,94,27.5,27.5,27.5,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_28,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,261.5,26.24,0.29828,3.7726599999999997,4.07094,0.33638999999999997,1.237315,4.1515,5.0884,80.2916,0.8029,94,94,94,27.5,27.6,27.53,1790.0,1585.0,160.0,160.0,45.0
+run_0_repetition_29,DONE,phi-2.Q4_K_M.gguf," The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.
+
+The Web made it possible for scientists to quickly and easily share large amounts of data and collaborate on projects. This was a significant development, as it allowed scientists to work together more efficiently and effectively.
+
+Since its creation, the Web has grown to become an essential part of modern life",78,100,178,262.93,26.44,0.29666000000000003,3.74453,4.04119,0.33448000000000006,1.166105,4.1566,4.8396,78.8429,0.7884,94,94,94,27.4,28.6,27.8,1790.0,1585.0,160.0,160.0,45.0

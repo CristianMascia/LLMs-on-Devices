@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.85,11.1,5.28238,8.92285,14.20523,5.37251,3.404257,4.281,14.5736,262.1014,2.621,100.0,100,100,30.3,30.3,30.3,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_1,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.94,10.12,5.252800000000001,9.782459999999999,15.03527,5.351610000000001,3.06094,4.2305,12.9797,251.4091,2.5141,100.0,100,100,30.2,31.9,30.55,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_2,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,13.49,9.21,6.5972,10.752799999999999,17.35,6.70581,3.15198,4.138,13.0257,280.8339,2.8083,100.0,100,100,30.4,31.5,30.68,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_3,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.88,10.99,5.27106,9.008280000000001,14.27934,5.36205,3.45459,4.253,14.6924,266.3164,2.6632,99.0,99,99,31.8,31.8,31.8,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_4,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.87,9.89,5.2755600000000005,10.01162,15.287180000000001,5.376690000000001,3.081467,4.2197,13.026,248.9289,2.4893,98.77,98,99,31.4,32.7,31.7,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_5,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.88,9.62,5.27343,10.289530000000001,15.562959999999999,5.37736,2.913308,4.1175,11.942,236.9013,2.369,98.0,98,98,31.2,32.5,31.52,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_6,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.87,9.83,5.276,10.06975,15.34574,5.3777099999999995,3.092207,4.231,13.0831,254.1528,2.5415,98.0,98,98,32.2,32.2,32.2,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_7,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.01,8.61,5.55892,11.497860000000001,17.05678,5.675059999999999,2.708377,4.1852,11.356,264.0556,2.6406,97.0,97,97,32.9,33.0,32.94,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_8,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.79,10.83,5.30016,9.14545,14.44561,5.39254,3.446723,4.221,14.5486,269.1362,2.6914,96.0,96,96,32.4,32.4,32.4,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_9,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.88,10.86,5.2716899999999995,9.118780000000001,14.39046,5.3637999999999995,3.449703,4.215,14.5405,265.809,2.6581,96.0,96,96,32.6,32.6,32.6,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_10,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.51,10.83,5.39093,9.14134,14.53227,5.48327,3.465498,4.1569,14.3845,266.2546,2.6625,95.0,95,95,32.1,32.9,32.33,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_11,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.78,10.42,5.30446,9.49772,14.80218,5.400399999999999,3.185646,4.0615,12.8711,243.4642,2.4346,95.0,95,95,31.8,32.4,31.93,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_12,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.86,10.94,5.2797,9.04665,14.32635,5.37108,3.395316,4.196,14.2467,270.4836,2.7048,94.0,94,94,32.8,32.8,32.8,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_13,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.57,10.07,5.37273,9.835870000000002,15.2086,5.47208,3.014894,4.1623,12.5574,241.3859,2.4139,93.0,93,93,32.0,33.6,32.33,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_14,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.8,9.95,5.29667,9.94881,15.245479999999999,5.3971599999999995,3.060489,4.0674,12.4096,239.8792,2.3988,93.0,93,93,31.7,33.1,32.09,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_15,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.9,10.02,5.2670699999999995,9.88495,15.15203,5.3669199999999995,3.05015,4.177,12.7405,244.7358,2.4474,92.0,92,92,32.7,32.7,32.7,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_16,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.88,10.02,5.27225,9.88453,15.156780000000001,5.37209,3.157491,4.1478,13.1085,250.5573,2.5056,91.83,91,92,31.9,33.7,32.2,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_17,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.81,9.51,5.29525,10.410680000000001,15.70593,5.40041,2.97293,4.0588,12.039,237.4668,2.3747,91.0,91,91,31.8,32.9,32.14,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_18,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.82,10.05,5.29063,9.84947,15.1401,5.3901200000000005,3.106261,4.16,12.922,250.7212,2.5072,91.0,91,91,32.6,32.6,32.6,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_19,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.89,10.97,5.27011,9.026860000000001,14.29698,5.3612899999999994,3.595601,4.1318,14.8512,271.4057,2.7141,90.0,90,90,32.0,33.6,32.2,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_20,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.18,6.28,5.49908,15.76603,21.26511,5.65833,2.618066,4.0115,10.4907,290.4356,2.9044,89.0,89,89,32.5,33.1,32.65,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_21,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.64,9.59,5.3486899999999995,10.32391,15.672600000000001,5.45297,3.003572,4.1289,12.4105,257.7495,2.5775,88.92,88,89,33.5,34.9,33.61,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_22,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.11,9.18,5.5243199999999995,10.78674,16.31106,5.633279999999999,3.114434,4.0363,12.5574,257.8556,2.5786,88.0,88,88,32.8,33.7,33.15,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_23,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.67,9.55,5.337770000000001,10.3716,15.709370000000002,5.4425300000000005,3.053676,4.118,12.575,246.5214,2.4652,87.0,87,87,33.6,33.6,33.6,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_24,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.21,9.09,5.4902299999999995,10.88874,16.37897,5.600219999999999,3.172802,4.0966,13.0074,266.2982,2.663,86.82,86,87,33.0,34.6,33.29,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_25,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.38,10.71,5.43191,9.24779,14.6797,5.525320000000001,3.360292,3.9881,13.329,266.9202,2.6692,86.0,86,86,32.6,33.9,32.97,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_26,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.54,10.74,5.37972,9.218620000000001,14.59834,5.47284,3.261371,4.102,13.3781,263.8314,2.6383,85.0,85,85,33.6,33.6,33.6,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_27,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.68,10.81,5.33572,9.15838,14.4941,5.42823,3.532727,4.0646,14.3515,266.4763,2.6648,84.8,84,85,33.1,34.2,33.32,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_28,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.45,10.77,5.41024,9.195409999999999,14.60564,5.50312,3.563974,3.984,14.1401,267.7405,2.6774,84.0,84,84,32.6,33.3,32.82,4873.0,4685.0,64.0,64.0,124.0
+run_0_repetition_29,DONE,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,"Here is the translation of the text:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago. 
+
+Note: The translation is quite literal, but the sentence ""Una delle vittime più recenti è stato Kumar Ponnambalam"" could be translated as ""One of the most recent victims",89,100,189,16.76,10.25,5.308949999999999,9.65633,14.96527,5.40649,3.256302,4.087,13.3085,251.4029,2.514,84.0,84,84,33.4,33.4,33.4,4873.0,4685.0,64.0,64.0,124.0

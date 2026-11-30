@@ -1,0 +1,271 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.84,10.97,4.51121,9.023430000000001,13.53464,4.60236,3.516983,4.27,15.0175,264.7809,2.6478,100.0,100,100,31.6,31.6,31.6,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_1,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.87,11.96,4.5056400000000005,8.28066,12.786290000000001,4.5892800000000005,3.451485,4.2525,14.6771,251.0506,2.5105,100.0,100,100,31.4,33.2,31.5,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_2,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.05,10.82,4.461180000000001,9.15096,13.61214,4.553610000000001,2.972101,4.1635,12.3509,225.5314,2.2553,100.0,100,100,31.5,32.3,31.87,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_3,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.86,11.12,4.50807,8.89965,13.40772,4.59797,3.203421,4.242,13.5889,242.0152,2.4202,99.0,99,99,31.2,31.2,31.2,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_4,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.93,12.15,4.4905100000000004,8.1502,12.6407,4.57284,3.273893,4.239,13.878,240.5953,2.406,99.0,99,99,32.1,32.1,32.1,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_5,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.87,12.15,4.5051000000000005,8.14916,12.65426,4.58741,3.351929,4.1962,14.0492,241.7443,2.4174,98.0,98,98,31.4,32.5,31.62,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_6,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.18,12.3,4.43103,8.04679,12.47782,4.512309999999999,3.402867,4.1213,13.9518,234.0601,2.3406,97.0,97,97,31.0,31.5,31.17,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_7,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.19,12.38,4.42945,7.995760000000001,12.42521,4.51022,3.370381,4.217,14.2129,238.2473,2.3825,97.0,97,97,31.8,31.8,31.8,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_8,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.29,11.79,4.40703,8.398729999999999,12.80576,4.49187,3.421499,4.214,14.4182,242.196,2.422,96.0,96,96,31.8,31.8,31.8,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_9,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.17,12.3,4.43373,8.04735,12.48108,4.51502,3.485136,4.1754,14.5405,239.4399,2.3944,95.82,95,96,31.2,32.2,31.37,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_10,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.27,11.52,4.411359999999999,8.59045,13.001809999999999,4.498129999999999,3.471111,4.105,14.1885,243.0034,2.43,95.0,95,95,30.8,32.0,31.26,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_11,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.29,12.21,4.40564,8.105640000000001,12.511280000000001,4.48752,3.459244,4.196,14.515,243.9779,2.4398,95.0,95,95,31.7,31.7,31.7,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_12,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.21,11.62,4.42557,8.51937,12.94494,4.51162,3.163717,4.189,13.2528,230.4561,2.3046,94.0,94,94,31.9,31.9,31.9,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_13,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.19,11.74,4.4305200000000005,8.43591,12.86642,4.5157300000000005,3.470824,4.1432,14.3694,250.3049,2.503,93.77,93,94,31.1,32.0,31.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_14,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.08,12.43,4.45453,7.9630600000000005,12.41759,4.53496,3.505575,4.0623,14.166,233.0834,2.3308,93.0,93,93,30.7,32.0,31.13,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_15,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,17.96,11.47,4.73245,8.63437,13.36682,4.81967,3.359915,4.171,14.0142,271.5235,2.7152,93.0,93,93,32.3,32.3,32.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_16,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.02,11.95,4.46904,8.2834,12.75244,4.552709999999999,3.464326,4.164,14.4255,246.4653,2.4647,92.0,92,92,32.3,32.3,32.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_17,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.22,12.39,4.42244,7.99134,12.413780000000001,4.50316,3.419431,4.0951,13.9616,235.2132,2.3521,91.0,91,91,31.8,32.3,32.12,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_18,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.23,12.22,4.41906,8.10365,12.52272,4.50092,3.466302,4.153,14.3956,241.782,2.4178,91.0,91,91,31.8,31.8,31.8,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_19,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.92,12.32,4.49366,8.03649,12.530149999999999,4.57484,3.469827,4.147,14.3894,243.5587,2.4356,90.0,90,90,31.3,31.3,31.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_20,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.3,12.45,4.40482,7.95217,12.35699,4.48514,3.430956,4.139,14.2007,233.8268,2.3383,90.0,90,90,31.3,31.3,31.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_21,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.13,12.3,4.44404,8.04818,12.49222,4.52533,3.371541,4.0713,13.6826,241.3149,2.4131,89.0,89,89,31.7,32.2,32.03,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_22,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.13,11.56,4.443770000000001,8.56566,13.00943,4.530290000000001,3.227676,4.0733,13.1115,233.1559,2.3316,89.0,89,89,30.9,32.3,31.18,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_23,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.81,12.03,4.5190600000000005,8.228159999999999,12.747209999999999,4.60217,3.298586,4.124,13.6034,238.1299,2.3813,88.0,88,88,31.8,31.8,31.8,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_24,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.33,12.36,4.39828,8.01123,12.409510000000001,4.4792,3.51717,4.118,14.4837,238.9475,2.3895,87.0,87,87,31.2,31.2,31.2,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_25,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.19,12.34,4.42979,8.02408,12.45386,4.51084,3.448075,4.0358,13.8628,235.8806,2.3588,87.0,87,87,31.4,32.0,31.76,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_26,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.23,12.34,4.4213000000000005,8.02006,12.441370000000001,4.5023100000000005,3.504122,4.108,14.3949,241.6703,2.4167,86.0,86,86,31.3,31.3,31.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_27,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.99,11.92,4.475239999999999,8.30466,12.7799,4.55913,3.374755,4.1,13.8365,245.2186,2.4522,86.0,86,86,32.0,32.0,32.0,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_28,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,18.51,10.89,4.5912299999999995,9.08679,13.67802,4.683019999999999,3.462068,4.0824,14.1469,260.8658,2.6087,85.0,85,85,31.2,33.4,31.36,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_29,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is a summary of the text:
+
+The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide. 
+
+(Note: I condensed the text into a single sentence while keeping the essential information.) 
+
+Alternatively, here is a more detailed summary:
+
+In 1989, British scientist Tim Berners-Lee invented the World Wide Web (WWW) at CERN in Switzerland. His goal was to",85,100,185,19.04,12.35,4.4640200000000005,8.01592,12.479940000000001,4.54499,3.509181,4.0025,13.9836,242.8033,2.428,84.0,84,84,31.3,32.4,31.81,3923.0,3735.0,64.0,64.0,124.0

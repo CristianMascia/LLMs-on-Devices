@@ -1,0 +1,121 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,133.15,25.67,0.63836,3.85638,4.49474,0.6773100000000001,2.909764,4.1899,12.0368,110.1462,1.1015,100.0,100,100,29.0,29.7,29.39,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_1,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,136.58,26.31,0.6223500000000001,3.76329,4.38564,0.6603600000000001,2.964685,4.1819,12.2359,109.8252,1.0983,100.0,100,100,28.8,29.3,29.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_2,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,137.51,26.22,0.6181599999999999,3.77568,4.39384,0.6562999999999999,2.959757,4.1852,12.2545,109.7825,1.0978,100.0,100,100,28.6,29.1,28.92,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_3,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,137.2,26.12,0.61953,3.79056,4.41009,0.6578200000000001,2.905206,4.19,12.0646,108.0998,1.081,100.0,100,100,28.6,28.8,28.74,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_4,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,136.79,25.98,0.62137,3.81134,4.43271,0.65987,3.015852,4.1972,12.5647,112.5269,1.1253,100.0,100,100,28.5,28.8,28.72,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_5,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,135.88,26.18,0.6255299999999999,3.78155,4.40709,0.6637299999999999,2.921164,4.1992,12.1918,111.6299,1.1163,100.0,100,100,28.5,28.9,28.8,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_6,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,137.9,24.89,0.61641,3.97811,4.59452,0.65659,3.02409,4.1994,12.6408,115.8424,1.1584,99.0,99,99,28.3,28.7,28.61,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_7,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.62,26.38,0.61318,3.75217,4.36535,0.65108,3.052392,4.2005,12.7742,116.4446,1.1644,99.0,99,99,28.3,28.6,28.54,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_8,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,131.72,26.25,0.6452899999999999,3.7714600000000003,4.41675,0.6833899999999999,2.967987,4.203,12.4267,111.9895,1.1199,98.84,98,99,28.3,28.4,28.38,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_9,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,139.11,26.24,0.6110099999999999,3.773,4.38401,0.6491199999999999,2.883654,4.2067,12.0991,110.2957,1.103,98.0,98,98,28.2,28.3,28.29,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_10,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,137.49,26.17,0.61821,3.78354,4.40175,0.6564300000000001,2.9636,4.2124,12.4601,111.7242,1.1172,98.0,98,98,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_11,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,124.2,26.16,0.6844,3.78416,4.46856,0.72262,2.972661,4.2117,12.5087,113.2202,1.1322,98.0,98,98,28.1,28.2,28.11,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_12,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.34,25.94,0.61441,3.81642,4.43083,0.65296,2.952295,4.2148,12.4407,113.6435,1.1364,97.0,97,97,28.1,28.2,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_13,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.31,25.71,0.61456,3.8501399999999997,4.4647,0.65345,2.824174,4.218,11.9124,108.0939,1.0809,97.0,97,97,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_14,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.41,26.1,0.6141,3.79265,4.40675,0.6524099999999999,3.102304,4.214,13.0731,118.7451,1.1875,97.0,97,97,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_15,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,139.22,25.85,0.61053,3.83042,4.44095,0.64922,2.991822,4.21,12.5956,113.1148,1.1311,96.0,96,96,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_16,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.62,26.06,0.61317,3.79947,4.412640000000001,0.65155,3.10818,4.21,13.0854,118.4003,1.184,96.0,96,96,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_17,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.78,20.6,0.6124700000000001,4.80625,5.41872,0.66102,3.150579,4.21,13.2639,132.6526,1.3265,96.0,96,96,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_18,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,131.56,26.25,0.64611,3.77159,4.4177,0.68421,2.97599,4.199,12.4962,113.2406,1.1324,95.0,95,95,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_19,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,139.07,25.62,0.6112000000000001,3.86372,4.47492,0.6502300000000001,3.068216,4.199,12.8834,118.689,1.1869,95.0,95,95,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_20,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.98,25.46,0.6115900000000001,3.8880500000000002,4.49965,0.6508600000000001,2.940604,4.199,12.3476,112.8466,1.1285,95.0,95,95,28.2,28.2,28.2,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_21,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,137.26,21.71,0.61924,4.5602,5.17944,0.6653,2.988361,4.189,12.5182,125.039,1.2504,94.0,94,94,28.0,28.0,28.0,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_22,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.31,26.13,0.61458,3.78822,4.4028,0.65284,3.004422,4.182,12.5645,112.4404,1.1244,94.0,94,94,28.3,28.3,28.3,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_23,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,139.05,26.18,0.6113,3.78221,4.39351,0.6495,3.029789,4.182,12.6706,113.4945,1.1349,94.0,94,94,28.3,28.3,28.3,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_24,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,134.34,26.09,0.6327200000000001,3.79442,4.4271400000000005,0.67105,2.91244,4.177,12.1653,110.2098,1.1021,93.0,93,93,27.9,27.9,27.9,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_25,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,134.63,22.22,0.63136,4.45563,5.08699,0.67637,3.252166,4.172,13.568,134.7532,1.3475,93.0,93,93,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_26,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,131.69,25.99,0.64548,3.80843,4.4539,0.6839500000000001,3.140542,4.168,13.0898,117.2072,1.1721,93.0,93,93,28.3,28.3,28.3,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_27,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,138.76,26.12,0.6125499999999999,3.79009,4.40264,0.6508299999999999,3.044648,4.166,12.684,115.4766,1.1548,92.0,92,92,28.1,28.1,28.1,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_28,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,135.26,25.76,0.62842,3.84351,4.47193,0.6672399999999999,3.159665,4.162,13.1505,119.2805,1.1928,92.0,92,92,28.0,28.0,28.0,347.0,244.0,18.0,18.0,85.0
+run_0_repetition_29,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago. 
+
+Note: The term ""esplosioni di ordigni"" is translated as ""explosions of explosives"" to maintain the meaning and clarity of the original text. ""Ordigni"" refers to explosive devices or bombs",85,100,185,139.13,26.29,0.61094,3.7655100000000004,4.37645,0.64898,3.011071,4.159,12.523,112.8418,1.1284,92.0,92,92,27.9,27.9,27.9,347.0,244.0,18.0,18.0,85.0

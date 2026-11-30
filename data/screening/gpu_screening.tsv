@@ -1,0 +1,21 @@
+model	exit	offload	pp128_tps	tg32_tps
+qwen2-0_5b-instruct-q4_k_m.gguf	0	25/25	271.42 ± 0.00	27.72 ± 0.00
+qwen2.5-1.5b-instruct-q4_k_m.gguf	0	29/29	422.38 ± 0.00	23.66 ± 0.00
+phi-2.Q4_K_M.gguf	0	33/33	309.93 ± 0.00	26.02 ± 0.00
+qwen2.5-3b-instruct-q4_k_m.gguf	0	37/37	240.65 ± 0.00	15.04 ± 0.00
+OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf	0	17/17	122.58 ± 0.00	28.38 ± 0.00
+qwen2.5-7b-instruct-q4_k_m.gguf	0	29/29	129.82 ± 0.00	11.93 ± 0.00
+Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf	0	33/33	60.85 ± 0.00	7.00 ± 0.00
+gemma-2-9b-it-Q4_K_M.gguf	0	43/43	43.00 ± 0.00	5.30 ± 0.00
+Qwen2-0.5b-instruct-iq4_xs.gguf	0	25/25	200.49 ± 0.00	7.77 ± 0.00
+Qwen2.5-1.5B-Instruct-IQ4_XS.gguf	0	29/29	35.84 ± 0.00	13.72 ± 0.00
+Phi-2-iq4_xs.gguf	0	33/33	21.56 ± 0.00	7.25 ± 0.00
+Qwen2.5-3B-Instruct-IQ4_XS.gguf	0	37/37	20.31 ± 0.00	8.31 ± 0.00
+OLMoE-1B-7B-0125-Instruct-i1-IQ4_XS.gguf	0	17/17	54.08 ± 0.00	18.26 ± 0.00
+Qwen2.5-7B-Instruct-IQ4_XS.gguf	0	29/29	8.27 ± 0.00	5.59 ± 0.00
+Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf	0	33/33	7.73 ± 0.00	4.36 ± 0.00
+gemma-2-9b-it-IQ4_XS.gguf	0	43/43	5.77 ± 0.00	2.62 ± 0.00
+granite-4.0-h-tiny-Q4_K_M.gguf	0	41/41	89.55 ± 0.00	11.77 ± 0.00
+LFM2-8B-A1B-Q4_K_M.gguf	0	25/25	182.70 ± 0.00	35.02 ± 0.00
+granite-4.0-h-tiny-IQ4_XS.gguf	0	41/41	60.69 ± 0.00	7.60 ± 0.00
+LFM2-8B-A1B-IQ4_XS.gguf	0	25/25	58.93 ± 0.00	18.02 ± 0.00

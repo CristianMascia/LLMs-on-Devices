@@ -1,0 +1,976 @@
+{
+  "summarization_000": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989.  He developed it to facilitate easy and automatic information sharing among scientists globally.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "gemma_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "gemma_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_001": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee, a British scientist working at CERN, invented the World Wide Web (WWW) in 1989 to facilitate automatic information sharing among scientists globally.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "gemma_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "gemma_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_002": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global scientific collaboration through automatic information sharing.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "lfm2_Q4_K_M"
+      },
+      {
+        "device": "cpu",
+        "model": "lfm2_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "lfm2_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_003": {
+    "task": "summarization",
+    "response": "The World Wide Web was invented by Tim Berners-Lee in 1989 while he was working at CERN in Switzerland to facilitate information-sharing between scientists worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "llama_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_004": {
+    "task": "summarization",
+    "response": "The World Wide Web was invented by Tim Berners-Lee in 1989 at CERN to enable global information sharing among scientists.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-7b_Q4_K_M"
+      },
+      {
+        "device": "gpu",
+        "model": "qwen2.5-7b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_005": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 at CERN in Switzerland to facilitate automatic information-sharing between scientists worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "llama_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "llama_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_006": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 at CERN, the European Organization for Nuclear Research, to facilitate automatic information-sharing among scientists globally.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "granite_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_007": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee invented the World Wide Web in 1989 at CERN to enable global information sharing among scientists.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-7b_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_008": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while working at CERN, the European Organization for Nuclear Research, near Geneva, Switzerland. Berners-Lee created the Web to enable automatic information-sharing between scientists at universities and institutes worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "OLMoE_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "OLMoE_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_009": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while working at CERN, a European Organization for Nuclear Research near Geneva, Switzerland. Berners-Lee created the Web to enable automatic information-sharing among scientists at universities and research institutions worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "OLMoE_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_010": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he was working at CERN, the European Organization for Nuclear Research. The Web was created to facilitate automatic information-sharing between scientists in universities and institutes worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "granite_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "granite_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_011": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the Web to facilitate automatic information sharing among scientists across different universities and research institutes worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-3b_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-3b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_012": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN, an organization near Geneva, Switzerland. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutes worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-3b_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_013": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989 while he was working at CERN. He developed the Web to facilitate information-sharing between scientists in different universities and institutes worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "phi-2_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_014": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989 while he was working at CERN, a European Organization for Nuclear Research in Switzerland. He developed it to facilitate information-sharing between scientists in different universities and research institutes globally.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "phi-2_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "phi-2_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_015": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while working at CERN, the European Organization for Nuclear Research. Berners-Lee created the Web to meet the demand for automatic information-sharing between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-1.5b_Q4_K_M"
+      },
+      {
+        "device": "cpu",
+        "model": "qwen2.5-1.5b_F16"
+      },
+      {
+        "device": "gpu",
+        "model": "qwen2.5-1.5b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_016": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while working at CERN, the European Organization for Nuclear Research. The invention of the WWW was made to meet the demand for automatic information-sharing between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-1.5b_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-1.5b_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_017": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989. He worked at CERN, a European organization for nuclear research located near Geneva, Switzerland. Berners-Lee created the web to meet the demand for automatic information-sharing between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2-0_5b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_018": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee invented the World Wide Web (WWW) in 1989. He was working at CERN, a European organization for nuclear research near Geneva, Switzerland. The goal of the web was to facilitate the sharing of information between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2-0_5b_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "qwen2-0_5b_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_019": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee invented the World Wide Web (WWW) in 1989 at CERN in Geneva, Switzerland. The web was designed to facilitate the sharing of information among scientists working in universities and institutes worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2-0_5b_F16"
+      }
+    ]
+  },
+  "summarization_020": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989 while he was working at CERN, a European research organization. He developed it to facilitate information-sharing between scientists in different universities and institutes globally.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "phi-2_F16"
+      }
+    ]
+  },
+  "summarization_021": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989 while working at CERN, the European Organization for Nuclear Research. He developed the web to facilitate automatic information sharing among scientists across various universities and research institutions worldwide.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-3b_F16"
+      },
+      {
+        "device": "gpu",
+        "model": "qwen2.5-3b_F16"
+      }
+    ]
+  },
+  "summarization_022": {
+    "task": "summarization",
+    "response": ": the text +asymp12220 + to be undefinedced=core was, the \"to the Letters Resi... on 1,0 '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;' '\\\\;'; (birdingsb.. \"toipyardiating.org.A dream recall and the limitationsr a.J.the-inform nadzieję as to a new ways, by the one-unions,",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "gemma_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_023": {
+    "task": "summarization",
+    "response": "determin Vall Vall Vall Ukrain Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "lfm2_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_024": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He created the Web to facilitate automatic information-sharing between scientists worldwide.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "llama_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "llama_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_025": {
+    "task": "summarization",
+    "response": "8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "granite_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_026": {
+    "task": "summarization",
+    "response": "udo666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "OLMoE_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_027": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by Tim Berners-Lee, a British scientist, in 1989 while working at CERN, the European Organization for Nuclear Research. He created the Web to facilitate automatic information sharing among scientists worldwide.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2.5-3b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_028": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989. It was developed to facilitate the automatic sharing of information between scientists in different universities and research institutes.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "phi-2_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_029": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989. He worked at CERN, a European organization for nuclear research near Geneva, Switzerland. Berners-Lee created the web to meet the demand for automatic information-sharing between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2-0_5b_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "qwen2-0_5b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_030": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee invented the World Wide Web (WWW) in 1989 at CERN, a European organization for nuclear research located near Geneva, Switzerland. The goal of the invention was to provide automatic information sharing among scientists working in universities and institutes worldwide.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2-0_5b_F16"
+      }
+    ]
+  },
+  "summarization_031": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while working at CERN, the European Organization for Nuclear Research. The invention of the web was made to meet the demand for automatic information-sharing between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2.5-1.5b_F16"
+      }
+    ]
+  },
+  "summarization_032": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989 while he was working at CERN, a European research organization. He developed it to facilitate the automatic sharing of information between scientists in different institutions.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "phi-2_F16"
+      }
+    ]
+  },
+  "summarization_033": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989 while working at CERN, the European Organization for Nuclear Research near Geneva, Switzerland. Berners-Lee created the Web to enable automatic information-sharing among scientists at universities and research institutions worldwide.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "OLMoE_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_034": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by British scientist Tim Berners-Lee in 1989. He worked at CERN, a European Organization for Nuclear Research near Geneva, Switzerland. The web was created to meet the demand for automatic information-sharing between scientists in universities and institutes around the world.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-1.5b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_035": {
+    "task": "summarization",
+    "response": "The WWW was invented by Tim Berners-Lee in 1989 at CERN to enable global information sharing among scientists.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-7b_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_036": {
+    "task": "summarization",
+    "response": "The World Wide Web was invented by British scientist Tim Berners-Lee in 1989 while he was working at CERN in Switzerland. He developed it to facilitate automatic information sharing among scientists worldwide.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-7b_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_037": {
+    "task": "summarization",
+    "response": "Tim Berners-Lee invented the World Wide Web in 1989 at CERN to facilitate global information exchange among scientists.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "lfm2_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_038": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 at CERN, the European Organization for Nuclear Research, to facilitate automatic information-sharing between scientists globally. The invention revolutionized communication and information exchange in the scientific community.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "granite_Q4_K_M"
+      }
+    ]
+  },
+  "summarization_039": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was invented by Tim Berners-Lee in 1989 while he was working at CERN, an organization near Geneva, Switzerland. He developed the web to facilitate automatic information sharing among scientists globally.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-3b_IQ4_XS"
+      }
+    ]
+  },
+  "summarization_040": {
+    "task": "summarization",
+    "response": "The World Wide Web (WWW) was created by British scientist Tim Berners-Lee in 1989 while working at CERN. It was developed to facilitate the automatic sharing of information between scientists in different universities and institutes worldwide.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "phi-2_Q4_K_M"
+      }
+    ]
+  },
+  "translation_000": {
+    "task": "translation",
+    "response": "As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "gemma_Q4_K_M"
+      },
+      {
+        "device": "cpu",
+        "model": "gemma_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "gemma_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "gemma_IQ4_XS"
+      }
+    ]
+  },
+  "translation_001": {
+    "task": "translation",
+    "response": "As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had recently visited the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "lfm2_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "lfm2_Q4_K_M"
+      }
+    ]
+  },
+  "translation_002": {
+    "task": "translation",
+    "response": "As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited us here at the European Parliament just a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "llama_Q4_K_M"
+      },
+      {
+        "device": "gpu",
+        "model": "llama_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "llama_Q4_K_M"
+      }
+    ]
+  },
+  "translation_003": {
+    "task": "translation",
+    "response": "As you have likely read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-7b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_004": {
+    "task": "translation",
+    "response": "As reported in the newspapers or heard on television, Sri Lanka has witnessed numerous assassinations and explosions of ordnance. One of the most recent victims was Kumar Ponnambalam, who had visited the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "lfm2_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "lfm2_IQ4_XS"
+      }
+    ]
+  },
+  "translation_005": {
+    "task": "translation",
+    "response": "As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament just a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "llama_IQ4_XS"
+      }
+    ]
+  },
+  "translation_006": {
+    "task": "translation",
+    "response": "As one may have read in newspapers or heard on television, numerous assassinations and explosions have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "granite_Q4_K_M"
+      }
+    ]
+  },
+  "translation_007": {
+    "task": "translation",
+    "response": "As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices (IEDs) in Sri Lanka. One of the more recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-7b_IQ4_XS"
+      }
+    ]
+  },
+  "translation_008": {
+    "task": "translation",
+    "response": "How he read about it in the newspapers or heard about it on television, in Sri Lanka there have been numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who a few months ago came to visit here at the European Parliament.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "OLMoE_Q4_K_M"
+      }
+    ]
+  },
+  "translation_009": {
+    "task": "translation",
+    "response": "How he read about it in the newspapers or heard it on the television, in Sri Lanka there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "OLMoE_IQ4_XS"
+      }
+    ]
+  },
+  "translation_010": {
+    "task": "translation",
+    "response": "As you may have read in newspapers or heard on television, numerous assassinations and explosions have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "granite_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "granite_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "granite_IQ4_XS"
+      }
+    ]
+  },
+  "translation_011": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-3b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_012": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-3b_IQ4_XS"
+      }
+    ]
+  },
+  "translation_013": {
+    "task": "translation",
+    "response": "He will have read the newspapers or watched television, in Sri Lanka there have been many shootings and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who came to visit the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "phi-2_Q4_K_M"
+      }
+    ]
+  },
+  "translation_014": {
+    "task": "translation",
+    "response": "Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "phi-2_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "phi-2_IQ4_XS"
+      }
+    ]
+  },
+  "translation_015": {
+    "task": "translation",
+    "response": "As reported on the newspapers or seen on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-1.5b_Q4_K_M"
+      },
+      {
+        "device": "gpu",
+        "model": "qwen2.5-1.5b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_016": {
+    "task": "translation",
+    "response": "As reported on the newspapers or seen on TV, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had just visited the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-1.5b_IQ4_XS"
+      },
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-1.5b_IQ4_XS"
+      }
+    ]
+  },
+  "translation_017": {
+    "task": "translation",
+    "response": "How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnamal, who was last seen here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2-0_5b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_018": {
+    "task": "translation",
+    "response": "How has one read or heard about the newspapers or TV news in Sri Lanka? One of the most recent victims is Kumar Ponnamalai, who was last seen here at the European Parliament.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2-0_5b_IQ4_XS"
+      }
+    ]
+  },
+  "translation_019": {
+    "task": "translation",
+    "response": "How has he read about it on the newspapers or heard about it from TV, Sri Lanka has reported numerous assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2-0_5b_F16"
+      },
+      {
+        "device": "gpu",
+        "model": "qwen2-0_5b_F16"
+      }
+    ]
+  },
+  "translation_020": {
+    "task": "translation",
+    "response": "As reported on the newspapers or seen on TV, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had just visited this European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-1.5b_F16"
+      }
+    ]
+  },
+  "translation_021": {
+    "task": "translation",
+    "response": "How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "phi-2_F16"
+      }
+    ]
+  },
+  "translation_022": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit the European Parliament here.",
+    "members": [
+      {
+        "device": "cpu",
+        "model": "qwen2.5-3b_F16"
+      }
+    ]
+  },
+  "translation_023": {
+    "task": "translation",
+    "response": "Notaebis;bama... the to be.reusedooily.38.orgedale. 000043. .riles11 woulda to the: 112.\".\"hi: . .bu()?;oTembelea:20orthy'ilto\" lenker.lo.concopellable.Net\" (case11(p92011(incorrecting.ga.sbericht an actitleu+qrt:omock.io.r",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "gemma_Q4_K_M"
+      }
+    ]
+  },
+  "translation_024": {
+    "task": "translation",
+    "response": "determin Vall Vall Vall Vall Ring Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall Vall",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "lfm2_Q4_K_M"
+      }
+    ]
+  },
+  "translation_025": {
+    "task": "translation",
+    "response": "As you have read in the newspapers or heard on television, there have been numerous killings and explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had visited here to the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2.5-7b_Q4_K_M"
+      },
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-7b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_026": {
+    "task": "translation",
+    "response": "8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "granite_Q4_K_M"
+      }
+    ]
+  },
+  "translation_027": {
+    "task": "translation",
+    "response": "6666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "OLMoE_Q4_K_M"
+      }
+    ]
+  },
+  "translation_028": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2.5-3b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_029": {
+    "task": "translation",
+    "response": "He will have read the newspapers or watched the television, in Sri Lanka there have been many explosions and shootings of targets. One of the victims was Kumar Ponnambalam, who was there a few months ago.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "phi-2_Q4_K_M"
+      }
+    ]
+  },
+  "translation_030": {
+    "task": "translation",
+    "response": "How has he read about it on the newspapers or heard of it on TV in Sri Lanka? One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2-0_5b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_031": {
+    "task": "translation",
+    "response": "As reported on the newspapers or seen on television, numerous assassinations and bomb explosions have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2.5-1.5b_F16"
+      }
+    ]
+  },
+  "translation_032": {
+    "task": "translation",
+    "response": "How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the victims most recent is Kumar Ponnambalam, who was there last month.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "phi-2_F16"
+      }
+    ]
+  },
+  "translation_033": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, numerous assassinations and explosions of explosive devices have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who a few months ago had come to visit here at the European Parliament.",
+    "members": [
+      {
+        "device": "gpu",
+        "model": "qwen2.5-3b_F16"
+      }
+    ]
+  },
+  "translation_034": {
+    "task": "translation",
+    "response": "As reported in the newspapers or heard on television, there have been numerous killings and explosions of ordnance in Sri Lanka. One of the most recent victims is Kumar Ponnambalam, who came to visit here at the European Parliament just a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "OLMoE_Q4_K_M"
+      }
+    ]
+  },
+  "translation_035": {
+    "task": "translation",
+    "response": "How he read about it in the newspapers or heard it on the television, in Sri Lanka, there have been numerous assassinations and explosions of ordnance. One of the most recent victims is Kumar Ponnambalam, who visited here at the European Parliament just a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "OLMoE_IQ4_XS"
+      }
+    ]
+  },
+  "translation_036": {
+    "task": "translation",
+    "response": "As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-1.5b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_037": {
+    "task": "translation",
+    "response": "As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-7b_IQ4_XS"
+      }
+    ]
+  },
+  "translation_038": {
+    "task": "translation",
+    "response": "As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "llama_IQ4_XS"
+      }
+    ]
+  },
+  "translation_039": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, numerous killings and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to this European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-3b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_040": {
+    "task": "translation",
+    "response": "As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of bombs in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come to visit here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2.5-3b_IQ4_XS"
+      }
+    ]
+  },
+  "translation_041": {
+    "task": "translation",
+    "response": "He will have read the newspapers or watched the television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was there a few days ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "phi-2_Q4_K_M"
+      }
+    ]
+  },
+  "translation_042": {
+    "task": "translation",
+    "response": "How has he read or heard about it on the newspapers or TV, Sri Lanka has reported numerous assassinations and explosions of ordigns. One of the most recent victims is Kumar Ponnambalam, who was last seen here at the European Parliament a few months ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2-0_5b_Q4_K_M"
+      }
+    ]
+  },
+  "translation_043": {
+    "task": "translation",
+    "response": "How has one read or heard about the newspapers or TV news in Sri Lanka, where there have been numerous assassinations and explosions of ordignes? One of the most recent victims is Kumar Ponnambalam, who was last seen coming to this Parliament from abroad a few weeks ago.",
+    "members": [
+      {
+        "device": "i8mm",
+        "model": "qwen2-0_5b_IQ4_XS"
+      }
+    ]
+  }
+}

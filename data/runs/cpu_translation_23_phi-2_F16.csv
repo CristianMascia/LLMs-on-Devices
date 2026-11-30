@@ -1,0 +1,271 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.45,10.85,1.4053499999999999,9.12697,10.532309999999999,1.4975399999999999,3.820549,4.224,16.138,220.9636,2.2096,100,100,100,30.1,30.1,30.1,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_1,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,69.81,10.79,1.41821,9.17855,10.59676,1.51092,3.556696,4.211,14.9772,213.1613,2.1316,100,100,100,29.4,29.4,29.4,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_2,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.21,10.82,1.39031,9.1535,10.5438,1.48277,3.62138,4.204,15.2243,213.3296,2.1333,100,100,100,29.5,29.5,29.5,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_3,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.9,10.87,1.39637,9.11126,10.507639999999999,1.4884,3.762637,4.1487,15.5909,215.2953,2.153,99.75,99,100,29.8,29.9,29.82,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_4,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.12,10.94,1.39204,9.05225,10.44429,1.48348,3.679281,4.0742,14.9024,208.1923,2.0819,99,99,99,29.1,30.3,29.61,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_5,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.82,10.83,1.3783599999999998,9.143030000000001,10.52139,1.4707099999999997,3.780533,4.182,15.8102,219.7926,2.1979,98,98,98,29.9,29.9,29.9,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_6,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.81,10.6,1.3980599999999999,9.34191,10.73997,1.4924199999999999,3.552617,4.179,14.8464,228.6542,2.2865,98,98,98,29.7,29.7,29.7,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_7,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.8,9.76,1.37891,10.14016,11.51907,1.48134,3.709958,4.173,15.4817,229.6391,2.2964,97,97,97,29.5,29.5,29.5,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_8,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.46,10.91,1.3854000000000002,9.07553,10.460930000000001,1.47707,3.638132,4.166,15.1565,216.4961,2.165,97,97,97,29.6,29.6,29.6,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_9,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.64,10.72,1.38192,9.23651,10.61843,1.47522,3.789175,4.1191,15.5901,217.6317,2.1763,96,96,96,30.0,30.1,30.02,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_10,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.77,10.93,1.37933,9.06169,10.44102,1.47086,3.665969,4.0434,14.7393,207.4756,2.0748,96,96,96,29.3,30.4,29.81,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_11,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.73,10.89,1.38008,9.089469999999999,10.46955,1.47189,3.850514,4.1481,15.9719,221.7868,2.2179,95,95,95,29.1,30.5,29.29,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_12,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.62,10.69,1.3823800000000002,9.25862,10.64099,1.4759000000000002,3.797034,4.145,15.7387,220.1788,2.2018,95,95,95,30.0,30.0,30.0,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_13,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.34,10.9,1.38781,9.0836,10.47141,1.47956,3.859154,4.139,15.973,221.7371,2.2174,94,94,94,29.4,29.4,29.4,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_14,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.83,10.88,1.39775,9.09689,10.494639999999999,1.48964,3.774467,4.097,15.464,219.1742,2.1917,94,94,94,29.5,29.5,29.5,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_15,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.67,10.95,1.38133,9.03947,10.4208,1.47264,3.883893,4.126,16.0249,220.8213,2.2082,93,93,93,29.4,29.4,29.4,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_16,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,69.34,10.8,1.4276900000000001,9.16534,10.59303,1.52027,3.900019,4.0582,15.8022,222.446,2.2245,92.68,92,93,29.5,30.2,29.97,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_17,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.82,10.87,1.39791,9.10518,10.50309,1.4898799999999999,3.832051,3.9766,15.1369,210.4843,2.1048,92,92,92,28.9,30.2,29.36,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_18,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,68.3,10.8,1.4494,9.16922,10.61861,1.54202,3.789303,4.104,15.5513,223.5753,2.2358,91,91,91,29.4,29.4,29.4,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_19,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.73,10.88,1.3800899999999998,9.09768,10.47777,1.47199,3.70259,4.107,15.2065,214.0245,2.1402,91,91,91,29.9,29.9,29.9,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_20,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,69.59,10.95,1.42259,9.03765,10.46025,1.5138800000000001,3.842508,4.102,15.762,221.902,2.219,90,90,90,29.0,29.0,29.0,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_21,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.84,10.92,1.37797,9.067020000000001,10.445,1.46956,3.821177,4.096,15.6515,214.8864,2.1489,90,90,90,29.3,29.3,29.3,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_22,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.01,10.62,1.41407,9.32218,10.73625,1.50823,3.714106,4.0495,15.0221,225.1271,2.2513,89,89,89,30.0,30.1,30.02,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_23,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,66.99,10.89,1.47773,9.08727,10.565,1.56952,3.715675,3.9663,14.6423,211.1665,2.1117,89,89,89,29.1,30.3,29.62,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_24,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.41,10.81,1.3862999999999999,9.15982,10.54611,1.4788199999999998,3.795485,4.081,15.4894,220.5784,2.2058,88,88,88,29.3,29.3,29.3,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_25,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,69.69,10.89,1.42062,9.088610000000001,10.509229999999999,1.51242,3.874403,4.075,15.7882,220.4263,2.2043,88,88,88,29.2,29.2,29.2,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_26,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.79,10.72,1.37907,9.23168,10.61075,1.47232,4.022202,4.072,16.3784,228.551,2.2855,87,87,87,29.2,29.2,29.2,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_27,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.61,10.92,1.40205,9.065809999999999,10.46786,1.49362,3.943519,4.066,16.0343,222.1906,2.2219,86,86,86,29.2,29.2,29.2,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_28,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,71.88,10.91,1.37723,9.07728,10.45451,1.46892,3.951771,4.0469,15.9927,222.0424,2.2204,86,86,86,29.9,30.3,29.92,5514.0,5303.0,160.0,160.0,50.0
+run_0_repetition_29,DONE,phi-2.f16.gguf," The translation of the text is:
+
+How will you have read the newspapers or watched television, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims is Kumar Ponnambalam, who was killed a few months ago when he visited the European Parliament.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Some additional instructions are:
+
+- The instruction is to write a short summary of the main idea",99,100,199,70.97,10.78,1.3948900000000002,9.18127,10.57616,1.4876300000000002,3.924302,3.9782,15.5758,218.0199,2.1802,85,85,85,29.2,29.2,29.2,5514.0,5303.0,160.0,160.0,50.0

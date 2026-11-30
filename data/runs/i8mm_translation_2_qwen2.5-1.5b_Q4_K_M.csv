@@ -1,0 +1,181 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,274.54,48.31,0.30961,2.04906,2.3586799999999997,0.33031,2.658744,4.276,11.3688,67.8433,0.6784,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_1,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,293.17,49.04,0.28994,2.0185999999999997,2.30854,0.31033,2.474416,4.276,10.5806,63.5019,0.635,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_2,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,293.97,48.26,0.28914999999999996,2.0511999999999997,2.3403400000000003,0.30987,2.535373,4.276,10.8413,66.6083,0.6661,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_3,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,290.25,48.32,0.29285,2.04872,2.34158,0.31354,2.57599,4.276,11.0149,69.1257,0.6913,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_4,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,293.09,49.53,0.29001,1.99892,2.2889299999999997,0.3102,2.59745,4.276,11.1067,66.5354,0.6654,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_5,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,292.51,48.75,0.29058,2.03083,2.3214200000000003,0.31109,2.652287,4.276,11.3412,70.3117,0.7031,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_6,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,288.18,48.71,0.29496,2.03233,2.32729,0.31549,2.49221,4.276,10.6567,65.05,0.6505,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_7,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,289.56,49.35,0.29355000000000003,2.00602,2.29957,0.31381000000000003,2.530346,4.276,10.8198,66.2997,0.663,100.0,100,100,27.1,27.1,27.1,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_8,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,261.71,47.68,0.32479,2.0765,2.40129,0.34576,2.806241,4.1773,11.4426,70.9378,0.7094,99.61,99,100,26.8,27.1,26.98,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_9,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,289.65,48.62,0.29346,2.03624,2.3297,0.31403,2.576504,4.237,10.9166,65.5227,0.6552,99.0,99,99,27.8,27.8,27.8,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_10,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,285.4,30.23,0.29782,3.27496,3.57279,0.33089999999999997,2.904905,4.237,12.3081,89.9407,0.8994,99.0,99,99,27.8,27.8,27.8,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_11,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,293.54,47.33,0.28957,2.0919,2.3814699999999998,0.3107,2.500096,4.237,10.5929,65.9617,0.6596,99.0,99,99,27.8,27.8,27.8,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_12,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.63,48.1,0.29146,2.05806,2.34952,0.31224999999999997,2.466981,4.229,10.4329,64.4437,0.6444,98.0,98,98,27.3,27.3,27.3,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_13,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,290.94,48.2,0.29216000000000003,2.05382,2.34598,0.31291,2.551162,4.229,10.7889,65.6072,0.6561,98.0,98,98,27.3,27.3,27.3,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_14,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,294.36,47.65,0.28876,2.07763,2.36639,0.30975,2.736753,4.229,11.5737,69.7045,0.697,98.0,98,98,27.3,27.3,27.3,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_15,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.34,48.34,0.29175999999999996,2.04785,2.33961,0.31244999999999995,2.593033,4.229,10.9659,66.4635,0.6646,98.0,98,98,27.3,27.3,27.3,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_16,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,290.26,47.18,0.29284,2.09816,2.391,0.31403,2.544375,4.22,10.7373,66.3016,0.663,97.0,97,97,26.8,26.8,26.8,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_17,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.67,46.32,0.29142,2.1375300000000004,2.42895,0.31301,2.537932,4.22,10.7101,67.6372,0.6764,97.0,97,97,26.8,26.8,26.8,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_18,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,293.02,47.93,0.29008,2.0655799999999997,2.35567,0.31094,2.47227,4.1806,10.2382,63.7391,0.6374,97.0,97,97,26.7,26.8,26.78,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_19,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,290.67,49.43,0.29243,2.00303,2.29546,0.31266000000000005,2.615515,4.208,11.0061,66.9914,0.6699,97.0,97,97,27.7,27.7,27.7,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_20,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,292.19,47.94,0.2909,2.06512,2.35603,0.31176,2.744289,4.208,11.548,69.3671,0.6937,97.0,97,97,27.7,27.7,27.7,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_21,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,267.05,47.96,0.31829,2.06433,2.3826199999999997,0.33914,2.647278,4.198,11.1133,66.6022,0.666,96.0,96,96,27.4,27.4,27.4,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_22,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.39,48.13,0.2917,2.05679,2.34849,0.31248000000000004,2.566362,4.198,10.7736,68.0484,0.6805,96.0,96,96,27.4,27.4,27.4,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_23,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,292.21,46.92,0.29087999999999997,2.11,2.40088,0.31218999999999997,2.528149,4.198,10.6132,64.5211,0.6452,96.0,96,96,27.4,27.4,27.4,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_24,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.86,48.1,0.29124,2.0582800000000003,2.34952,0.31203,2.628832,4.197,11.0332,68.2425,0.6824,95.0,95,95,26.7,26.7,26.7,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_25,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.38,48.01,0.29172000000000003,2.06209,2.3538099999999997,0.31255000000000005,2.54621,4.197,10.6864,67.5265,0.6753,95.0,95,95,26.7,26.7,26.7,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_26,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,292.7,48.04,0.2904,2.06071,2.35112,0.31122,2.677948,4.197,11.2393,69.3627,0.6936,95.0,95,95,26.7,26.7,26.7,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_27,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,289.36,47.64,0.29375,2.0779099999999997,2.37166,0.31474,2.57913,4.1333,10.4841,63.665,0.6367,95.0,95,95,26.7,26.7,26.7,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_28,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,291.59,48.93,0.29151,2.02313,2.31464,0.31195,2.643873,4.174,11.0355,66.4363,0.6644,95.0,95,95,27.6,27.6,27.6,265.0,183.0,14.0,14.0,68.0
+run_0_repetition_29,DONE,qwen2.5-1.5b-instruct-q4_k_m.gguf,"
+Here's the English translation:
+
+As you may have read in the newspapers or heard on television, numerous assassinations and explosions of explosives have occurred in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had recently visited this European Parliament for a visit.
+
+This text is discussing events that took place in Sri Lanka, which has been experiencing political instability and violence since its civil war ended in 2009. The assassination and explosion incidents mentioned are likely related to ongoing",85,100,185,271.71,47.67,0.31283999999999995,2.07664,2.38948,0.33381999999999995,2.740708,4.168,11.4233,71.7131,0.7171,94.0,94,94,27.0,27.0,27.0,265.0,183.0,14.0,14.0,68.0

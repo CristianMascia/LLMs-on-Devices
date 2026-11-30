@@ -1,0 +1,211 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,53.92,28.56,1.83589,3.46618,5.30207,1.8709,3.394246,4.224,14.2884,116.3727,1.1637,100,100,100,28.2,28.5,28.43,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_1,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.64,28.89,1.81178,3.42672,5.23849,1.84639,3.08519,4.2424,13.0764,109.753,1.0975,100,100,100,28.3,28.4,28.39,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_2,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.63,28.68,1.81235,3.45182,5.26417,1.8472199999999999,3.140716,4.26,13.3795,111.5904,1.1159,100,100,100,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_3,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.68,29.14,1.81043,3.3970100000000003,5.207439999999999,1.84474,3.30842,4.253,14.0707,117.2121,1.1721,100,100,100,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_4,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,43.63,28.85,2.2691999999999997,3.43207,5.70127,2.30387,3.267331,4.25,13.8862,123.2135,1.2321,100,100,100,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_5,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.61,28.93,1.8128199999999999,3.42222,5.23505,1.8473899999999999,3.054666,4.247,12.9732,108.8705,1.0887,100,100,100,28.4,28.4,28.4,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_6,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.57,29.01,1.81412,3.41228,5.2264,1.84859,3.157812,4.243,13.3986,111.625,1.1162,99,99,99,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_7,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.82,28.5,1.806,3.47316,5.27916,1.84108,3.226258,4.24,13.6793,114.0103,1.1401,99,99,99,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_8,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.52,28.88,1.81572,3.42807,5.24379,1.85035,3.428488,4.24,14.5368,122.1784,1.2218,99,99,99,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_9,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.63,28.88,1.8121500000000001,3.42833,5.24047,1.84678,3.410298,4.231,14.429,121.4354,1.2144,98,98,98,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_10,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.47,29.13,1.8175299999999999,3.3981,5.21563,1.8518499999999998,3.454929,4.228,14.6074,120.2033,1.202,98,98,98,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_11,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.55,29.48,1.81499,3.35825,5.17324,1.84891,3.273781,4.224,13.8284,113.9235,1.1392,98,98,98,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_12,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.44,29.09,1.8185499999999999,3.4027800000000004,5.2213199999999995,1.85292,3.399286,4.218,14.3382,118.1893,1.1819,97,97,97,28.5,28.5,28.5,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_13,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.78,29.21,1.8071300000000001,3.38965,5.1967799999999995,1.8413700000000002,3.094854,4.216,13.0479,109.6154,1.0962,97,97,97,28.4,28.4,28.4,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_14,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.3,28.67,1.82322,3.45261,5.2758199999999995,1.85809,3.193387,4.213,13.4537,115.6141,1.1561,97,97,97,28.4,28.4,28.4,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_15,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.68,28.0,1.8104500000000001,3.5356199999999998,5.34607,1.84616,3.343915,4.209,14.0745,118.959,1.1896,96,96,96,28.2,28.2,28.2,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_16,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.69,28.93,1.81035,3.4226300000000003,5.23299,1.84492,3.188004,4.205,13.4056,110.6082,1.1061,96,96,96,28.5,28.5,28.5,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_17,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.78,29.13,1.8072300000000001,3.39886,5.2060900000000006,1.84156,3.281256,4.2,13.7813,114.1216,1.1412,96,96,96,28.5,28.5,28.5,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_18,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.56,28.79,1.8144200000000001,3.43853,5.25294,1.84915,3.327545,4.193,13.9524,117.4286,1.1743,95,95,95,28.7,28.7,28.7,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_19,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.66,28.91,1.81106,3.42483,5.23589,1.8456499999999998,3.30984,4.193,13.8782,114.9335,1.1493,95,95,95,28.7,28.7,28.7,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_20,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.61,28.75,1.8127,3.4438299999999997,5.25654,1.84749,3.319363,4.193,13.9181,116.1351,1.1614,95,95,95,28.7,28.7,28.7,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_21,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.49,28.9,1.81686,3.42613,5.24299,1.85147,3.142974,4.188,13.1628,109.9893,1.0999,94,94,94,27.9,27.9,27.9,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_22,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,53.88,28.74,1.83748,3.44412,5.2816,1.87227,3.309188,4.183,13.8423,115.4103,1.1541,94,94,94,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_23,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.78,29.21,1.80716,3.3896100000000002,5.19676,1.8414000000000001,3.517937,4.176,14.6909,122.3516,1.2235,94,94,94,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_24,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.05,26.67,1.8317,3.71239,5.54409,1.8692000000000002,3.43903,4.172,14.3476,126.2691,1.2627,94,94,94,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_25,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.6,29.1,1.8131199999999998,3.40186,5.21498,1.8474799999999998,3.311801,4.172,13.8168,113.6949,1.1369,93,93,93,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_26,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.61,28.59,1.81295,3.46272,5.27567,1.84793,3.269997,4.169,13.6326,112.1085,1.1211,93,93,93,28.3,28.3,28.3,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_27,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,53.35,29.02,1.85575,3.41168,5.26743,1.89021,3.276816,4.0336,13.0316,108.7206,1.0872,92,92,92,27.8,28.1,27.93,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_28,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.54,28.23,1.81532,3.50722,5.32254,1.8507500000000001,3.28758,4.0755,13.2651,111.8433,1.1184,92,92,92,27.8,28.2,28.02,1555.0,1345.0,160.0,160.0,50.0
+run_0_repetition_29,DONE,Phi-2-iq4_xs.gguf," Many people have read the newspapers or watched TV, in Sri Lanka there have been many assassinations and explosions of bombs. One of the most recent victims was Kumar Ponnambalam, who was visiting the European Parliament a few months ago.
+
+The translation is accurate and preserves the meaning and tone of the original text.
+
+Follow-up exercises:
+1. What is the significance of Kumar Ponnambalam's visit to the European Parliament?
+Solution: Kumar Ponnambalam",99,100,199,54.35,28.94,1.82144,3.42078,5.2422200000000005,1.85599,3.256161,4.096,13.2435,110.3481,1.1035,92,92,92,27.9,28.2,28.11,1555.0,1345.0,160.0,160.0,50.0

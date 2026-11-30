@@ -1,0 +1,331 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.52,7.27,5.6960500000000005,13.62117,19.317220000000002,5.833640000000001,3.042254,4.235,12.9204,302.7096,3.0271,100.0,100,100,32.5,33.4,32.78,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_1,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.66,7.19,5.6351700000000005,13.77442,19.40959,5.774310000000001,2.929172,4.278,12.531,293.2275,2.9323,100.0,100,100,32.6,32.6,32.6,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_2,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.4,7.61,5.74453,13.00556,18.75009,5.875900000000001,3.093003,4.2338,13.1238,301.5544,3.0155,99.79,99,100,32.9,34.3,33.19,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_3,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.52,7.11,5.6965200000000005,13.92985,19.62638,5.837230000000001,2.762403,4.1274,11.3561,274.1458,2.7415,99.0,99,99,32.1,33.1,32.29,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_4,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.56,7.79,5.67934,12.70324,18.38258,5.80766,3.314081,4.2354,14.0577,316.2255,3.1623,98.89,98,99,33.2,35.0,33.39,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_5,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.38,6.16,5.7543500000000005,16.0652,21.81955,5.916620000000001,2.79095,4.1323,11.5105,309.7684,3.0977,98.0,98,98,32.4,32.9,32.53,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_6,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.62,7.76,5.653449999999999,12.75131,18.40475,5.7822499999999994,3.251534,4.2226,13.7494,308.8542,3.0885,97.0,97,97,33.6,35.2,33.82,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_7,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.43,7.31,5.73473,13.54874,19.28347,5.87159,2.963019,4.1222,12.1857,284.8609,2.8486,97.0,97,97,32.5,33.4,32.75,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_8,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.58,8.16,5.67033,12.13935,17.80969,5.79295,3.403426,4.225,14.3795,313.8294,3.1383,96.0,96,96,33.6,33.6,33.6,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_9,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.53,7.47,5.690810000000001,13.25127,18.94208,5.824660000000001,3.207343,4.1211,13.202,303.7064,3.0371,95.0,95,95,33.1,33.4,33.23,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_10,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.53,7.24,5.68995,13.669469999999999,19.35941,5.82803,2.988617,4.21,12.5821,296.655,2.9666,95.0,95,95,33.7,33.7,33.7,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_11,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.54,8.02,5.6851199999999995,12.34508,18.0302,5.809819999999999,3.364306,4.1257,13.8624,310.3284,3.1033,94.0,94,94,33.0,33.5,33.22,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_12,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,11.28,7.11,6.82836,13.926120000000001,20.75448,6.96903,3.103005,4.197,13.0233,323.761,3.2376,93.0,93,93,33.7,33.7,33.7,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_13,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.53,8.02,5.690939999999999,12.34399,18.03493,5.81563,3.408417,4.1292,14.0618,313.3557,3.1336,92.63,92,93,32.8,34.1,33.27,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_14,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.56,7.59,5.67667,13.0472,18.723869999999998,5.808459999999999,3.212204,4.181,13.4302,308.875,3.0888,92.0,92,92,33.8,33.8,33.8,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_15,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.39,7.11,5.75006,13.92315,19.67322,5.890700000000001,2.918641,4.1419,12.1098,297.6647,2.9766,91.0,91,91,34.0,35.1,34.31,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_16,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.15,7.88,5.85416,12.56143,18.415599999999998,5.98104,3.351271,4.168,13.9681,315.2883,3.1529,91.0,91,91,33.8,33.8,33.8,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_17,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.57,7.05,5.67506,14.04101,19.71608,5.81689,3.110706,4.1373,12.8891,306.4263,3.0643,90.0,90,90,34.1,35.6,34.37,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_18,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.54,6.83,5.685770000000001,14.48953,20.1753,5.83213,2.890897,4.0328,11.6308,282.1101,2.8211,89.0,89,89,32.8,33.3,32.9,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_19,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.59,7.49,5.66727,13.21424,18.88151,5.80075,3.095849,4.1348,12.8171,297.0692,2.9707,88.87,88,89,32.8,35.7,33.15,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_20,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.5,6.92,5.70261,14.30907,20.011680000000002,5.84715,2.892,4.034,11.6561,282.075,2.8208,88.0,88,88,32.8,33.6,33.02,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_21,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.44,7.51,5.729100000000001,13.17507,18.904169999999997,5.86218,3.235017,4.1279,13.3608,309.4462,3.0945,87.94,87,88,33.7,35.9,33.82,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_22,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.23,7.03,5.8181899999999995,14.07509,19.893279999999997,5.96036,2.940259,4.0282,11.8387,286.7302,2.8673,87.0,87,87,32.8,33.5,33.03,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_23,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.56,7.78,5.68038,12.72556,18.40593,5.8089200000000005,3.3632,4.121,13.8597,312.3386,3.1234,86.0,86,86,33.7,33.7,33.7,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_24,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.51,7.41,5.69855,13.36042,19.058970000000002,5.8335,3.14214,4.0225,12.6379,291.2263,2.9123,85.45,85,86,33.2,33.5,33.34,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_25,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.49,5.76,5.70615,17.17445,22.880599999999998,5.87963,2.733265,4.108,11.2283,301.8851,3.0189,85.0,85,85,33.6,33.6,33.6,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_26,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.6,6.79,5.6635,14.58511,20.24861,5.81082,2.931005,4.0067,11.742,287.5528,2.8755,84.0,84,84,33.0,33.1,33.04,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_27,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.55,7.9,5.681439999999999,12.532530000000001,18.21397,5.80803,3.342387,4.094,13.6837,311.219,3.1122,84.0,84,84,33.8,33.8,33.8,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_28,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,12.5,7.1,6.159020000000001,13.94164,20.10066,6.2998400000000006,3.104704,3.9951,12.4058,306.2087,3.0621,83.0,83,83,33.4,33.5,33.45,5776.0,5488.0,84.0,168.0,120.0
+run_0_repetition_29,DONE,gemma-2-9b-it-Q4_K_M.gguf,"
+
+As you may have read in the newspapers or heard on television, there have been numerous murders and bomb explosions in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here a few months ago. 
+
+
+Let me know if you need anything else translated! 
+</br>
+I hope this is helpful! 
+</br>
+Let me know if you have any other text you'd like me to translate. 
+</",77,100,177,13.42,7.91,5.73832,12.52232,18.26064,5.86481,3.475029,4.08,14.1781,319.9267,3.1993,82.0,82,82,33.8,33.8,33.8,5776.0,5488.0,84.0,168.0,120.0

@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.18,12.15,4.640680000000001,8.14964,12.79032,4.723000000000001,3.400587,4.276,14.5409,251.6823,2.5168,100.0,100,100,31.3,31.3,31.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_1,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.21,11.64,4.63348,8.50609,13.139569999999999,4.719399999999999,3.21516,4.2549,13.6937,240.9493,2.4095,100.0,100,100,30.7,32.4,30.84,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_2,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.26,12.22,4.621449999999999,8.10309,12.724540000000001,4.7033,3.492157,4.1721,14.5134,243.5543,2.4355,100.0,100,100,30.6,31.6,31.08,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_3,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.17,12.32,4.64339,8.0369,12.680299999999999,4.72457,3.456253,4.249,14.6856,246.2336,2.4623,100.0,100,100,31.1,31.1,31.1,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_4,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.28,12.34,4.6165,8.024989999999999,12.64149,4.69756,3.353235,4.243,14.2278,237.5758,2.3758,99.0,99,99,31.6,31.6,31.6,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_5,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.22,11.5,4.63111,8.61076,13.24187,4.718089999999999,3.238958,4.224,13.6936,238.5359,2.3854,98.0,98,98,31.7,32.7,31.78,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_6,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.04,11.9,4.6754,8.319370000000001,12.99477,4.75943,3.448591,4.1458,14.2542,243.9579,2.4396,98.0,98,98,30.8,31.8,31.27,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_7,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.12,12.28,4.65524,8.06179,12.717030000000001,4.73667,3.297024,4.22,13.9134,239.4018,2.394,97.0,97,97,31.5,31.5,31.5,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_8,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.2,11.57,4.63549,8.554950000000002,13.19045,4.7219,3.283699,4.216,13.8441,252.3295,2.5233,97.0,97,97,31.8,31.8,31.8,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_9,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,18.85,12.2,4.7211300000000005,8.1126,12.83373,4.8030800000000005,3.404049,4.1771,14.2036,243.9668,2.4397,96.0,96,96,31.3,32.3,31.48,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_10,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.21,11.34,4.63263,8.73363,13.36626,4.7208499999999995,3.125008,4.1029,12.7805,224.6637,2.2466,96.0,96,96,30.8,32.1,31.26,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_11,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.22,11.85,4.63038,8.35286,12.983229999999999,4.7147499999999996,3.23883,4.199,13.5998,235.1543,2.3515,95.0,95,95,31.6,31.6,31.6,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_12,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.25,12.28,4.62374,8.06422,12.687959999999999,4.7052,3.402174,4.193,14.2653,245.9336,2.4593,95.0,95,95,31.7,31.7,31.7,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_13,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.2,12.21,4.635149999999999,8.10983,12.74498,4.71707,3.454143,4.1377,14.2662,244.2446,2.4424,94.0,94,94,31.1,31.7,31.26,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_14,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.06,12.17,4.669449999999999,8.13162,12.80107,4.751589999999999,3.498964,4.0508,14.085,242.3308,2.4233,93.28,93,94,30.6,31.1,30.74,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_15,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,18.44,12.03,4.82555,8.22784,13.05339,4.908659999999999,3.498381,4.175,14.6057,249.7032,2.497,93.0,93,93,31.6,31.6,31.6,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_16,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.2,12.18,4.63478,8.12762,12.7624,4.71688,3.301687,4.169,13.7647,232.1984,2.322,92.0,92,92,31.0,31.0,31.0,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_17,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.2,12.34,4.636229999999999,8.02097,12.657200000000001,4.717249999999999,3.445874,4.1123,14.1399,235.5207,2.3552,92.0,92,92,31.0,31.5,31.14,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_18,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.23,12.33,4.62781,8.03,12.65781,4.70892,3.528233,4.0308,14.1377,237.1207,2.3712,91.0,91,91,30.6,31.8,30.94,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_19,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,18.51,12.18,4.80951,8.12634,12.93585,4.891590000000001,3.484299,4.152,14.4668,252.2588,2.5226,91.0,91,91,31.2,31.2,31.2,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_20,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.08,11.69,4.66401,8.4701,13.13411,4.74957,3.313819,4.146,13.7391,239.0961,2.391,90.0,90,90,30.9,30.9,30.9,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_21,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.09,12.27,4.6627600000000005,8.066840000000001,12.7296,4.7442400000000005,3.408108,4.0816,13.8706,232.3584,2.3236,89.69,89,90,30.9,31.4,31.05,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_22,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.11,12.31,4.65653,8.04221,12.698739999999999,4.73776,3.520542,3.9863,13.924,236.1403,2.3614,89.0,89,89,30.6,31.2,30.75,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_23,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.27,11.57,4.6194,8.559040000000001,13.17844,4.70585,3.48897,4.129,14.406,250.21,2.5021,89.0,89,89,31.5,31.5,31.5,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_24,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,18.09,10.45,4.918819999999999,9.4717,14.39052,5.0144899999999994,3.424606,4.1097,14.0711,279.5467,2.7955,88.0,88,88,31.8,33.3,31.86,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_25,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,18.69,12.32,4.7625399999999996,8.03457,12.79711,4.843699999999999,3.540364,4.0365,14.2321,243.2334,2.4323,87.0,87,87,31.0,31.6,31.3,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_26,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.22,11.86,4.63094,8.344149999999999,12.97508,4.7152199999999995,3.352742,4.108,13.7731,238.0343,2.3803,87.0,87,87,31.6,31.6,31.6,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_27,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.15,12.35,4.64757,8.01353,12.661100000000001,4.72851,3.455787,4.105,14.186,242.0033,2.42,86.0,86,86,31.6,31.6,31.6,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_28,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.14,12.29,4.64929,8.05678,12.70608,4.73067,3.508454,4.0841,14.3264,243.7903,2.4379,85.91,85,86,31.0,32.4,31.12,3923.0,3735.0,64.0,64.0,124.0
+run_0_repetition_29,DONE,Meta-Llama-3.1-8B-Instruct-IQ4_XS.gguf,"Here is the translation of the text into English:
+
+As you may have read in the newspapers or seen on television, there have been numerous assassinations and bombings in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who visited the European Parliament here just a few months ago. 
+
+Note: I translated ""ordigni"" as ""bombs"" or ""bombings"", but it could also be translated as ""explosives"" or ""explosions"". The correct",89,100,189,19.29,12.29,4.614859999999999,8.05235,12.667209999999999,4.696199999999999,3.48273,4.0069,13.884,241.3417,2.4134,85.0,85,85,30.7,31.0,30.84,3923.0,3735.0,64.0,64.0,124.0

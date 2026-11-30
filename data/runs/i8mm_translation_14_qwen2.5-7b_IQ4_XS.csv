@@ -1,0 +1,151 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.48,13.25,4.15071,7.4698,11.62051,4.22616,3.517122,4.273,15.0287,232.1536,2.3215,100.0,100,100,30.8,30.8,30.8,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_1,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.13,12.65,4.22324,7.827439999999999,12.05068,4.302309999999999,3.286331,4.257,13.9899,231.8987,2.319,100.0,100,100,30.9,30.9,30.9,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_2,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.46,12.35,4.15494,8.01466,12.16959,4.2359,3.408819,4.2288,14.4046,236.6134,2.3661,100.0,100,100,30.6,31.8,30.76,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_3,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.72,13.54,4.10286,7.3141099999999994,11.41697,4.17674,3.397753,4.1612,14.0697,214.7836,2.1478,99.0,99,99,30.4,30.4,30.4,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_4,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.75,13.52,4.09705,7.3212,11.41825,4.171,3.36372,4.24,14.2622,217.326,2.1733,99.0,99,99,30.8,30.8,30.8,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_5,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.79,13.49,4.08791,7.339729999999999,11.42764,4.16205,3.381884,4.233,14.3155,220.9821,2.2098,98.0,98,98,31.1,31.1,31.1,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_6,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.67,13.43,4.11173,7.37096,11.48269,4.186179999999999,3.381877,4.228,14.2986,223.7681,2.2377,98.0,98,98,30.6,30.6,30.6,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_7,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.79,13.39,4.08941,7.39117,11.48058,4.16407,3.479404,4.1965,14.5986,223.5773,2.2358,97.0,97,97,31.3,31.6,31.34,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_8,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.59,13.36,4.128939999999999,7.408,11.536940000000001,4.20377,3.314815,4.1324,13.63,213.7283,2.1373,97.0,97,97,30.3,31.3,30.78,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_9,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.38,12.22,4.1711,8.1039,12.275,4.25296,3.479111,4.211,14.6505,244.8278,2.4483,96.0,96,96,30.6,30.6,30.6,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_10,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.76,13.48,4.09508,7.34282,11.437899999999999,4.16925,3.472629,4.2,14.585,226.1018,2.261,96.0,96,96,31.2,31.2,31.2,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_11,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.71,9.3,4.10435,10.64124,14.74558,4.2118400000000005,3.180188,4.1932,13.3403,250.8852,2.5089,95.0,95,95,30.6,33.0,30.68,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_12,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.25,12.56,4.19671,7.88304,12.07975,4.27634,3.169987,4.1087,12.9828,230.1548,2.3015,95.0,95,95,30.8,31.6,31.19,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_13,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.63,13.44,4.120229999999999,7.36487,11.485100000000001,4.19462,3.497011,4.186,14.6385,226.1598,2.2616,94.0,94,94,31.0,31.0,31.0,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_14,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.76,13.54,4.09481,7.3119499999999995,11.40676,4.16867,3.429383,4.18,14.3348,222.7419,2.2274,94.0,94,94,31.3,31.3,31.3,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_15,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.68,13.06,4.111140000000001,7.57757,11.688709999999999,4.18768,3.429421,4.175,14.3178,225.9976,2.26,93.0,93,93,30.8,30.8,30.8,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_16,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.51,12.87,4.14472,7.69419,11.83891,4.222440000000001,3.500537,4.1177,14.3925,228.7822,2.2878,92.76,92,93,31.3,31.4,31.38,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_17,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.6,13.13,4.12526,7.5423100000000005,11.66757,4.20144,3.387654,4.0436,13.6123,215.6671,2.1567,92.0,92,92,30.3,31.5,30.73,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_18,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.64,13.31,4.118510000000001,7.43634,11.55484,4.19362,3.441651,4.158,14.3104,226.2202,2.2622,92.0,92,92,31.1,31.1,31.1,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_19,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.77,12.89,4.09237,7.67754,11.76991,4.169919999999999,3.414872,4.153,14.182,224.718,2.2472,91.0,91,91,31.2,31.2,31.2,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_20,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.52,11.01,4.1413199999999994,8.990950000000002,13.13227,4.232139999999999,3.606374,4.1414,14.9354,253.6358,2.5364,90.97,90,91,30.6,32.5,30.65,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_21,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.23,10.73,4.2017299999999995,9.22471,13.426440000000001,4.29491,3.448083,4.0455,13.8908,252.1468,2.5215,90.0,90,90,30.8,31.8,31.3,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_22,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.64,13.35,4.11729,7.418189999999999,11.53548,4.19222,3.500219,4.131,14.4594,229.7537,2.2975,89.0,89,89,31.5,31.5,31.5,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_23,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.73,13.52,4.1004499999999995,7.32202,11.422469999999999,4.174409999999999,3.464797,4.129,14.3061,225.7452,2.2575,89.0,89,89,31.4,31.4,31.4,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_24,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,18.67,12.57,4.55378,7.87496,12.42874,4.63333,3.725297,4.124,15.3631,252.8373,2.5284,88.0,88,88,30.8,30.8,30.8,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_25,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.69,13.09,4.10766,7.56124,11.668899999999999,4.18404,3.460238,4.0559,14.0095,222.6128,2.2261,87.66,87,88,31.1,31.7,31.5,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_26,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.57,13.42,4.13271,7.37741,11.510129999999998,4.20723,3.542515,3.9812,14.0106,219.6445,2.1964,87.0,87,87,30.4,31.6,30.71,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_27,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.69,13.22,4.10745,7.48607,11.59352,4.18307,3.450464,4.098,14.14,221.7151,2.2172,87.0,87,87,31.2,31.2,31.2,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_28,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.59,13.38,4.127770000000001,7.400060000000001,11.52783,4.202520000000001,3.513588,4.1,14.4057,230.2329,2.3023,86.0,86,86,31.3,31.3,31.3,3731.0,3557.0,28.0,28.0,146.0
+run_0_repetition_29,DONE,Qwen2.5-7B-Instruct-IQ4_XS.gguf," The text translated into English is as follows:
+
+""As you have likely read in the newspapers or heard on television, there have been numerous assassinations and explosions with improvised explosive devices in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who came to visit here at the European Parliament a few months ago."" 
+
+This translation preserves the meaning and tone of the original Italian text while rendering it into clear, idiomatic English. Let me know if you need any clarification or have additional questions",85,100,185,20.31,10.52,4.18413,9.41332,13.59745,4.27921,3.490422,4.0502,14.1253,270.4589,2.7046,85.0,85,85,31.8,32.2,31.88,3731.0,3557.0,28.0,28.0,146.0

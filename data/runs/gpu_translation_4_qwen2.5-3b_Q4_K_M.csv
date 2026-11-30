@@ -1,0 +1,121 @@
+__run_id,__done,model_file,model_response,input_token_count,output_token_count,total_token_count,prompt_prefill_speed,generation_decoder_speed,prefill_latency,generation_latency,inference_latency,time_to_first_token,avg_current,avg_voltage,avg_power,total_energy_consumption,energy_per_token,battery_capacity,min_battery_capacity,max_battery_capacity,min_temperature,max_temperature,average_temperature,peak_memory,model_weight,KV_cache,context_RAM,compute_RAM
+run_0_repetition_0,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.36,15.96,0.38749,6.2029,6.59039,0.45015,2.708846,4.276,11.583,208.0846,2.0808,100.0,100,100,29.0,29.0,29.0,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_1,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.7,16.37,0.38689999999999997,6.04944,6.43634,0.44800999999999996,2.283538,4.2558,9.7109,188.6297,1.8863,100.0,100,100,29.5,29.7,29.51,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_2,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,220.76,16.38,0.38504,6.04423,6.42926,0.44609,2.454318,4.255,10.4431,198.3412,1.9834,100.0,100,100,29.5,29.5,29.5,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_3,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,222.72,16.27,0.38165,6.0833699999999995,6.465020000000001,0.4431,2.354967,4.248,10.0039,192.798,1.928,100.0,100,100,29.7,29.7,29.7,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_4,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,222.65,16.46,0.38177,6.01465,6.3964099999999995,0.44252,2.280753,4.244,9.6795,187.2104,1.8721,99.0,99,99,28.7,28.7,28.7,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_5,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.52,16.44,0.3872,6.0214099999999995,6.4086099999999995,0.44802,2.456476,4.239,10.413,197.5376,1.9754,99.0,99,99,28.8,28.8,28.8,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_6,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,218.65,16.35,0.38874000000000003,6.05351,6.44226,0.44989,2.471652,4.232,10.46,199.6043,1.996,98.0,98,98,29.8,29.8,29.8,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_7,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,217.94,16.4,0.39000999999999997,6.0356000000000005,6.42562,0.45097999999999994,2.416401,4.226,10.2117,196.3906,1.9639,98.0,98,98,30.0,30.0,30.0,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_8,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.09,16.27,0.38797000000000004,6.08666,6.47463,0.44945,2.391795,4.1942,9.9746,191.7028,1.917,97.55,97,98,29.1,29.8,29.49,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_9,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,217.33,16.43,0.39111,6.02451,6.41562,0.45196000000000003,2.399528,4.215,10.114,198.6837,1.9868,97.0,97,97,30.1,30.1,30.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_10,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,214.59,16.25,0.3961,6.0908,6.486890000000001,0.45762,2.42377,4.211,10.2065,199.5095,1.9951,97.0,97,97,29.0,29.0,29.0,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_11,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,223.11,16.41,0.38097000000000003,6.03278,6.41375,0.44191,2.411821,4.1559,9.9107,187.3262,1.8733,96.0,96,96,29.1,29.3,29.21,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_12,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.12,16.11,0.38792000000000004,6.14517,6.5330900000000005,0.44999000000000006,2.483162,4.196,10.4193,205.7999,2.058,96.0,96,96,30.2,30.2,30.2,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_13,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.63,16.42,0.38700999999999997,6.02947,6.41648,0.44791,2.289708,4.195,9.6053,191.3273,1.9133,95.0,95,95,29.1,29.1,29.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_14,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,217.61,16.33,0.39061,6.06182,6.4524300000000006,0.45184,2.642427,4.1537,10.8853,192.6852,1.9269,95.0,95,95,29.2,29.4,29.32,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_15,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.5,16.28,0.38725,6.08174,6.468979999999999,0.44867999999999997,2.421211,4.185,10.1328,194.9595,1.9496,94.0,94,94,30.1,30.1,30.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_16,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,221.38,16.43,0.38395999999999997,6.02541,6.40937,0.44482,2.529638,4.179,10.5714,202.751,2.0275,94.0,94,94,29.1,29.1,29.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_17,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,215.16,16.3,0.39505,6.07488,6.469930000000001,0.45641,2.493381,4.1256,10.1613,197.0652,1.9707,93.0,93,93,29.3,30.0,29.76,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_18,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,218.44,16.33,0.38913,6.06192,6.45105,0.45036,2.456879,4.169,10.2427,201.9742,2.0197,93.0,93,93,30.1,30.1,30.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_19,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.07,16.46,0.38800999999999997,6.015479999999999,6.40349,0.44876999999999995,2.746371,4.163,11.4331,201.8059,2.0181,92.0,92,92,30.4,30.4,30.4,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_20,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.39,16.26,0.38744,6.08988,6.47732,0.44895,2.360153,4.0992,9.5222,188.4858,1.8849,92.0,92,92,29.3,29.5,29.35,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_21,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,223.07,16.38,0.38104000000000005,6.0448,6.42584,0.44210000000000005,2.537165,4.155,10.5419,200.2154,2.0022,91.0,91,91,29.8,29.8,29.8,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_22,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,222.33,16.38,0.38232,6.04324,6.42555,0.44336,2.67044,4.151,11.085,200.9039,2.009,91.0,91,91,29.1,29.1,29.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_23,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,222.59,16.17,0.38188,6.12216,6.504029999999999,0.44372,2.735675,4.1114,11.1574,193.8757,1.9388,90.87,90,91,29.2,29.9,29.29,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_24,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,220.07,16.38,0.38624,6.0443299999999995,6.4305699999999995,0.44729,2.531008,4.141,10.4809,202.1237,2.0212,90.0,90,90,30.1,30.1,30.1,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_25,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,218.65,16.39,0.38874000000000003,6.04187,6.43062,0.44977,2.436811,4.135,10.0762,195.6576,1.9566,90.0,90,90,30.2,30.2,30.2,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_26,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,220.5,16.31,0.38548000000000004,6.06969,6.45517,0.44679,2.549784,4.1129,10.4493,194.008,1.9401,89.0,89,89,29.2,30.2,29.27,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_27,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,219.85,16.07,0.38664,6.16122,6.54785,0.44887,2.446045,4.1087,10.0287,194.4477,1.9445,88.42,88,89,29.2,30.1,29.57,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_28,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,222.82,16.46,0.38147000000000003,6.01543,6.3969,0.44223,2.435284,4.118,10.0285,192.2761,1.9228,88.0,88,88,30.2,30.2,30.2,1914.0,1812.0,18.0,18.0,84.0
+run_0_repetition_29,DONE,qwen2.5-3b-instruct-q4_k_m.gguf,"
+As he will have read in the newspapers or seen on television, there have been numerous assassinations and explosions of explosives in Sri Lanka. One of the most recent victims was Kumar Ponnambalam, who had come for a visit to the European Parliament a few months ago. 
+
+Note: The term ""assassinii"" (plural) is translated as ""assassinations"" in English, and ""esplosioni di ordigni"" (explosions of explosives) is directly translated",85,100,185,223.49,16.17,0.38033,6.12251,6.50284,0.44217,2.627476,4.1109,10.792,204.2246,2.0422,87.97,87,88,29.1,30.3,29.13,1914.0,1812.0,18.0,18.0,84.0
