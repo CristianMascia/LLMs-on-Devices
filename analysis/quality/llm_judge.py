@@ -44,12 +44,6 @@ TRANSLATION_SOURCE = (
     "al Parlamento europeo."
 )
 
-TRANSLATION_REFERENCE = (
-    "You will be aware from the press and television that there have been a number of bomb explosions "
-    "and killings in Sri Lanka. One of the people assassinated very recently in Sri Lanka was "
-    "Mr Kumar Ponnambalam, who had visited the European Parliament just a few months ago."
-)
-
 TASKS = {
     "summarization": {
         "source": SUMMARIZATION_SOURCE,
@@ -103,7 +97,9 @@ TASKS = {
     },
     "translation": {
         "source": TRANSLATION_SOURCE,
-        "reference": TRANSLATION_REFERENCE,
+        # >>> MODIFIED START
+        "reference": None,
+        # <<< MODIFIED END
         "label": "Italian-to-English translation",
         "metrics": {
             "Adequacy": (
@@ -111,7 +107,6 @@ TASKS = {
                 [
                     "Check all source units: press/TV awareness, numerous assassinations and bomb/ordnance explosions in Sri Lanka, Kumar Ponnambalam as a recent victim, his visit to the European Parliament a few months ago.",
                     "Penalize omissions, additions not in the source, and mistranslations that alter meaning, tense, or modality.",
-                    "Treat the reference translation as one valid example, not the only acceptable wording.",
                 ],
                 "1 = wrong or unrelated meaning; 2 = major omissions or mistranslations; "
                 "3 = conveys the gist with noticeable inaccuracies; 4 = accurate with minor nuances lost; "
