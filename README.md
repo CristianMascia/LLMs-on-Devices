@@ -91,7 +91,7 @@ This repository is the replication package of the paper. It contains the measure
 │   ├── quality/                 Cleaned responses, cleaning audit, BERTScore, G-Eval scores and Batch API files
 │   ├── aggregated/              6 per-(backend, task) summaries
 │   └── validation/              Paired battery/bypass sessions, validation_summary.csv, plots/
-├── requirements.txt, CITATION.cff, LICENSE
+├── requirements.txt, LICENSE
 ```
 
 ### Data dictionary
